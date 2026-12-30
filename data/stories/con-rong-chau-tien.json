@@ -1,0 +1,213 @@
+{
+  "slug": "con-rong-chau-tien",
+  "title": "Con Rồng Cháu Tiên",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 7,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Âu Cơ và Lạc Long Quân",
+    "detail": "Truyện huyền thoại dân gian Việt Nam về Lạc Long Quân và Âu Cơ, bọc trăm trứng và nguồn gốc “con Rồng cháu Tiên”, nằm trong kho tàng truyện cổ public domain. Bản gốc dưới đây kể lại trung thành nút cốt cổ.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/con-rong-chau-tien-cover.jpg",
+  "coverAlt": "Bờ biển chiều vàng, Lạc Long Quân áo long xanh biển nắm tay Âu Cơ áo lụa hồng đứng trước cái bọc tròn trắng ngà phát sáng nhẹ, sóng lăn tăn, mây hồng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Lạc Long Quân là thần rồng sống dưới biển, thường giúp dân vùng biển dạy cách đánh cá, trị thủy tai. Âu Cơ là nàng tiên núi cao, giỏi nghề trồng dâu nuôi tằm.",
+      "Hai người gặp nhau, thương nhau, nên duyên vợ chồng. Âu Cơ sinh ra một bọc trăm trứng. Ít lâu sau bọc nở ra trăm đứa con khỏe mạnh, khôn ngoan.",
+      "Vì cha thuộc nước, mẹ thuộc núi, khó ở chung một nơi, hai người chia con: năm mươi con theo cha về biển, năm mươi con theo mẹ lên núi. Hai bên hẹn nhau khi có việc thì giúp đỡ, không quên nhau.",
+      "Đó là tổ tiên của người Việt Nam. Từ đó dân ta tự hào gọi mình là con Rồng cháu Tiên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Lên non xuống biển",
+    "sections": [
+      {
+        "title": "Cái nôi bằng tơ",
+        "art": "assets/art-gemini/con-rong-chau-tien-p01.png",
+        "artAlt": "Một cái bọc tròn trắng ngà phát sáng nhẹ nằm giữa nhánh rừng thông, vỏ ngoài như tơ mềm, mây sương vây quanh, tinh mơ",
+        "caption": "Cái nôi kỳ lạ bằng tơ.",
+        "paragraphs": [
+          "Ngày xưa có một cái nôi kỳ lạ. Nôi tròn, trắng, mỏng như tằm quấn.",
+          "Nôi nằm giữa rừng thông, phơi nắng gió. Và… nôi phát sáng nhẹ."
+        ]
+      },
+      {
+        "title": "Người của biển",
+        "art": "assets/art-gemini/con-rong-chau-tien-p02.png",
+        "artAlt": "Lạc Long Quân chàng rồng hiền dạng người áo long xanh biển viền vảy bạc tóc xanh đen, đứng trên sóng dạy dân làng chài kéo lưới, cá bạc lấp lánh",
+        "caption": "Biển có chú rồng hiền.",
+        "paragraphs": [
+          "Biển có Lạc Long Quân. Chàng rồng hiền, áo xanh màu nước.",
+          "Sóng to, chàng dẹp. Dân chài thiếu cá, chàng chỉ chỗ thuyền ra."
+        ]
+      },
+      {
+        "title": "Người của núi",
+        "art": "assets/art-gemini/con-rong-chau-tien-p03.png",
+        "artAlt": "Âu Cơ nàng tiên áo lụa hồng đất tóc đen dài cài hoa đào, ngồi cạnh nhà tranh dạy các bà mẹ ươm dâu non, kén tằm trắng trong khay tre",
+        "caption": "Núi có nàng tiên dịu.",
+        "paragraphs": [
+          "Núi có Âu Cơ. Nàng tiên dịu dàng, áo hồng như hoa đào.",
+          "Nàng dạy trồng dâu, nuôi tằm. Kén trắng như những vì sao nhỏ."
+        ]
+      },
+      {
+        "title": "Gặp nhau nơi bờ biển",
+        "art": "assets/art-gemini/con-rong-chau-tien-p04.png",
+        "artAlt": "Bờ biển nắng sớm, Lạc Long Quân và Âu Cơ đứng nói chuyện cạnh thuyền con, sóng vẽ hoa trắng, chim biển bay vòng trên trời xanh",
+        "caption": "Sóng hát. Mây dừng lại.",
+        "paragraphs": [
+          "Một sớm, chàng rồng ghé bờ. Nàng tiên đang nhặt vỏ ốc.",
+          "Hai người nói chuyện từ trưa tới tối. Sóng hát nền mãi. Mây cũng dừng nghe."
+        ]
+      },
+      {
+        "title": "Đám cưới bên sóng",
+        "art": "assets/art-gemini/con-rong-chau-tien-p05.png",
+        "artAlt": "Đám cưới đơn sơ trên bãi cát, Lạc Long Quân và Âu Cơ chắp tay cúi chào dân làng quần áo nâu vá, dây hoa rừng đeo cổ hai người, hoàng hôn vàng",
+        "caption": "Một nhà, hai quê: núi và biển.",
+        "paragraphs": [
+          "Rồi hai người thành một nhà. Dân làng đắp bếp, treo dây hoa.",
+          "Nhà thì một. Mà quê thì hai: cha thuộc biển, mẹ thuộc non."
+        ]
+      },
+      {
+        "title": "Bọc trăm trứng",
+        "art": "assets/art-gemini/con-rong-chau-tien-p06.png",
+        "artAlt": "Âu Cơ ngồi bên giường tre đặt cái bọc tròn trắng ngà, hai tay ủ ấm, Lạc Long Quân ngồi gần nhìn, ánh nến vàng dịu",
+        "caption": "Nôi nhỏ… đếm mãi không hết.",
+        "paragraphs": [
+          "Âu Cơ sinh ra một bọc tròn. Trong đó… một trăm chiếc trứng ngà.",
+          "Hai người ủ bọc bằng hơi ấm. Ngày đếm, đêm cũng đếm.",
+          "Lên non xuống biển, một nhà trăm anh."
+        ]
+      },
+      {
+        "title": "Trăm tiếng cười",
+        "art": "assets/art-gemini/con-rong-chau-tien-p07.png",
+        "artAlt": "Trăm em bé khỏe mạnh tóc đen mượt chạy chơi trên bãi cỏ, có em áo xanh biển có em áo hồng núi, cha mẹ cười nhìn, hoa dại nở vàng",
+        "caption": "Một, hai… một trăm em!",
+        "paragraphs": [
+          "Bọc nở ra. Một trăm em bé khỏe re.",
+          "Tiếng cười như gió mùa. Cỏ dưới chân cũng nhuận màu."
+        ]
+      },
+      {
+        "title": "Trẻ lớn nhanh",
+        "art": "assets/art-gemini/con-rong-chau-tien-p08.png",
+        "artAlt": "Các em bé lớn dần thành thiếu niên, nhóm áo xanh tập bơi thuyền trên vũng, nhóm áo hồng leo đồi hái lá, cha mẹ đứng giữa hướng dẫn",
+        "caption": "Trẻ khôn lớn từng ngày.",
+        "paragraphs": [
+          "Trẻ lớn như tre lên. Nhà ở chật dần.",
+          "Em thì mê sóng. Em thì mê mây. Ai cũng có một chút núi, một chút biển."
+        ]
+      },
+      {
+        "title": "Chuyện khó nói",
+        "art": "assets/art-gemini/con-rong-chau-tien-p09.png",
+        "artAlt": "Đêm trăng, Lạc Long Quân và Âu Cơ ngồi trên phiến đá bờ biển nói chuyện nghiêm túc, tay trong tay, sóng lặng, sao trời",
+        "caption": "“Biển gọi mình… núi gọi mình…”",
+        "paragraphs": [
+          "Một đêm, hai người ngồi nói chuyện khó.",
+          "Chàng: “Mình thuộc biển.” Nàng: “Mình thuộc non.”",
+          "Ở chung một chỗ, thì một người luôn nhớ quê."
+        ]
+      },
+      {
+        "title": "Chia hai ngả",
+        "art": "assets/art-gemini/con-rong-chau-tien-p10.png",
+        "artAlt": "Năm mươi người con áo xanh theo cha xuống thuyền buồm ra khơi, năm mươi người áo hồng theo mẹ lên triền đồi, hai dòng người vẫy tay nhau, nắng sớm",
+        "caption": "Năm mươi xuống biển. Năm mươi lên non.",
+        "paragraphs": [
+          "Hai người bàn ra một ý: chia nhau mà đi.",
+          "Năm mươi em theo cha về biển. Năm mươi em theo mẹ lên non.",
+          "Lên non xuống biển, mỗi ngả một phương.",
+          "Không phải xa lìa. Là cùng sống, mỗi người ở quê mình."
+        ]
+      },
+      {
+        "title": "Học sóng, học thuyền",
+        "art": "assets/art-gemini/con-rong-chau-tien-p11.png",
+        "artAlt": "Lạc Long Quân dạy các con áo xanh buộc buồm, gỡ lưới, sóng bạc, cá đầy khoang thuyền gỗ, nắng muối",
+        "caption": "Biển dạy sức mạnh.",
+        "paragraphs": [
+          "Ở biển, cha dạy buộc buồm, đọc mây.",
+          "Gió chở thuyền đi xa. Cá đầy khoang. Vai em rắn như dây thừng."
+        ]
+      },
+      {
+        "title": "Học lúa, học chim",
+        "art": "assets/art-gemini/con-rong-chau-tien-p12.png",
+        "artAlt": "Âu Cơ dạy các con áo hồng gieo hạt lúa nương, gùi tre đầy bông lúa, sương núi mỏng, chim rừng bay qua nương lúa non xanh",
+        "caption": "Núi dạy sự nhẫn nại.",
+        "paragraphs": [
+          "Ở non, mẹ dạy ướp giống, chờ mưa.",
+          "Lúa lên chậm mà chắc. Chim rừng dạy tiếng hay cho trẻ."
+        ]
+      },
+      {
+        "title": "Nhìn nhau từ xa",
+        "art": "assets/art-gemini/con-rong-chau-tien-p13.png",
+        "artAlt": "Một em bé áo hồng đứng trên lưng núi chỉ tay về phía biển xa có cánh buồm nhỏ, mẹ Âu Cơ ôm vai, mây trắng lững lờ",
+        "caption": "“Kia, nhà em con kia.”",
+        "paragraphs": [
+          "Chiều nào, em núi cũng chỉ tay ra xa.",
+          "Mẹ nói: “Kia, nhà em con. Biển ấy.”",
+          "Biển kia, em bò đang thả buồm qua sóng."
+        ]
+      },
+      {
+        "title": "Quà qua lại",
+        "art": "assets/art-gemini/con-rong-chau-tien-p14.png",
+        "artAlt": "Hai nhóm người áo xanh và áo hồng trao gùi muối trắng và gùi măng cho nhau bên lửa trại nhỏ ở chân đèo, khói lam bay nhẹ",
+        "caption": "Muối lên núi. Măng xuống biển.",
+        "paragraphs": [
+          "Cháu biển gửi muối lên núi. Cháu núi gửi măng xuống biển.",
+          "Gặp nhau ở chân đèo, ai cũng gọi: “Em! Anh!”"
+        ]
+      },
+      {
+        "title": "Ngày hẹn về bãi cũ",
+        "art": "assets/art-gemini/con-rong-chau-tien-p15.png",
+        "artAlt": "Ngày lễ, một trăm người áo xanh áo hồng sum họp trên bãi biển cũ, đốt lửa lớn, múa vòng quanh lửa, cha mẹ đứng giữa mỉm cười, đêm sao",
+        "caption": "Trăm người về đúng hẹn.",
+        "paragraphs": [
+          "Ngày hẹn, cả trăm về đúng bãi cát cũ.",
+          "Lửa lớn lên. Vòng múa rộng mãi. Tiếng “em ơi, anh ơi” rộn rã.",
+          "Lên non xuống biển, vẫn một mái nhà."
+        ]
+      },
+      {
+        "title": "Người Việt mình",
+        "art": "assets/art-gemini/con-rong-chau-tien-p16.png",
+        "artAlt": "Buổi sáng làng Việt, trẻ em thả diều trên triền đê, diều vẽ hình rồng nhỏ và chim tiên, ruộng lúa xanh nối ra biển xa, nắng mới",
+        "caption": "Con Rồng cháu Tiên — là mình đó.",
+        "paragraphs": [
+          "Từ đó, người Việt mình ở khắp non và biển.",
+          "Con diều đầu đê bay cao. Trên diều, bé vẽ rồng và chim tiên.",
+          "Ở hai đầu non biển, vẫn nghe nhau thở."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Thân thế hai nhân vật", "kind": "giữ", "orig": "Lạc Long Quân thần rồng biển, Âu Cơ tiên núi", "pt": "Chàng rồng hiền áo xanh biển, nàng tiên áo hồng đào", "note": "Trang phục cố định màu để tranh nhất quán." },
+    { "beat": "Cách gặp gỡ", "kind": "đổi giọng kể", "orig": "Kể ngắn: gặp nhau, nên duyên", "pt": "Gặp nhau buổi sáng bờ biển, nói chuyện từ trưa tới tối", "note": "Cho trẻ cảm được tình cảm nảy nở tự nhiên." },
+    { "beat": "Bọc trăm trứng", "kind": "giữ", "orig": "Âu Cơ sinh bọc trăm trứng, ấp nở trăm con", "pt": "Bọc tròn trắng ngà, hai người ủ ấm, đếm ngày đêm", "note": "Giữ chi tiết kỳ ảo đặc trưng của truyền thuyết." },
+    { "beat": "Lý do chia con", "kind": "giữ", "orig": "Cha thuộc nước, mẹ thuộc núi, khó ở chung", "pt": "“Ở chung một chỗ, thì một người luôn nhớ quê”", "note": "Diễn đạt nhẹ, không ai có lỗi." },
+    { "beat": "Chia hai ngả", "kind": "giữ", "orig": "Năm mươi theo cha, năm mươi theo mẹ", "pt": "Như gốc, thêm câu “không phải xa lìa”", "note": "Gọt bớt nỗi buồn chia ly cho bé." },
+    { "beat": "Quà qua lại", "kind": "thêm", "orig": "Không có — hai bên hẹn giúp đỡ nhau", "pt": "Muối lên núi, măng xuống biển, gặp nhau chân đèo", "note": "Biến lời hẹn thành hình ảnh đời thường." },
+    { "beat": "Ngày sum họp", "kind": "thêm", "orig": "Không có", "pt": "Ngày hẹn trăm người về bãi cũ, đốt lửa múa vòng", "note": "Cho điệp khúc kết một khoảnh khắc ấm." },
+    { "beat": "Câu kết danh xưng", "kind": "giữ", "orig": "Người Việt tự hào là con Rồng cháu Tiên", "pt": "Con diều vẽ rồng và chim tiên bay trên đê", "note": "Đổi lời khẳng định thành hình ảnh bé tự nhận diện." }
+  ],
+  "seedSentence": "Ở hai đầu non biển, vẫn nghe nhau thở.",
+  "glossary": [
+    { "term": "bọc trứng", "note": "tổ trứng nằm chung trong một lớp màng mềm" },
+    { "term": "kén tằm", "note": "tổ tằm nhả tơ để hóa bướm, lấy tơ dệt lụa" },
+    { "term": "đèo", "note": "chỗ thấp của núi để đường đi xuyên qua" }
+  ]
+}

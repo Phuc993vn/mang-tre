@@ -1,0 +1,211 @@
+{
+  "slug": "kien-va-bo-cau",
+  "title": "Kiến và Chim Bồ Câu",
+  "subtitle": "Aesop · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 6,
+  "origin": {
+    "name": "Aesop — “Kiến và Chim Bồ Câu” (khoảng thế kỷ 6 TCN)",
+    "detail": "Ngụ ngôn Hy Lạp cổ của Aesop, truyền qua các bản Phaedrus và dịch bản tiếng Anh cổ (đều public domain). Bản gốc dưới đây dịch trung thành nút cốt ngụ ngôn.",
+    "license": "Public domain (cổ điển)"
+  },
+  "cover": "assets/art-gemini/kien-va-bo-cau-cover.jpg",
+  "coverAlt": "Bờ suối sáng sớm, chim bồ câu xám ánh xanh đậu trên cành thấp buông một chiếc lá bàng đỏ xuống dòng nước, kiến nâu đỏ nhỏ đang bám lá, nắng loang vàng",
+  "original": {
+    "label": "Bản ngụ ngôn cổ (dịch trung thành)",
+    "paragraphs": [
+      "Một chú kiến khát nước xuống bờ suối uống, trượt chân rơi xuống nước. Chim bồ câu đậu trên cành cây gần đó thấy vậy, bẻ một chiếc lá thả xuống suối. Kiến bò lên lá, lá trôi vào bờ, kiến thoát nạn.",
+      "Ít lâu sau, có người thợ săn giương dây bẫy định bắt chim bồ câu. Chú kiến thấy ngay, bò tới cắn vào chân người thợ săn một cái. Người giật mình làm rơi dây bẫy, tiếng động khiến bồ câu bay mất, thoát nạn.",
+      "Bài học: người từng giúp mình, mình đừng quên; việc nhỏ làm đúng lúc cũng cứu được bạn."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Giúp nhau một tí",
+    "sections": [
+      {
+        "title": "Chiếc thuyền lá đỏ",
+        "art": "assets/art-gemini/kien-va-bo-cau-p01.png",
+        "artAlt": "Một chiếc lá bàng đỏ năm thuỳ trôi nhẹ trên mặt suối trong như thuyền nhỏ, soi bóng, nắng sớm lấp loáng",
+        "caption": "Có một chiếc thuyền không ai lái.",
+        "paragraphs": [
+          "Dòng suối có một chiếc thuyền đỏ. Thuyền làm bằng… một chiếc lá bàng.",
+          "Lá trôi chầm chậm. Không ai lái. Không ai chèo."
+        ]
+      },
+      {
+        "title": "Đàn kiến đi làm",
+        "art": "assets/art-gemini/kien-va-bo-cau-p02.png",
+        "artAlt": "Hàng kiến nâu đỏ đi đều trên cành cây mang hạt, sương còn treo trên tơ nhện, bờ suối rực nắng",
+        "caption": "Sớm nào đàn cũng đi làm.",
+        "paragraphs": [
+          "Bờ suối là đường đi quen của đàn kiến. Sớm nào cũng rần rật.",
+          "Kiến Út đi cuối hàng, gánh hạt bé hơn mình."
+        ]
+      },
+      {
+        "title": "Út ngước nhìn mây",
+        "art": "assets/art-gemini/kien-va-bo-cau-p03.png",
+        "artAlt": "Kiến Út nâu đỏ đứng trên sỏi tròn ngước nhìn đám mây trắng bồng bềnh, quên cả hàng đàn, hạt trên vai nghiêng",
+        "caption": "Mây đẹp quá… quên cả đường.",
+        "paragraphs": [
+          "Kiến Út hay ngước mây. Hôm nay mây như bông gòn trắng.",
+          "Đang ngẩn ngơ, chân khẽ trượt. Ôi thôi!"
+        ]
+      },
+      {
+        "title": "Tõm!",
+        "art": "assets/art-gemini/kien-va-bo-cau-p04.png",
+        "artAlt": "Kiến Út chới với trên mặt nước, vòng tròn sóng lan ra, sủi bọt li ti, cọng rơm trôi gần",
+        "caption": "Nước lạnh… sưởi sao đâu?",
+        "paragraphs": [
+          "Tõm! Út rơi xuống nước. Lạnh toát.",
+          "Chân bé quẹt mãi mà không chạm đáy. Sóng nhỏ đẩy Út xa bờ."
+        ]
+      },
+      {
+        "title": "Cọng rơm trôi",
+        "art": "assets/art-gemini/kien-va-bo-cau-p05.png",
+        "artAlt": "Kiến Út bám chặt cọng rơm vàng trôi giữa dòng, dòng nước xanh vẽ xoáy nhẹ, rễ cây rủ xuống mé nước",
+        "caption": "Bám vào cọng rơm mong manh.",
+        "paragraphs": [
+          "May có cọng rơm trôi tới. Út bám chặt lấy.",
+          "Rơm chở Út trôi đi. Dòng nước dài quá."
+        ]
+      },
+      {
+        "title": "Chim bồ câu uống nước",
+        "art": "assets/art-gemini/kien-va-bo-cau-p06.png",
+        "artAlt": "Chim bồ câu xám ánh xanh cổ ánh tím cúi đầu uống nước bên bờ suối, bóng in trên mặt nước, cành cây thấp rủ lá",
+        "caption": "Có ai đó đang uống nước gần đó.",
+        "paragraphs": [
+          "Bờ kia, chim bồ câu đang cúi uống nước. Bộ lông ánh xanh tím.",
+          "Chim nghe tiếng khẽ: “Í ơi… í ơi…”"
+        ]
+      },
+      {
+        "title": "Chiếc lá thả xuống",
+        "art": "assets/art-gemini/kien-va-bo-cau-p07.png",
+        "artAlt": "Bồ câu nghiêng đầu ngắt chiếc lá bàng đỏ từ cành, lá rơi xoay tròn xuống nước đúng cạnh kiến trên cọng rơm",
+        "caption": "Xoay tròn… lá đáp xuống nước.",
+        "paragraphs": [
+          "Bồ câu nhìn xuống, hiểu ngay. Chim ngắt một chiếc lá bàng đỏ.",
+          "Lá rơi xoay tròn. Rồi… lộp! Lá đáp xuống sát cọng rơm.",
+          "Giúp nhau một tí, sóng cũng dừng chân."
+        ]
+      },
+      {
+        "title": "Leo lên thuyền lá",
+        "art": "assets/art-gemini/kien-va-bo-cau-p08.png",
+        "artAlt": "Kiến Út leo từ cọng rơm sang chiếc lá bàng đỏ, chân chèo nhẹ trên nước, sóng nhỏ xòe quanh mép lá",
+        "caption": "Chèo bằng sáu chân bé xíu.",
+        "paragraphs": [
+          "Út bò sang lá. Lá nghiêng nhẹ, lại cân bằng.",
+          "Sáu chân bé chèo chèo. Thuyền đỏ tiến vào bờ."
+        ]
+      },
+      {
+        "title": "Lên bờ an toàn",
+        "art": "assets/art-gemini/kien-va-bo-cau-p09.png",
+        "artAlt": "Kiến Út đứng run run trên hòn sỏi khô, rơm ướt, vẫy râu lên cảm ơn bồ câu đang đậu cành trên, nắng vàng",
+        "caption": "“Cảm ơn chị chim!”",
+        "paragraphs": [
+          "Chân Út chạm đáy. Đất thơm, cát ấm. Thoát thật rồi!",
+          "Út vẫy râu: “Cảm ơn chị chim!”",
+          "Bồ câu gật đầu, cánh phe phẩy bay đi."
+        ]
+      },
+      {
+        "title": "Ngày hôm sau",
+        "art": "assets/art-gemini/kien-va-bo-cau-p10.png",
+        "artAlt": "Bồ câu đậu trên cành thấp tìm hạt, trời trong, bụi hoa vàng ven bờ suối",
+        "caption": "Một ngày như mọi ngày.",
+        "paragraphs": [
+          "Hôm sau, bồ câu lại ghé bờ suối tìm hạt.",
+          "Chim hát khẽ. Út cũng ra làm như thường lệ."
+        ]
+      },
+      {
+        "title": "Người đặt lưới",
+        "art": "assets/art-gemini/kien-va-bo-cau-p11.png",
+        "artAlt": "Một người đàn ông gầy đội nón tre áo xám nâu đứng sau bụi cây căng tấm lưới dây mỏng giữa hai cọc tre gần gốc cây bồ câu đậu, nhìn trộm lên cành",
+        "caption": "Có người giăng lưới dưới gốc.",
+        "paragraphs": [
+          "Bất ngờ, có người ra chỗ gốc cây. Người ấy căng một tấm lưới.",
+          "Lưới mỏng như khói. Mắt người nhìn lên cành… nơi bồ câu đậu."
+        ]
+      },
+      {
+        "title": "Út trông thấy",
+        "art": "assets/art-gemini/kien-va-bo-cau-p12.png",
+        "artAlt": "Kiến Út trên vỏ cây tròn mắt nhìn tấm lưới và người đội nón dưới gốc, râu cong dựng lên",
+        "caption": "Út biết chị chim chưa hay!",
+        "paragraphs": [
+          "Út đang làm gần đó. Trông thấy hết.",
+          "Chị chim vẫn mải nhặt hạt. Nguy quá!"
+        ]
+      },
+      {
+        "title": "Chạy nhanh nhất đời",
+        "art": "assets/art-gemini/kien-va-bo-cau-p13.png",
+        "artAlt": "Kiến Út phi như tên qua các cọng cỏ cao, bóng kiến nhỏ lướt, các hạt sương văng khỏi lá cỏ",
+        "caption": "Sáu chân chạy như bay.",
+        "paragraphs": [
+          "Út bỏ cả hạt đang gánh. Chạy!",
+          "Chạy nhanh nhất đời. Cọng cỏ cũng phải nghiêng."
+        ]
+      },
+      {
+        "title": "Cạp một cái nhẹ",
+        "art": "assets/art-gemini/kien-va-bo-cau-p14.png",
+        "artAlt": "Kiến Út cắn nhẹ vào mắt cá chân người đội nón đang giơ tay chuẩn bị giương lưới, người giật mình nhảy lên làm lưới đổ nhào",
+        "caption": "Cạp! Người giật mình đánh rơi lưới.",
+        "paragraphs": [
+          "Tới nơi, Út cạp nhẹ một cái. Vào đúng mắt cá chân.",
+          "“Ái cha!” Người giật nảy, đánh rơi tấm lưới.",
+          "Giúp nhau một tí, lưới rơi đúng lúc.",
+          "Tiếng lưới rơi làm chim giật mình."
+        ]
+      },
+      {
+        "title": "Cánh chim vụt bay",
+        "art": "assets/art-gemini/kien-va-bo-cau-p15.png",
+        "artAlt": "Bồ câu tung cánh bay lên trời xanh khỏi cành cây, chiếc lưới nằm chồng xuống cỏ, người đội nón xoa chân ngơ ngác nhìn theo",
+        "caption": "Phập phồng… rồi chỉ còn mây.",
+        "paragraphs": [
+          "Bồ câu giật cánh, vụt lên cao. Trời xanh lại tinh sạch.",
+          "Người thu lưới, xoa chân, lủi thủi về.",
+          "Giúp nhau một tí, rừng cứ xanh mãi."
+        ]
+      },
+      {
+        "title": "Hai bạn trên cành nắng",
+        "art": "assets/art-gemini/kien-va-bo-cau-p16.png",
+        "artAlt": "Chiều nắng, bồ câu đậu cạnh kiến Út trên cành cây, chim nghiêng đầu gần kiến như thì thầm, lá bàng đỏ còn đọng trên tán, gió nhẹ",
+        "caption": "Lá nhỏ, cắn nhỏ — mà bạn là cả trời.",
+        "paragraphs": [
+          "Chiều về, bồ câu tìm ra kẻ đã cứu mình. Một chấm bé trên cành.",
+          "Chim nghiêng đầu. Út vẫy râu. Hai bạn ngồi nắng rất lâu.",
+          "Chuyện nhỏ xíu, làm đúng lúc, cũng thành chuyện lớn."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Nguyên nhân rơi nước", "kind": "giữ", "orig": "Kiến xuống suối uống, trượt chân rơi xuống nước", "pt": "Út ngước mây đẹp, quên đường, chân trượt", "note": "Cho nhân vật thói quen dễ thương dẫn tới tai nạn." },
+    { "beat": "Cứu trợ", "kind": "giữ", "orig": "Bồ câu thả lá xuống, kiến leo lên lá trôi vào bờ", "pt": "Giữ nguyên: lá bàng đỏ rơi xoay tròn, chèo bằng sáu chân", "note": "Bổ sung chi tiết vận động cho bé hình dung được." },
+    { "beat": "Người thợ săn", "kind": "đổi nhẹ", "orig": "Thợ săn giương bẫy định bắt chim", "pt": "Người đặt lưới dây dưới gốc cây", "note": "Bỏ hình ảnh săn bắn; vẫn giữ mối nguy để bé căng mình." },
+    { "beat": "Cách cứu lại", "kind": "giữ", "orig": "Kiến cắn chân thợ săn, bẫy rơi, chim bay kịp", "pt": "Út cạp nhẹ mắt cá chân, lưới đổ nhào", "note": "Kết cục y nguyên, chỉ làm dịu độ cắn." },
+    { "beat": "Kết cục người", "kind": "đổi nhẹ", "orig": "Thợ săn bỏ đi", "pt": "Người thu lưới xoa chân lủi thủi về", "note": "Không ai bị hại — đúng tinh thần không rùng rợm." },
+    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "“Giúp nhau một tí” — lá nhỏ cứu bạn, cắn nhỏ cứu chim", "note": "Điệp khúc Leoz gói hai nhịp truyện đối xứng." },
+    { "beat": "Bài học cuối", "kind": "bỏ", "orig": "“Việc nhỏ làm đúng lúc cũng cứu được bạn”", "pt": "Hai bạn ngồi nắng trên cành, không ai giảng", "note": "Chuyển bài học thành khoảnh khắc." },
+    { "beat": "Vật mồi", "kind": "thêm", "orig": "Không có", "pt": "Mở bằng chiếc thuyền lá đỏ không ai lái", "note": "Câu tò mò kéo bé vào truyện." }
+  ],
+  "seedSentence": "Chuyện nhỏ xíu, làm đúng lúc, cũng thành chuyện lớn.",
+  "glossary": [
+    { "term": "bờ suối", "note": "mép đất cạnh dòng suối" },
+    { "term": "lưới", "note": "tấm dây mắt nhỏ để vây bắt chim" },
+    { "term": "mắt cá chân", "note": "chỗ lõm nhỏ phía trên bàn chân" }
+  ]
+}

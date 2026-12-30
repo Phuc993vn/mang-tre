@@ -1,0 +1,213 @@
+{
+  "slug": "sua-tich-dua-hau",
+  "title": "Sự Tích Dưa Hấu",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 6,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Mai An Tiêm",
+    "detail": "Truyện cổ lưu truyền trong kho tàng dân gian Việt Nam về Mai An Tiêm và sự tích quả dưa hấu, nằm trong các tập truyện cổ tích public domain. Bản gốc dưới đây kể lại trung thành nút cốt cổ.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/sua-tich-dua-hau-cover.jpg",
+  "coverAlt": "Mai An Tiêm chàng trai áo nâu ôm một quả dưa tròn sọc xanh trên bãi cát trắng đảo hoang, sau lưng vườn dây dưa xanh mướt trải dài ra biển, chiều vàng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Mai An Tiêm là chàng trai được vua Hùng nhận nuôi trong thành, càng lớn càng thông thái. Vua hỏi công lao, An Tiêm thưa rằng của cải trong nhà đều là của vua ban chứ không phải tự tay mình làm ra. Vua giận, cho đày An Tiêm ra đảo hoang ngoài biển.",
+      "Ở đảo, An Tiêm đào củi, bắt cá, tự lo được nơi ở. Một ngày có con chim bay đến nhả ra một hột đen. An Tiêm gieo hột ấy xuống cát, chăm bón ngày đêm. Dây mọc lan, hoa nở vàng, kết ra những quả tròn xanh sọc.",
+      "Quả chín, An Tiêm bổ ra thấy ruột đỏ, hạt đen, nếm rất ngọt mát, gọi là dưa hấu. Thuyền buôn qua đảo lấy nước ngọt, An Tiêm biếu dưa. Thương nhân đem dưa về dâng vua.",
+      "Vua biết An Tiêm đã tự tay làm ra của, cho đón về, khen ngợi và ban thưởng. Từ đó dưa hấu truyền khắp nơi, giống dưa vẫn gọi là hạt của An Tiêm."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Hạt đen, mầm xanh",
+    "sections": [
+      {
+        "title": "Quả dưa giữa bãi cát",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p01.png",
+        "artAlt": "Một quả dưa tròn sọc xanh đậm nhạt nằm giữa bãi cát trắng óng dưới nắng, xung quanh vài cọng cỏ biển, bóng đổ mềm hình trái tim",
+        "caption": "Giữa cát trắng, một vệt xanh.",
+        "paragraphs": [
+          "Giữa bãi cát trắng có một vệt xanh. Một quả tròn, sọc vằn hai màu.",
+          "Quả nằm im như chiếc gối nhỏ của đảo. Đâu ra mà có nhỉ?"
+        ]
+      },
+      {
+        "title": "Chàng trai trong thành",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p02.png",
+        "artAlt": "Mai An Tiêm chàng trai trẻ tóc đen buộc thấp áo nâu vải thô đứng trong sân thành cổ đá rêu, tay cầm cuốn sách tre, ánh sáng sớm",
+        "caption": "An Tiêm học giỏi, ở trong thành.",
+        "paragraphs": [
+          "Chuyện bắt đầu từ Mai An Tiêm. Chàng trai ấy lớn lên trong thành của vua Hùng.",
+          "Sách vở, kiếm cung, An Tiêm học gì cũng thuộc. Vua thương như con."
+        ]
+      },
+      {
+        "title": "Câu trả lời thẳng",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p03.png",
+        "artAlt": "An Tiêm đứng nghiêm chắp tay thưa với vua Hùng trung niên râu đen ngồi trên ghế gỗ chạm, các quan đứng hai bên, sân cung sáng sớm",
+        "caption": "“Của biếu… không bằng của làm.”",
+        "paragraphs": [
+          "Một hôm vua hỏi: “Con có của gì tự tay mình làm ra?”",
+          "An Tiêm thưa: “Của người cho, chẳng bằng của mình làm.” Vua trầm ngâm. Mặt vua nghiêm dần."
+        ]
+      },
+      {
+        "title": "Con thuyền ra đảo",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p04.png",
+        "artAlt": "Chiếc thuyền gỗ đơn sơ buồm nâu đưa An Tiêm áo nâu ngồi nhìn về phía đảo nhỏ xanh mờ xa, biển sáng sớm, sóng lăn tăn",
+        "caption": "Thuyền đưa chàng ra xa.",
+        "paragraphs": [
+          "Vua bảo: “Vậy con ra đảo, tự làm lấy của mình.”",
+          "Thuyền rời bến. Bờ biển thành nhỏ dần. Chỉ còn nước, và một hòn đảo xa."
+        ]
+      },
+      {
+        "title": "Ngày đầu đảo hoang",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p05.png",
+        "artAlt": "An Tiêm xắn tay áo đào cát tìm nước ngọt cạnh gốc dừa nghiêng, vài con còng chạy trên cát, lều lá nhỏ mới dựng, nắng gắt",
+        "caption": "Đào cát, bắt cá, dựng liều.",
+        "paragraphs": [
+          "Đảo chỉ có cát, gió, và tiếng sóng. An Tiêm đào cát tìm nước ngọt.",
+          "Ban đêm chàng nằm lều lá, nghe sóng dạo mãi ngoài xa. Mỏi thật đấy. Nhưng tay vẫn tiếp."
+        ]
+      },
+      {
+        "title": "Chim trời cho hạt",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p06.png",
+        "artAlt": "Một chú chim nhỏ lông xanh coban ngực vàng đậu trên cành khô, mỏ nhả ra hạt đen nhỏ lấp lánh rơi xuống lòng bàn tay An Tiêm ngước nhìn",
+        "caption": "Cạch! Hạt đen rơi xuống tay.",
+        "paragraphs": [
+          "Sáng hôm ấy, một chú chim xanh đậu xuống. Cạch! Hạt đen rơi vào lòng bàn tay chàng.",
+          "An Tiêm nhìn hạt. Hạt nhỏ bằng hạt đỗ, đen bóng. “Mình gieo em nhé.”",
+          "Hạt đen, mầm xanh, đâu cũng thành vườn."
+        ]
+      },
+      {
+        "title": "Gieo hạt xuống cát",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p07.png",
+        "artAlt": "An Tiêm quỳ gối dùng tay vạch từng luống cát ẩm thẳng tắp, thả hạt đen vào từng hố nhỏ, ánh chiều vàng nhạt trải dài",
+        "caption": "Dòng cát thành từng luống.",
+        "paragraphs": [
+          "Chàng vạch cát thành luống. Hạt được đặt xuống, hôn hôn lớp cát mát.",
+          "Hạt đen, mầm xanh, cát cũng thành vườn.",
+          "Biết đâu nhỉ? Cát mà. Chàng cười một mình, tưới gáo nước cuối."
+        ]
+      },
+      {
+        "title": "Tưới gáo, chờ mầm",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p08.png",
+        "artAlt": "An Tiêm đổ gáo gỗ nước trong tưới lên luống cát, giọt nước bay lấp lánh trước nắng, hàng rào cành cây mới dựng quanh vườn nhỏ",
+        "caption": "Gáo nước nghiêng. Rột rột.",
+        "paragraphs": [
+          "Mỗi sáng một gáo nước. Rột rột, cát uống xong lại khô.",
+          "An Tiêm làm hàng rào bằng cành cây. Gió tới, rào kêu lệch bốp. Vườn nhỏ nằm im sau rào."
+        ]
+      },
+      {
+        "title": "Mầm nhô, hoa vàng",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p09.png",
+        "artAlt": "Dây dưa non bò dài trên cát, lá xanh răng cưa, những bông hoa vàng nhỏ xíu hé mở, ong vàng bay lượn, An Tiêm ngồi cạnh vườn nhìn hoa mỉm cười",
+        "caption": "Sớm nào cũng có mầm mới.",
+        "paragraphs": [
+          "Rồi một sớm, mầm nhô lên. Xanh mướt, còn dính vỏ hạt.",
+          "Dây bò dài thêm mỗi ngày. Hoa vàng nở rộ. Ong bay tới vo vo."
+        ]
+      },
+      {
+        "title": "Quả tròn lớn dần",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p10.png",
+        "artAlt": "Những quả dưa non sọc xanh nằm dưới tán lá dưa rộng, một quả to tròn bóng nổi giữa lá, An Tiêm nằm ngủ cạnh vườn ban đêm trăng",
+        "caption": "Quả lớn dần như bóng trăng.",
+        "paragraphs": [
+          "Sau hoa là quả. Quả nhỏ bằng nắm tay, rồi bằng cái nồi.",
+          "Đêm nào An Tiêm cũng nằm cạnh vườn. Quả tròn soi bóng trăng."
+        ]
+      },
+      {
+        "title": "Bộp bộp! Quả chín",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p11.png",
+        "artAlt": "An Tiêm gõ ngón tay lên quả dưa to sọc xanh, bên cạnh quả bổ đôi để lộ ruột đỏ tươi hạt đen bóng, giọt nước đỏ lăn long lanh, nắng chiều",
+        "caption": "Gõ bộp bộp là quả chín.",
+        "paragraphs": [
+          "An Tiêm gõ thử. Bộp bộp! Tiếng đặc quá.",
+          "Chàng bổ đôi. Ồ! Ruột đỏ như lụa, hạt đen li ti.",
+          "Thử một miếng. Ngọt, mát, thấm vào cổ họng khô."
+        ]
+      },
+      {
+        "title": "Thuyền buôn ghé đảo",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p12.png",
+        "artAlt": "Thuyền buôn gỗ buồm nâu đậu sát bãi cát, thương nhân mập vui vẻ đội nón lá áo chàm tươi cười nhận quả dưa từ tay An Tiêm đứng dưới bờ",
+        "caption": "“Cho anh thử quả đỏ này.”",
+        "paragraphs": [
+          "Một thuyền buôn ghé xin nước ngọt. An Tiêm biếu thêm quả đỏ.",
+          "Thương nhân cắn thử, mắt sáng cả lên. “Quả gì mà ngọt thế này?”",
+          "“Dưa hấu. Dưa trồng bằng mồ hôi và nước mưa.”"
+        ]
+      },
+      {
+        "title": "Quả dưa về kinh thành",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p13.png",
+        "artAlt": "Vua Hùng ngồi trên sập gỗ cầm múi dưa đỏ ngắm dưới đèn cung, các quan thì thầm kinh ngạc, khay gỗ đựng quả dưa sọc xanh đặt bên",
+        "caption": "Vua nếm một miếng… im lặng.",
+        "paragraphs": [
+          "Thương nhân mang dưa về dâng vua. Vua nếm một miếng.",
+          "Vua bỏ đũa xuống. “Vị này… quen quá.”",
+          "Người ta thưa: quả dưa từ đảo của An Tiêm."
+        ]
+      },
+      {
+        "title": "Vua đón An Tiêm",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p14.png",
+        "artAlt": "Thuyền lớn buồm đỏ ghé đảo, An Tiêm ôm sọt dưa đứng trên bãi cát mỉm cười, thủy thủ giăng buồm, vườn dưa xanh sau lưng",
+        "caption": "Thuyền lớn ra đón chàng.",
+        "paragraphs": [
+          "Vua cho thuyền ra đảo ngay. “Nay con đã có của tự tay mình làm.”",
+          "An Tiêm cúi đầu cảm ơn. Chàng xin phép mang theo… một túi hạt."
+        ]
+      },
+      {
+        "title": "Gieo hạt khắp làng",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p15.png",
+        "artAlt": "An Tiêm phát hạt đen cho đám trẻ quê khăn đỏ áo nâu trước sân làng, các em xòe tay đón hạt, vườn dưa xanh nối dài ra sau lũy tre",
+        "caption": "Hạt được chia cho mọi nhà.",
+        "paragraphs": [
+          "Về làng, An Tiêm mở túi hạt ra chia. Trẻ con xòe tay xếp hàng.",
+          "Hạt đen, mầm xanh, lòng hóa thành vườn.",
+          "Sớm nào cũng có giỏ gieo hạt rời cổng làng."
+        ]
+      },
+      {
+        "title": "Đêm hè chia dưa",
+        "art": "assets/art-gemini/sua-tich-dua-hau-p16.png",
+        "artAlt": "Đêm hè trăng vàng, trẻ em ngồi quanh chiếu tre ăn dưa đỏ, An Tiêm cười bổ quả dưa, đom đóm lấp lánh trên phên tre",
+        "caption": "Miếng ngọt nhất là miếng mình gieo.",
+        "paragraphs": [
+          "Tối hè, chiếu trải giữa sân. Quả dưa bổ ra, đỏ rực.",
+          "Trẻ con chờ từng miếng mát. Ngoài vườn, dây dưa đang leo tiếp hàng rào.",
+          "Ai tự gieo hạt, người ấy có miếng ngọt."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Lời An Tiêm đáp vua", "kind": "giữ", "orig": "“Được người cho chẳng bằng làm ra”", "pt": "“Của người cho, chẳng bằng của mình làm.”", "note": "Giữ nguyên nút cốt — câu nói định mệnh của nhân vật." },
+    { "beat": "Vua đày ra đảo", "kind": "đổi giọng kể", "orig": "Vua giận, đày An Tiêm ra đảo hoang như hình phạt", "pt": "Vua bảo “ra đảo tự làm lấy của mình” — nghe như một bài tập lớn", "note": "Bớt nặng nề cho phù hợp lứa tuổi; vẫn giữ hệ quả." },
+    { "beat": "Nguồn hạt giống", "kind": "giữ", "orig": "Chim bay đến nhả ra hột đen", "pt": "Chú chim xanh nhả hạt đen vào lòng bàn tay", "note": "Chim được mô tả cụ thể (xanh coban, ngực vàng) để tranh vẽ nhất quán." },
+    { "beat": "Chăm bón", "kind": "thêm", "orig": "Kể ngắn “chăm bón ngày đêm”", "pt": "Thêm cảnh tưới gáo, làm hàng rào, nằm cạnh vườn", "note": "Leoz-Studio cần nhịp cố gắng nhỏ lặp lại trước khi gặt." },
+    { "beat": "Tên quả dưa", "kind": "giữ", "orig": "Gọi là dưa hấu (tây qua)", "pt": "“Dưa hấu. Dưa trồng bằng mồ hôi và nước mưa.”", "note": "Bỏ tên gọi cũ “tây qua” để từ ngữ gần gũi với bé." },
+    { "beat": "Thuyền buôn", "kind": "giữ", "orig": "Thuyền buôn lấy nước, được biếu dưa, đem dâng vua", "pt": "Giữ nguyên vai trò cầu nối", "note": "Nhân vật vẽ vui tươi, mập mạp, đội nón lá cho dễ thương." },
+    { "beat": "Kết với vua", "kind": "giữ", "orig": "Vua đón về, khen, ban thưởng", "pt": "Vua đón về; An Tiêm xin mang theo túi hạt", "note": "Thưởng vật chất đổi thành thưởng hạt giống — khớp hạt giống kết." },
+    { "beat": "Cái kết", "kind": "thêm", "orig": "Dưa truyền khắp nơi", "pt": "Thêm cảnh chia hạt cho trẻ + đêm hè chia dưa", "note": "Khép bằng hình ảnh chia sẻ thay vì danh tiếng." }
+  ],
+  "seedSentence": "Ai tự gieo hạt, người ấy có miếng ngọt.",
+  "glossary": [
+    { "term": "đảo hoang", "note": "hòn đất giữa biển, chưa có người ở" },
+    { "term": "luống", "note": "rãnh đất thẳng để gieo hạt" },
+    { "term": "buồm", "note": "cánh vải lớn bắt gió đẩy thuyền đi" }
+  ]
+}

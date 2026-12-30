@@ -14,6 +14,11 @@ BOOKS = {
     "banh-chung-banh-giay": "banh-chung-banh-giay.json",
     "nang-tien-oc": "nang-tien-oc.json",
     "rua-va-tho": "rua-va-tho.json",
+    "sua-tich-dua-hau": "sua-tich-dua-hau.json",
+    "coc-kien-troi": "coc-kien-troi.json",
+    "con-rong-chau-tien": "con-rong-chau-tien.json",
+    "gio-va-mat-troi": "gio-va-mat-troi.json",
+    "kien-va-bo-cau": "kien-va-bo-cau.json",
 }
 VOICES = {
     "hoai-my": "vi-VN-HoaiMyNeural",
@@ -43,7 +48,7 @@ async def main():
     for slug in slugs:
         pages = page_texts(slug)
         for key, voice_name in VOICES.items():
-            d = ROOT / "public" / "assets" / "audio" / slug / key
+            d = ROOT / "assets" / "audio" / slug / key
             d.mkdir(parents=True, exist_ok=True)
             for pk, text in pages:
                 out = d / f"{pk}.mp3"

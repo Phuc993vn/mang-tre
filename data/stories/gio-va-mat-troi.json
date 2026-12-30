@@ -1,0 +1,212 @@
+{
+  "slug": "gio-va-mat-troi",
+  "title": "Gió và Mặt Trời",
+  "subtitle": "Aesop · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 6,
+  "origin": {
+    "name": "Aesop — “Gió Bắc và Mặt Trời” (khoảng thế kỷ 6 TCN)",
+    "detail": "Ngụ ngôn Hy Lạp cổ của Aesop, truyền qua các bản Phaedrus, La Fontaine và dịch bản tiếng Anh cổ (đều public domain). Bản gốc dưới đây dịch trung thành nút cốt ngụ ngôn.",
+    "license": "Public domain (cổ điển)"
+  },
+  "cover": "assets/art-gemini/gio-va-mat-troi-cover.jpg",
+  "coverAlt": "Trên đỉnh đèo nắng sớm, Gió hình người dải lụa xanh xám thổi phù phù và Mặt Trời vàng tròn tươi cười nhìn xuống bác lữ khách áo nâu vắt áo choàng trên vai đang bước qua đèo",
+  "original": {
+    "label": "Bản ngụ ngôn cổ (dịch trung thành)",
+    "paragraphs": [
+      "Gió Bắc và Mặt Trời cãi nhau xem ai mạnh hơn. Bấy giờ có một lữ khách mặc áo choàng đi qua đèo, hai bên liền thỏa thuận: ai làm được lữ khách cởi áo choàng trước, người ấy mạnh hơn.",
+      "Gió Bắc thổi hết sức, thổi càng mạnh thì khách càng ôm chặt áo choàng. Cuối cùng Gió đành bỏ cuộc.",
+      "Mặt Trời lúc ấy tỏa nắng ấm dịu, lữ khách lập tức cởi áo choàng vắt vai. Gió Bắc phải nhận là Mặt Trời mạnh hơn.",
+      "Bài học: thuyết phục bằng sự dịu dàng còn hơn ép buộc bằng sức mạnh."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Người cứ bước đi",
+    "sections": [
+      {
+        "title": "Chiếc áo trên móc tre",
+        "art": "assets/art-gemini/gio-va-mat-troi-p01.png",
+        "artAlt": "Một chiếc áo choàng nâu sòng vá nhẹ treo trên móc tre cạnh cửa nhà tranh, sương sớm còn đọng trên mái rạ, hàng cây lặng gió",
+        "caption": "Chiếc áo quen thuộc của bác khách.",
+        "paragraphs": [
+          "Câu chuyện này có một chiếc áo. Áo nâu, vai vá một miếng.",
+          "Áo treo trên móc, chờ một chuyến đi xa."
+        ]
+      },
+      {
+        "title": "Bác khách qua đèo",
+        "art": "assets/art-gemini/gio-va-mat-troi-p02.png",
+        "artAlt": "Bác lữ khách râu ngắn đội mũ tròn nâu mặc áo choàng vác gậy gỗ đi bộ trên đường đèo đá, túi vải đeo hông, sáng sớm xanh",
+        "caption": "Bác bước đi, phong trần một chút.",
+        "paragraphs": [
+          "Sáng ấy, bác lữ khách khoác áo lên đường. Đèo trước mặt dài tím mờ sương.",
+          "Gậy gỗ điểm từng bước. Từng bước một."
+        ]
+      },
+      {
+        "title": "Hai vị trên đỉnh đèo",
+        "art": "assets/art-gemini/gio-va-mat-troi-p03.png",
+        "artAlt": "Trên mây đỉnh đèo, Gió hình người dải lụa xanh xám má phồng và Mặt Trời vàng tròn tia nắng mềm đứng nhìn xuống bác khách nhỏ bé dưới đường, hai vị nhìn nhau tinh nghịch",
+        "caption": "Gió gặp Mặt Trời trên mây.",
+        "paragraphs": [
+          "Trên đỉnh đèo có hai vị. Gió và Mặt Trời.",
+          "“Mình khỏe hơn ông!” Gió nói. Mặt Trời chỉ cười, tròn và vàng."
+        ]
+      },
+      {
+        "title": "Cuộc thi nhỏ",
+        "art": "assets/art-gemini/gio-va-mat-troi-p04.png",
+        "artAlt": "Gió và Mặt Trời nhìn xuống bác khách đang mặc áo choàng bước giữa đèo, hai vị bắt tay thỏa thuận, mây trắng cuộn",
+        "caption": "“Ai làm bác cởi áo trước?”",
+        "paragraphs": [
+          "Mặt Trời chỉ xuống: “Kìa, bác khách mặc áo. Ai làm bác cởi áo trước?”",
+          "Gió gật ngay: “Chơi thế cũng được!”"
+        ]
+      },
+      {
+        "title": "Gió thổi phù phù",
+        "art": "assets/art-gemini/gio-va-mat-troi-p05.png",
+        "artAlt": "Gió thổi rào rào lá bay tứ tán, mũ bác khách sắp bay phải giữ tay, tóc râu tung, áo choàng bay phần phật",
+        "caption": "Phù phù! Mũ suýt bay.",
+        "paragraphs": [
+          "Gió hít một hơi sâu. Phù phù phù!",
+          "Lá bay tứ tán. Mũ bác suýt mất. Bác vội một tay giữ mũ.",
+          "Người cứ bước đi, gió nổi sau lưng."
+        ]
+      },
+      {
+        "title": "Gió càng mạnh",
+        "art": "assets/art-gemini/gio-va-mat-troi-p06.png",
+        "artAlt": "Gió cuộn thành dòng xoáy lớn cuốn bụi mù, bác khách cúi người cúc kín áo choàng, khăn quấn cổ, bước tạt vào mép đá né gió",
+        "caption": "Áo càng… chặt hơn.",
+        "paragraphs": [
+          "Gió nổi nóng, thổi mạnh gấp đôi. Bụi mù cả đoạn đèo.",
+          "Bác cúc áo thêm một hàng. Quấn kín khăn.",
+          "Người cứ bước đi, ôm chặt áo thôi.",
+          "Gió nhìn mà bồn chồn."
+        ]
+      },
+      {
+        "title": "Gió thổi mệt",
+        "art": "assets/art-gemini/gio-va-mat-troi-p07.png",
+        "artAlt": "Gió nằm dài trên đám mây thở hồng hộc, dải lụa xám rũ, lá cây rơi xuống lặng, bác khách phía dưới vẫn bước",
+        "caption": "Phù… gió hết hơi rồi.",
+        "paragraphs": [
+          "Thổi mãi, thổi mãi. Gió mệt thật rồi.",
+          "Gió ngồi sụp xuống mây, thở phù phù. Bác khách vẫn bước đều dưới đèo."
+        ]
+      },
+      {
+        "title": "Mặt Trời nhích lên",
+        "art": "assets/art-gemini/gio-va-mat-troi-p08.png",
+        "artAlt": "Mặt Trời nhích lên cao hơn, nắng vàng mật đổ xuống dốc đá ấm áp, hoa dại ven đường hé mở, bác khách ngước lên cảm nhận",
+        "caption": "Nắng vàng như mật ấm.",
+        "paragraphs": [
+          "Đến lượt Mặt Trời. Ngài chỉ nhích lên một chút.",
+          "Nắng đổ xuống vàng như mật. Đá đèo cũng thơm ra ngái."
+        ]
+      },
+      {
+        "title": "Bác tháo khăn",
+        "art": "assets/art-gemini/gio-va-mat-troi-p09.png",
+        "artAlt": "Bác khách lau mồ hôi trán, tháo khăn quấn cổ cầm trên tay, nắng nhẹ vàng, mát mặt, bác mỉm cười thở ra nhẹ nhõm",
+        "caption": "Trán bác bóng những giọt mồ hôi.",
+        "paragraphs": [
+          "Ấm dần lên. Trán bác lấm tấm mồ hôi.",
+          "Bác đứng lại, tháo khăn quấn cổ. Thở một hơi dài, dễ chịu."
+        ]
+      },
+      {
+        "title": "Áo được cởi ra",
+        "art": "assets/art-gemini/gio-va-mat-troi-p10.png",
+        "artAlt": "Bác khách cởi áo choàng vắt trên vai, vén hai tay áo trong, bước đi nhẹ nhõm giữa nắng vàng, mũ đội lại ngay ngắn",
+        "caption": "Bác cởi áo… vắt lên vai.",
+        "paragraphs": [
+          "Rồi bác cởi luôn áo choàng. Áo được vắt lên vai, bay nhẹ.",
+          "Người cứ bước đi, cởi áo mỉm cười.",
+          "Mặt Trời không nói gì. Chỉ sáng thêm một chút."
+        ]
+      },
+      {
+        "title": "Nghỉ chân dưới tán cây",
+        "art": "assets/art-gemini/gio-va-mat-troi-p11.png",
+        "artAlt": "Bác khách ngồi nghỉ dưới tán cây xanh mát bên đường, đặt gậy và bị đồ xuống cỏ, chia miếng bánh khô cho chú chim sẻ đậu gần, nắng loang qua lá",
+        "caption": "Nắng vừa đủ, gió cũng vừa đủ.",
+        "paragraphs": [
+          "Bác ngồi nghỉ dưới tán cây. Bánh khô ra, chia chú chim sẻ miếng.",
+          "Lá lay nhẹ. Là gió đấy — gió dịu hẳn lúc này."
+        ]
+      },
+      {
+        "title": "Gió hiểu ra",
+        "art": "assets/art-gemini/gio-va-mat-troi-p12.png",
+        "artAlt": "Gió ngồi cạnh Mặt Trời trên mây, gãi đầu ngượng nghịu, Mặt Trời cười hiền không đắc ý, hai vị nhìn xuống bác khách nhỏ bé dưới đèo",
+        "caption": "“Ông chỉ… tỏa sáng thôi mà.”",
+        "paragraphs": [
+          "Gió tròn mắt: “Ông làm gì thế?”",
+          "Mặt Trời cười: “Mình chỉ tỏa ấm thôi. Bác ấy tự cởi.”",
+          "Gió gãi đầu, hiểu ra một điều gì đó."
+        ]
+      },
+      {
+        "title": "Gió tập thổi dịu",
+        "art": "assets/art-gemini/gio-va-mat-troi-p13.png",
+        "artAlt": "Gió thổi nhẹ qua cánh đồng lúa làm bông lúa nghiêng êm, đẩy cánh thuyền buồm nhỏ trên sông êm ả, sấy những áo phơi trên dây",
+        "caption": "Thổi nhẹ cũng có việc tốt.",
+        "paragraphs": [
+          "Từ hôm đó, Gió tập thổi nhẹ.",
+          "Gió đẩy thuyền đi. Sấy áo trên dây. Hạ lúa nghiêng nghiêng chào."
+        ]
+      },
+      {
+        "title": "Hai vị cùng giúp",
+        "art": "assets/art-gemini/gio-va-mat-troi-p14.png",
+        "artAlt": "Chiều về, gió lành đưa bác khách qua hết đoạn đèo, nắng chiều nhuộm cam con đường, bóng bác dài trên đá, áo choàng vắt vai phất phơ",
+        "caption": "Gió đưa đường, nắng giữ ấm.",
+        "paragraphs": [
+          "Bác bước hết đèo khi trời chiều. Gió lành đưa lưng áo.",
+          "Nắng nhuộm cam con đường. Bác huýt sáo một câu."
+        ]
+      },
+      {
+        "title": "Áo về lại móc tre",
+        "art": "assets/art-gemini/gio-va-mat-troi-p15.png",
+        "artAlt": "Tối về, bác khách treo lại áo choàng lên móc tre cạnh cửa, đèn dầu vàng ấm, tách trà nóng bốc khói trên bàn gỗ",
+        "caption": "Áo treo lại móc, ấm sực.",
+        "paragraphs": [
+          "Tối đến nơi, bác treo áo lại móc tre quen thuộc.",
+          "Áo còn giữ mùi nắng của đường đèo."
+        ]
+      },
+      {
+        "title": "Câu chuyện bé kể",
+        "art": "assets/art-gemini/gio-va-mat-troi-p16.png",
+        "artAlt": "Đêm quán trọ, bác khách kể chuyện đèo cho nhóm trẻ ngồi quanh, ngoài song — cửa sổ trăng non, gió nhẹ lùa, nến vàng",
+        "caption": "Ai tỏa ấm, người quanh tự buông tay.",
+        "paragraphs": [
+          "Quán trọ đêm đó, bác kể cho mấy đứa trẻ nghe.",
+          "“Gió khỏe lắm. Nhưng mặt trời chỉ cần ấm thôi.”",
+          "Nghe xong, đứa nhỏ nhất buông tay khỏi cái áo đang níu."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Cuộc tranh tài", "kind": "giữ", "orig": "Gió và Mặt Trời tranh nhau xem ai mạnh hơn", "pt": "Hai vị trên mây thỏa thuận chơi một ván", "note": "Đổi tranh cãi thành chơi cho vui, không đối đầu gay gắt." },
+    { "beat": "Điều kiện thắng", "kind": "giữ", "orig": "Ai làm khách cởi áo choàng trước", "pt": "Giữ nguyên", "note": "Nút cốt trung tâm giữ y." },
+    { "beat": "Gió thổi", "kind": "giữ", "orig": "Thổi càng mạnh, khách càng ôm chặt áo", "pt": "Thêm mũ suýt bay, cúc thêm hàng, quấn kín khăn", "note": "Bóc tách từng bước cho bé nhìn thấy mỗi lần gió thất bại." },
+    { "beat": "Mặt Trời tỏa nắng", "kind": "giữ", "orig": "Nắng ấm dịu, khách cởi áo ngay", "pt": "Chia hai nhịp: tháo khăn trước, cởi áo sau", "note": "Kéo dài khoảnh khắc để bé nếm được nhịp ấm." },
+    { "beat": "Lời Mặt Trời", "kind": "thêm", "orig": "Không có lời", "pt": "“Mình chỉ tỏa ấm thôi. Bác ấy tự cởi.”", "note": "Thay cho câu chúc đạo lý cuối ngụ ngôn." },
+    { "beat": "Gió bỏ cuộc", "kind": "đổi giọng kể", "orig": "Gió đành nhận thua", "pt": "Gió gãi đầu hiểu ra, rồi tập thổi dịu làm việc tốt", "note": "Cho Gió một lối đi đẹp thay vì chỉ thua cuộc." },
+    { "beat": "Bài học cuối", "kind": "bỏ", "orig": "“Thuyết phục dịu dàng hơn ép buộc”", "pt": "Câu chuyện khép bằng cảnh đứa nhỏ buông tay khỏi áo đang níu", "note": "Leoz không giảng đạo — để hình ảnh tự nói." },
+    { "beat": "Nhân vật chiếc áo", "kind": "thêm", "orig": "Không có", "pt": "Áo mở đầu trên móc tre, khép lại trên móc tre", "note": "Vật mồi mở truyện theo đúng văn phong Leoz." }
+  ],
+  "seedSentence": "Ai tỏa ấm, người quanh tự buông tay.",
+  "glossary": [
+    { "term": "lữ khách", "note": "người đi đường xa, nghỉ dần từng trọ" },
+    { "term": "đèo", "note": "chỗ thấp của núi để đường đi xuyên qua" },
+    { "term": "phong trần", "note": "chịu nắng gió đường dài, tóc áo bụi bặm" }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "coc-kien-troi",
+  "title": "Cóc Kiện Trời",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 6,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Cóc kiện trời",
+    "detail": "Truyện cổ dân gian Việt Nam về con cóc dẫn đoàn bạn lên kiện trời xin mưa, lưu truyền trong các tập truyện cổ tích public domain. Bản gốc dưới đây kể lại trung thành nút cốt cổ.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/coc-kien-troi-cover.jpg",
+  "coverAlt": "Cóc ông bụng vàng đội lá sen đứng trên núi đá gõ cửa mây trắng, sau lưng đoàn bạn ong vàng cua đỏ gà ô chó vàng xếp hàng, mây cuộn quanh đỉnh núi, nắng vàng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Xảy ra hạn hán, ruộng đồng khô nứt, ao cạn, loài vật khát nước. Cóc bèn dẫn đầu đoàn bạn gồm cua, ong, gà, chó, cọp… lên đường kiện trời.",
+      "Đoàn tới nơi ở của trời, không sao vào được, bèn bày kế: mỗi con dùng sở trường của mình nổi lên tiếng vang, khiến thiên phải mở cửa nhìn xuống. Trời hỏi chuyện, biết ý, cho mưa xuống.",
+      "Từ đó, hễ cóc sủa là trời sắp mưa. Dân gian có câu: “Con cóc là cậu ông trời”, và mỗi khi mưa về thì cóc nhái kêu oàm oàm khắp đồng."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Oàm oàm kêu trời",
+    "sections": [
+      {
+        "title": "Chiếc lá sen cuốn lại",
+        "art": "assets/art-gemini/coc-kien-troi-p01.png",
+        "artAlt": "Một chiếc lá sen già khô cuốn lại như cái ô cũ nằm trên bờ ao nứt nẻ, vài vết chân cóc in trên bùn khô, nắng trắng",
+        "caption": "Chiếc ô xanh… đã cuốn lại.",
+        "paragraphs": [
+          "Bờ ao có một chiếc lá sen. Ngày nào cũng xòe xanh.",
+          "Nay lá cuốn lại như cái ô cũ. Vì sao nhỉ?"
+        ]
+      },
+      {
+        "title": "Ao cạn",
+        "art": "assets/art-gemini/coc-kien-troi-p02.png",
+        "artAlt": "Ao làng cạn trơ đáy, vết nứt bùn như mạng nhện, đàn cá nhỏ co mình trong vũng nước cuối, cỏ ven bờ vàng úa",
+        "caption": "Ao cạn. Vũng cuối cùng nhỏ xíu.",
+        "paragraphs": [
+          "Ao cạn dần. Nước chỉ còn một vũng nhỏ giữa lòng.",
+          "Cá chúi đầu chung một chỗ. Cóc nhìn mà thắt lòng."
+        ]
+      },
+      {
+        "title": "Cóc họp bạn",
+        "art": "assets/art-gemini/coc-kien-troi-p03.png",
+        "artAlt": "Cóc ông bụng vàng đội lá sen đứng trên thân cây ngã làm bục, trước mặt ong vàng cua đỏ gà ô chó vàng ngồi nghe, trăng non trên đầu",
+        "caption": "“Phải lên hỏi trời thôi!”",
+        "paragraphs": [
+          "Cóc gọi cả vào: ong, cua, gà ô, chó vàng.",
+          "“Mưa không xuống thì bạn cá khó ở. Mình lên hỏi trời nhé?” Cả nhóm gật liền."
+        ]
+      },
+      {
+        "title": "Mỗi bạn một việc",
+        "art": "assets/art-gemini/coc-kien-troi-p04.png",
+        "artAlt": "Ong vàng đeo túi phấn nhỏ, cua đỏ kẹp gậy tre, gà ô thắt khăn đỏ, chó vàng vác bầu nước, đứng xếp hàng trước cổng làng ban mai",
+        "caption": "Ai cũng mang theo một cái hay.",
+        "paragraphs": [
+          "Ong mang tiếng vù vù. Cua mang chiếc kìm bóc lá.",
+          "Gà ô mang giọng gáy sáng. Chó vàng mang cái mũi thính.",
+          "Đoàn nhỏ lên đường, bóng dài trên đường làng."
+        ]
+      },
+      {
+        "title": "Qua đồi cỏ",
+        "art": "assets/art-gemini/coc-kien-troi-p05.png",
+        "artAlt": "Đoàn bạn vượt đồi cỏ cao hơn người, cỏ rợp rạp nghiêng theo gió, cóc nhảy từng bước, chó vàng dắt gà ô, trưa nắng",
+        "caption": "Đường xa. Nhưng chân ai cũng bước.",
+        "paragraphs": [
+          "Đồi cỏ cao quá đầu. Cóc nhảy trước. Bạn theo sau.",
+          "Nghỉ miếng cơm nắm. Uống hớp nước chua. Rồi đi tiếp."
+        ]
+      },
+      {
+        "title": "Cổng mây trên đỉnh",
+        "art": "assets/art-gemini/coc-kien-troi-p06.png",
+        "artAlt": "Trên đỉnh núi cao có cánh cổng mây trắng bồng bềnh giữa sương, đoàn bạn nhỏ đứng nhìn lên ngước cổ, rặng thông dưới chân",
+        "caption": "Đó thật rồi — cổng mây!",
+        "paragraphs": [
+          "Đỉnh núi chạm mây. Ở đó có một cánh cổng trắng.",
+          "Cổng im ỉm. Cóc bước tới, gõ thử. Cốc cốc!"
+        ]
+      },
+      {
+        "title": "Cổng vẫn im",
+        "art": "assets/art-gemini/coc-kien-troi-p07.png",
+        "artAlt": "Cánh cổng mây đóng kín, đoàn bạn nhìn nhau lo lắng, ong vàng vỗ cánh chuẩn bị bay lên, gió thổi sương ngang",
+        "caption": "Không ai mở. Gió lùa qua.",
+        "paragraphs": [
+          "Cốc cốc thêm lần nữa. Cổng vẫn im.",
+          "Gió ù ù ngang tai, như tiếng ai ngáy."
+        ]
+      },
+      {
+        "title": "Tiếng vù vàng của ong",
+        "art": "assets/art-gemini/coc-kien-troi-p08.png",
+        "artAlt": "Ong vàng bay lượn trước cổng mây, tiếng vù vù vẽ thành các vòng tròn sóng nhạt, đoàn bạn ngước nhìn",
+        "caption": "Vù vù… làn sóng vàng.",
+        "paragraphs": [
+          "Ong bay lên, kêu vù vù. Tiếng ong như chuông nhỏ.",
+          "Oàm oàm kêu trời, mây nghe đứng lại.",
+          "Mây thật sự khựng lại một nhịp. Ai nấy nín thở."
+        ]
+      },
+      {
+        "title": "Gà ô gáy thử",
+        "art": "assets/art-gemini/coc-kien-troi-p09.png",
+        "artAlt": "Gà ô ngực nhô cao dang cổ gáy, vòng âm thanh trắng loang từ mỏ ra, lông đuôi cong, bạn bè che tai cười",
+        "caption": "“Ò… ó… o…”",
+        "paragraphs": [
+          "Đến lượt gà ô. Chuẩn bị hít một hơi dài.",
+          "“Ò… ó… o…!” Cổng mây rung nhẹ. Bụi sao rơi lấp lánh."
+        ]
+      },
+      {
+        "title": "Cổng mở",
+        "art": "assets/art-gemini/coc-kien-troi-p10.png",
+        "artAlt": "Cổng mây mở ra hai cánh, cụ Ông Trời tóc trắng như mây áo choàng xám xanh viền mây cầm quạt lông nhìn xuống đoàn bạn nhỏ",
+        "caption": "“Ai gọi ta rộm rộ thế?”",
+        "paragraphs": [
+          "Cổng mở từ từ. Một cụ già tóc trắng như mây bước ra.",
+          "Cụ nhìn xuống: “Các cháu gọi gì mà rộn rã thế?”",
+          "Cóc chắp tay: “Chúng cháu xin nói chuyện ạ.”"
+        ]
+      },
+      {
+        "title": "Cóc kể chuyện khô",
+        "art": "assets/art-gemini/coc-kien-troi-p11.png",
+        "artAlt": "Cóc ông đứng giữa vòng sáng trình bày, hai tay xòe ra miêu tả ao cạn, cụ Ông Trời nghiêng lắng nghe, sau lưng các bạn gật gù",
+        "caption": "Ao cạn. Ruộng khô. Bạn cá khát.",
+        "paragraphs": [
+          "Cóc kể: lá sen cuốn, ao nứt, bạn cá chung vũng.",
+          "“Xin ông cho mưa về với ạ.”",
+          "Ông Trời gật gù, vuốt râu: “Mưa thì có sẵn ấy.”"
+        ]
+      },
+      {
+        "title": "Trời hỏi một câu",
+        "art": "assets/art-gemini/coc-kien-troi-p12.png",
+        "artAlt": "Ông Trời nghiêng người hỏi, các bạn giơ tay nhanh miệng hứa, ong giơ chân trước, cua giơ cả hai kìm, gà ô vỗ cánh",
+        "caption": "“Nhưng ai giữ nước cho bền?”",
+        "paragraphs": [
+          "Ông hỏi tiếp: “Mưa xuống rồi, ai giữ nước?”",
+          "Cua giơ kìm: “Con đào mương!” Ong giơ chân: “Con giữ rừng!”",
+          "Oàm oàm kêu trời, gió cũng dừng nghe.",
+          "Gà ô dõng dạc: “Con canh gáy báo cho cả làng!”"
+        ]
+      },
+      {
+        "title": "Mưa về",
+        "art": "assets/art-gemini/coc-kien-troi-p13.png",
+        "artAlt": "Trời mở quạt lông, mây đen thả mưa xuội xuống ruộng, vệt mưa vẽ như rèm ngà, đàn cá bơi trong ao đầy, lá sen xòe xanh trở lại",
+        "caption": "Rầm! Mưa xuống như trống hội.",
+        "paragraphs": [
+          "Ông Trời phe quạt. Rầm! Mây đổ mưa về.",
+          "Oàm oàm kêu trời, mưa về ru đồng.",
+          "Ao đầy trở lại. Lá sen xòe xanh. Cá bơi vòng tròn."
+        ]
+      },
+      {
+        "title": "Đoàn về đào mương",
+        "art": "assets/art-gemini/coc-kien-troi-p14.png",
+        "artAlt": "Đoàn bạn về làng đào mương dẫn nước, cua kìm bốc bùn, chó vàng kéo khúc gỗ làm cống, trẻ em phụ vác cuốc nhỏ, nước chảy lấp lánh",
+        "caption": "Hứa với mây là phải giữ.",
+        "paragraphs": [
+          "Về làng, cả đoàn băng mình vào việc.",
+          "Mương mới đào ôm nước. Bờ ao được quét lại sạch."
+        ]
+      },
+      {
+        "title": "Cóc báo mưa",
+        "art": "assets/art-gemini/coc-kien-troi-p15.png",
+        "artAlt": "Trước cơn mưa chiều, cóc ngồi trên bờ ao phồng má kêu, trẻ em chạy về nhà vừa vẫy tay, làn mưa sau lưng, mây xám dồn",
+        "caption": "Nghe cóc kêu… mang ô liền.",
+        "paragraphs": [
+          "Từ đó, hễ trời sắp mưa, cóc lại kêu trước.",
+          "“Oàm oàm…” Trẻ trong làng nghe thấy, vơ ô chạy ra."
+        ]
+      },
+      {
+        "title": "Chiều mưa trên bậc hiên",
+        "art": "assets/art-gemini/coc-kien-troi-p16.png",
+        "artAlt": "Chiều mưa, nhóm trẻ ngồi bậc hiên nhà tre nhìn chuỗi hạt mưa, cóc ngồi gần bờ ao hát dạo, ao làng phẳng lặng in bóng mây tím",
+        "caption": "Tiếng nhỏ mà chạm tới mây.",
+        "paragraphs": [
+          "Mưa chiều rơi lộp độp trên lá.",
+          "Cóc ngồi bờ ao, hát khẽ. Mưa nghe mà rơi chậm hơn.",
+          "Tiếng kêu bé xíu, mà đủ tới trời — khi kêu cho bạn khác."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Nguyên nhân lên kiện", "kind": "giữ", "orig": "Hạn hán, ruộng khô, loài vật khổ", "pt": "Ao cạn, lá sen cuốn, bạn cá chung vũng", "note": "Thành hình ảnh cụ thể gần bé thay vì mô tả chung." },
+    { "beat": "Thành phần đoàn kiện", "kind": "đổi nhẹ", "orig": "Cóc, cua, ong, gà, chó, cọp… với vũ khí (nọc, càng, cựa, răng)", "pt": "Cóc, ong, cua, gà ô, chó vàng — mỗi bạn mang một cái hay giúp đoàn", "note": "Bỏ yếu tố đánh nhau cho êm với bé; giữ đủ dàn nhân vật quen." },
+    { "beat": "Cách vào cửa trời", "kind": "đổi giọng kể", "orig": "Bày mai phục, gà gáy inh ỏi dụ thiên thần ra", "pt": "Lần lượt thử: cóc gõ, ong vù, gà gáy — cổng tự mở", "note": "Xoá xung đột, thành chuỗi thử sức vui." },
+    { "beat": "Trời nhận kiện", "kind": "giữ", "orig": "Trời biết ý, cho mưa", "pt": "Ông Trời nghe chuyện, hỏi ai giữ nước, rồi cho mưa", "note": "Thêm câu hỏi giữ nước để gieo trách nhiệm nhỏ." },
+    { "beat": "Điều kiện được mưa", "kind": "thêm", "orig": "Không có — trời cho mưa ngay", "pt": "Đoàn hứa đào mương, giữ rừng, canh gáy", "note": "Hạt giống Leoz: được thì phải chăm." },
+    { "beat": "Kết trận mưa", "kind": "giữ", "orig": "Mưa xuống, loài vật mừng", "pt": "Rầm! Mây đổ mưa, ao đầy, lá sen xòe", "note": "Giữ khoảnh khắc đã đời của truyện cổ." },
+    { "beat": "Câu dân gian", "kind": "giữ", "orig": "“Con cóc là cậu ông trời”", "pt": "Cóc thành người báo mưa của trẻ", "note": "Đổi danh hiệu thành việc làm cụ thể." },
+    { "beat": "Cái kết", "kind": "thêm", "orig": "Hễ cóc sủa là trời mưa", "pt": "Thêm cảnh chiều mưa trẻ nghe cóc kêu mang ô", "note": "Khép bằng hình ảnh sinh hoạt ấm." }
+  ],
+  "seedSentence": "Tiếng kêu bé xíu, mà đủ tới trời — khi kêu cho bạn khác.",
+  "glossary": [
+    { "term": "hạn hán", "note": "lâu ngày không mưa, đất khô rang" },
+    { "term": "mương", "note": "rãnh đất dẫn nước về ruộng, ao" },
+    { "term": "hiên", "note": "mái nhô ra trước cửa nhà để ngồi tránh mưa nắng" }
+  ]
+}

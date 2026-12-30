@@ -17,6 +17,11 @@ const STORIES = {
   'banh-chung-banh-giay': 'banh-chung-banh-giay.json',
   'nang-tien-oc': 'nang-tien-oc.json',
   'rua-va-tho': 'rua-va-tho.json',
+  'sua-tich-dua-hau': 'sua-tich-dua-hau.json',
+  'coc-kien-troi': 'coc-kien-troi.json',
+  'con-rong-chau-tien': 'con-rong-chau-tien.json',
+  'gio-va-mat-troi': 'gio-va-mat-troi.json',
+  'kien-va-bo-cau': 'kien-va-bo-cau.json',
 };
 
 const SHEETS_VN = {
@@ -35,6 +40,33 @@ const SHEETS_VN = {
 (2) THỎ — thỏ trắng lông mịn, tai dài hồng nhạt trong, mắt tròn đen, đuôi bông, dáng kiêu hài hước.
 (3) SÓC — sóc nâu đuôi xồm, đứng thẳng cầm ngọn cờ cỏ nhỏ.
 (4) CÁC BẠN RỪNG — chú chim sẻ nâu và chuột chù xám nhỏ đứng cạnh gốc đa non.`,
+  'sua-tich-dua-hau': `Bảng nhân vật (character sheet) trên nền kem #FBF3E4, nhân vật đứng cạnh nhau toàn thân, cùng tỉ lệ:
+(1) MAI AN TIÊM — chàng trai chừng 20 tuổi rắn rỏi, tóc đen buộc thấp, áo nâu vải thô vá nhẹ, dây lưng bẹo, chân trần, mặt hiền mắt sáng.
+(2) VUA HÙNG — vua trung niên râu đen, tóc búi, áo long vàng đất viền nâu, đội mũ bình thiên, dáng uy nghi mà hiền.
+(3) CHIM XANH — chim nhỏ lông xanh coban ngực vàng, mắt tròn, đậu trên cành khô.
+(4) THƯƠNG NHÂN — người mập vui vẻ, đội nón lá, áo chàm, đứng cạnh thuyền gỗ buồm nâu.
+(5) QUẢ DƯA HẤU — quả tròn sọc xanh hai tông, kèm một múi bổ đỏ hạt đen bóng.`,
+  'coc-kien-troi': `Bảng nhân vật (character sheet) trên nền kem #FBF3E4, nhân vật đứng cạnh nhau toàn thân, cùng tỉ lệ:
+(1) CÓC ÔNG — cóc nâu vàng bụng kem, mắt tròn to, miệng rộng hiền, đội chiếc lá sen làm mũ.
+(2) ONG VÀNG — ong mật mập vàng sọc đen, cánh mờ bay lơ lửng.
+(3) CUA ĐỎ — cua đồng đỏ nâu, hai kìm nhỏ giơ lên.
+(4) GÀ Ô — gà trống đen ánh xanh, mào đỏ, thắt khăn đỏ nhỏ.
+(5) CHÓ VÀNG — chó vàng lông mượt, đeo bầu nước tre bên hông.
+(6) ÔNG TRỜI — cụ già tóc trắng như mây, râu dài, áo choàng xám xanh viền mây, cầm quạt lông.`,
+  'con-rong-chau-tien': `Bảng nhân vật (character sheet) trên nền kem #FBF3E4, nhân vật đứng cạnh nhau toàn thân, cùng tỉ lệ:
+(1) LẠC LONG QUÂN — chàng rồng hiền dạng người, cao nhẹ, áo long xanh biển viền vảy bạc, tóc xanh đen buộc.
+(2) ÂU CƠ — nàng tiên dịu dàng, áo lụa hồng đất, tóc đen dài cài hoa đào.
+(3) BỌC TRĂM TRỨNG — cái bọc tròn trắng ngà phát sáng nhẹ, vỏ ngoài mỏng như tơ.
+(4) HAI ĐỨA BÉ — bé trai áo xanh biển (theo cha) và bé gái áo hồng cài lá (theo mẹ) đứng cạnh nhau cười.`,
+  'gio-va-mat-troi': `Bảng nhân vật (character sheet) trên nền kem #FBF3E4, nhân vật đứng cạnh nhau toàn thân, cùng tỉ lệ:
+(1) GIÓ — hình người như dải lụa xanh xám cuộn bay, má phồng đang thổi, mắt tinh nghịch mà hiền.
+(2) MẶT TRỜI — mặt trời vàng tròn ấm, tia nắng mềm như nét gouache, mắt cong cười.
+(3) BÁC LỮ KHÁCH — bác râu ngắn, đội mũ tròn nâu, áo choàng nâu sòng vá nhẹ, chân giày cỏ, tay chống gậy gỗ, đeo túi vải.`,
+  'kien-va-bo-cau': `Bảng nhân vật (character sheet) trên nền kem #FBF3E4, nhân vật đứng cạnh nhau toàn thân, cùng tỉ lệ (kiến vẽ to hơn thật để thấy rõ, đứng bên cạnh chim):
+(1) KIẾN ÚT — kiến thợ nâu đỏ bóng, nhỏ, mắt tròn đen, râu cong, mặt hiền, gánh hạt bé.
+(2) CHIM BỒ CÂU — bồ câu xám ánh xanh, cổ ánh tím, mỏ hồng, mắt tròn hiền, cánh xám bạc.
+(3) LÁ BÀNG ĐỎ — chiếc lá bàng năm thuỳ đỏ cam, cuống dài, trôi trên mặt nước.
+(4) NGƯỜI ĐẶT LƯỚI — người gầy đội nón tre, áo xám nâu, vác tấm lưới dây và cọc tre, mặt lo lắng chứ không dữ.`,
 };
 
 const STYLE_VN = `Tranh minh họa sách thiếu nhi, màu gouache phẳng mềm có vân giấy nhẹ. Bảng màu ấm cố định: nền kem #FBF3E4, nâu mực ấm #3E3128, đất nung #E07856, xanh râu #7FA07C, vàng mật #F2B950, xanh trời nhạt #7FB5C9, hồng trái mơ #C96B84. Nét tròn trịa thân thiện, mắt chấm tròn, má hồng, không bóng đổ gắt, ánh sáng dịu từ trái trên. TUYỆT ĐỐI không có chữ, số, logo hay watermark trong tranh. Khung ngang tỉ lệ 4:3.`;
