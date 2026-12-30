@@ -20,14 +20,14 @@ const artTried = new Set();
 function setArt(imgEl, artPath) {
   if (!/\.svg$/.test(artPath)) { imgEl.removeAttribute('src'); imgEl.src = artPath; return; }
   // đường dẫn có thể relative (assets/art/...) hoặc tuyệt đối (/assets/art/...) — xử lý cả hai
-  const png = artPath.replace('assets/art/', 'assets/art-gemini/').replace(/\.svg$/, '.png');
+  const jpg = artPath.replace('assets/art/', 'assets/art-gemini/').replace(/\.svg$/, '.jpg');
   imgEl.removeAttribute('src');
   imgEl.onerror = () => {
     imgEl.onerror = null;
-    artTried.add(png);
+    artTried.add(jpg);
     imgEl.src = artPath;
   };
-  imgEl.src = artTried.has(png) ? artPath : png;
+  imgEl.src = artTried.has(jpg) ? artPath : jpg;
 }
 
 function isRefrain(p, refrain) {

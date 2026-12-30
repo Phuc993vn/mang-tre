@@ -10,6 +10,7 @@ const CDP = 'http://127.0.0.1:9222';
 const CONVS = {
   'chu-vit-xau-xi': 'https://gemini.google.com/app/200d56a9b26695c9',
   'cay-tre-tram-dot': 'https://gemini.google.com/app/49bb517b3cac60b7',
+  'rua-va-tho': 'https://gemini.google.com/app/5a7637e33f3bba8d',
 };
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
 const OUT = join(ROOT, 'assets', 'art-gemini');

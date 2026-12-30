@@ -64,9 +64,9 @@ function renderScene(section, st, compare) {
   const img = el('img');
   // ưu tiên tranh Gemini (PNG) nếu có, trang .svg làm phương án dự phòng
   if (/\.svg$/.test(section.art)) {
-    const png = section.art.replace('assets/art/', 'assets/art-gemini/').replace(/\.svg$/, '.png');
+    const jpg = section.art.replace('assets/art/', 'assets/art-gemini/').replace(/\.svg$/, '.jpg');
     img.onerror = () => { img.onerror = null; img.src = section.art; };
-    img.src = png;
+    img.src = jpg;
   } else {
     img.src = section.art;
   }

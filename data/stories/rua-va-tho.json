@@ -27,7 +27,7 @@
     "sections": [
       {
         "title": "Chiếc lá chạm mũi",
-        "art": "assets/art-gemini/rua-va-tho-p01.png",
+        "art": "assets/art-gemini/rua-va-tho-p01.jpg",
         "artAlt": "Buổi sáng rừng thông, một chiếc lá vàng rơi nhẹ chạm lên mũi Rùa mai xanh đốm đang ngước nhìn, sương đọng trên cỏ",
         "caption": "Rừng sáng, một chiếc lá rơi.",
         "paragraphs": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Thỏ chạy vun vút",
-        "art": "assets/art-gemini/rua-va-tho-p02.png",
+        "art": "assets/art-gemini/rua-va-tho-p02.jpg",
         "artAlt": "Thỏ trắng tai dài chạy vun vút trên đường mòn để lại vệt gió và bụi hoa dại, các bạn sóc chim nhìn theo tròn mắt",
         "caption": "Chạy một vòng rừng… mất một tách trà.",
         "paragraphs": [
@@ -47,7 +47,7 @@
       },
       {
         "title": "Lời thách đố",
-        "art": "assets/art-gemini/rua-va-tho-p03.png",
+        "art": "assets/art-gemini/rua-va-tho-p03.jpg",
         "artAlt": "Rùa mai xanh ngước cổ nhìn Thỏ trắng đang kiêu hãnh đứng chống hông, bạn bè rừng vây quanh tò mò, trống trải bãi cỏ",
         "caption": "“Vậy mình đua một vòng nhé?”",
         "paragraphs": [
@@ -57,7 +57,7 @@
       },
       {
         "title": "Gốc đa làm mốc",
-        "art": "assets/art-gemini/rua-va-tho-p04.png",
+        "art": "assets/art-gemini/rua-va-tho-p04.jpg",
         "artAlt": "Gốc đa cổ thụ tán rộng đứng cuối đường mòn, dây leo đung đưa, bạn sóc cầm lá cỏ nhỏ làm cờ hiệu, đông bạn rừng tụ lại",
         "caption": "Đích là gốc đa đầu đường.",
         "paragraphs": [
@@ -67,7 +67,7 @@
       },
       {
         "title": "Vút!",
-        "art": "assets/art-gemini/rua-va-tho-p05.png",
+        "art": "assets/art-gemini/rua-va-tho-p05.jpg",
         "artAlt": "Thỏ trắng phóng như tên xuyên qua rừng cây, thân thể kéo thành vệt mờ, lá bay tứ tung, phía sau xa Rùa nhỏ bé vừa bước",
         "caption": "Thỏ biến mất sau khúc quành.",
         "paragraphs": [
@@ -77,7 +77,7 @@
       },
       {
         "title": "Chỗ cỏ mềm",
-        "art": "assets/art-gemini/rua-va-tho-p06.png",
+        "art": "assets/art-gemini/rua-va-tho-p06.jpg",
         "artAlt": "Thỏ trắng nằm duỗi chân trên bãi cỏ mềm ven đường dưới tán hoa vàng, mắt lim dim buồn ngủ, bướm bay lơ lửng",
         "caption": "“Ngủ một giấc thôi…”",
         "paragraphs": [
@@ -88,7 +88,7 @@
       },
       {
         "title": "Bước đều",
-        "art": "assets/art-gemini/rua-va-tho-p07.png",
+        "art": "assets/art-gemini/rua-va-tho-p07.jpg",
         "artAlt": "Rùa mai xanh đốm bước đều trên đường mòn qua rừng, lòng bàn chân để vết nhỏ, mắt hiền nhìn thẳng phía trước",
         "caption": "Bước một… rồi bước hai.",
         "paragraphs": [
@@ -99,7 +99,7 @@
       },
       {
         "title": "Con suối mát",
-        "art": "assets/art-gemini/rua-va-tho-p08.png",
+        "art": "assets/art-gemini/rua-va-tho-p08.jpg",
         "artAlt": "Rùa lội qua dòng suối nông trong veo, nước xòe vòng tròn quanh mai, cá bé bơi lượn, đá cuội màu dưới nắng",
         "caption": "Nước mát chảy quanh chân.",
         "paragraphs": [
@@ -109,7 +109,7 @@
       },
       {
         "title": "Mưa nhỏ",
-        "art": "assets/art-gemini/rua-va-tho-p09.png",
+        "art": "assets/art-gemini/rua-va-tho-p09.jpg",
         "artAlt": "Mưa nhỏ lất phất qua tán rừng, Rùa rút cổ vào mai vẫn tiến về phía trước, lá cây đỡ giọt mưa xanh mướt",
         "caption": "Trời mưa… Rùa có sẵn nhà.",
         "paragraphs": [
@@ -119,7 +119,7 @@
       },
       {
         "title": "Giấc mơ của Thỏ",
-        "art": "assets/art-gemini/rua-va-tho-p10.png",
+        "art": "assets/art-gemini/rua-va-tho-p10.jpg",
         "artAlt": "Thỏ trắng ngủ say mỉm cười, bong bóng giấc mơ hiện Rùa thua cuộc với cờ trắng, hoa cỏ xếp thành vòng quanh",
         "caption": "Thỏ mơ mình thắng… lần nữa.",
         "paragraphs": [
@@ -129,7 +129,7 @@
       },
       {
         "title": "Gần gốc đa",
-        "art": "assets/art-gemini/rua-va-tho-p11.png",
+        "art": "assets/art-gemini/rua-va-tho-p11.jpg",
         "artAlt": "Gốc đa cổ thụ đã gần, tán cây đổ bóng mát, Rùa nhỏ bước vào bóng đó, các bạn rừng bên gốc đa bắt đầu reo lên",
         "caption": "Bóng đa… tới gần rồi!",
         "paragraphs": [
@@ -140,7 +140,7 @@
       },
       {
         "title": "Chạm vạch!",
-        "art": "assets/art-gemini/rua-va-tho-p12.png",
+        "art": "assets/art-gemini/rua-va-tho-p12.jpg",
         "artAlt": "Rùa mai xanh chạm chân vạch đích bằng cỏ trước gốc đa, sóc giơ ngọn cờ cao reo mừng, các bạn rừng nhảy tưng vây quanh",
         "caption": "Rùa… về nhất!",
         "paragraphs": [
@@ -150,7 +150,7 @@
       },
       {
         "title": "Thỏ tỉnh giấc",
-        "art": "assets/art-gemini/rua-va-tho-p13.png",
+        "art": "assets/art-gemini/rua-va-tho-p13.jpg",
         "artAlt": "Thỏ trắng giật mình tỉnh dậy tóc tai xơ lên, nhìn xa khói bụi, vội phóng như bay trong tư thế căng đà, hoa cỏ né sang hai bên",
         "caption": "Vút! Nhưng muộn rồi.",
         "paragraphs": [
@@ -160,7 +160,7 @@
       },
       {
         "title": "Bạn về nhì",
-        "art": "assets/art-gemini/rua-va-tho-p14.png",
+        "art": "assets/art-gemini/rua-va-tho-p14.jpg",
         "artAlt": "Thỏ trắng đến nơi hổ thẹn đưa tận tay chúc mừng Rùa đang được đội vòng hoa cỏ trên cổ, các bạn rừng vỗ tay quanh",
         "caption": "“Bạn giỏi thật đấy!”",
         "paragraphs": [
@@ -171,7 +171,7 @@
       },
       {
         "title": "Món quà của Rùa",
-        "art": "assets/art-gemini/rua-va-tho-p15.png",
+        "art": "assets/art-gemini/rua-va-tho-p15.jpg",
         "artAlt": "Rùa để Thỏ trắng ngồi lên mai xanh, cả hai cùng về trong hoàng hôn vàng, bạn rừng theo sau hát ca, bóng dài trên đường mòn",
         "caption": "Cưỡi lên mai, về cùng nhau.",
         "paragraphs": [
@@ -181,7 +181,7 @@
       },
       {
         "title": "Đi đều một nhịp",
-        "art": "assets/art-gemini/rua-va-tho-p16.png",
+        "art": "assets/art-gemini/rua-va-tho-p16.jpg",
         "artAlt": "Hoàng hôn rừng vàng cam, đường mòn về nhà, vết chân Rùa đều đặn in dài trên đất ẩm, hoa dại khép cánh ngủ",
         "caption": "Chậm mà chắc… về tới nơi.",
         "paragraphs": [

@@ -29,7 +29,7 @@
     "sections": [
       {
         "title": "Nắm gạo cuối mùa",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p01.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p01.jpg",
         "artAlt": "Chàng trai trẻ áo nâu tóc vấn ngồi trước rổ gạo nếp, bàn tay xòe nắm gạo vàng óng ánh nắng, sau lưng ruộng lúa chín và mái nhà tranh",
         "caption": "Nhà Lang Liêu chỉ có… một nắm gạo.",
         "paragraphs": [
@@ -39,7 +39,7 @@
       },
       {
         "title": "Lời vua hỏi",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p02.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p02.jpg",
         "artAlt": "Vua Hùng già râu bạc trắng áo long vàng ngồi trên chiếu hoa trong điện gỗ, đưa tay truyền lệnh, các hoàng tử áo lụa quỳ nghe",
         "caption": "“Ai dâng món đẹp ý nhất, truyền ngôi cho người ấy.”",
         "paragraphs": [
@@ -49,7 +49,7 @@
       },
       {
         "title": "Anh em săn của lạ",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p03.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p03.jpg",
         "artAlt": "Nhóm hoàng tử áo lụa đỏ xanh dắt ngựa chở rương gỗ trên đường đèo, có người vác chim lạ, có người ôm gáo ngọc, núi non xa mờ",
         "caption": "Săn chim lạ, lặn tìm ngọc…",
         "paragraphs": [
@@ -59,7 +59,7 @@
       },
       {
         "title": "Ngồi bờ ruộng",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p04.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p04.jpg",
         "artAlt": "Buổi chiều tà, Lang Liêu áo nâu ngồi bơ vơ trên bờ ruộng lúa chín vàng, đàn cò trắng bay trên trời, chiếc cuốc nằm cạnh",
         "caption": "Ruộng lúa im, cò bay về.",
         "paragraphs": [
@@ -69,7 +69,7 @@
       },
       {
         "title": "Ông già trong mơ",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p05.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p05.jpg",
         "artAlt": "Trong giấc mơ ánh vàng dịu, ông già tiên râu tóc bạc trắng áo choàng trắng chỉ tay vào hạt gạo to tỏa sáng, Lang Liêu ngủ gối lên cuốc",
         "caption": "“Hạt gạo tuy nhỏ, mà trong đó có Trời Đất.”",
         "paragraphs": [
@@ -80,7 +80,7 @@
       },
       {
         "title": "À, ra thế!",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p06.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p06.jpg",
         "artAlt": "Lang Liêu đứng dang tay giữa ruộng, một tay cầm hạt gạo, mắt sáng bừng, nhìn trời tròn phía trên và thửa ruộng vuông phía dưới, nắng sớm vàng",
         "caption": "Vuông như Đất. Tròn như Trời.",
         "paragraphs": [
@@ -91,7 +91,7 @@
       },
       {
         "title": "Đong gạo, vo nước suối",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p07.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p07.jpg",
         "artAlt": "Lang Liêu quỳ bên dòng suối trong veo đang vo gạo nếp trắng ngần trong rổ tre, nước suối lấp lánh nắng, hoa dại bên bờ",
         "caption": "Gạo ngon nhất, nước trong nhất.",
         "paragraphs": [
@@ -101,7 +101,7 @@
       },
       {
         "title": "Đậu, thịt, lá dong",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p08.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p08.jpg",
         "artAlt": "Mâm tre gỗ với đậu vàng, thịt ba rọi, lá dong xanh mướt và lạt giang xếp sẵn, đôi tay Lang Liêu đang rửa lá dong bên chum nước",
         "caption": "Chuẩn bị tươm tất.",
         "paragraphs": [
@@ -111,7 +111,7 @@
       },
       {
         "title": "Gói bánh vuông",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p09.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p09.jpg",
         "artAlt": "Đôi bàn tay cận cảnh gói bánh chưng vuông vức bằng lá dong xanh, buộc lạt giang thành chữ bút, gạo đậu thịt lộ một góc, nồi đồng to phía sau",
         "caption": "Bốn góc lá gấp ngay ngắn.",
         "paragraphs": [
@@ -121,7 +121,7 @@
       },
       {
         "title": "Giã bánh tròn",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p10.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p10.jpg",
         "caption": "Thịch! Thịch! Xôi dẻo quánh lại.",
         "artAlt": "Lang Liêu và cô bé hàng xóm cùng giã xôi trong cối đá, chiếc chày gỗ nâng lên, bột trắng văng nhẹ, hai người cười tươi",
         "paragraphs": [
@@ -131,7 +131,7 @@
       },
       {
         "title": "Canh nồi bánh",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p11.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p11.jpg",
         "artAlt": "Đêm khuya, lửa đỏ soi cạnh nồi đồng to bốc khói trắng, Lang Liêu ngồi chống gối canh lửa, trời đầy sao, vài đốm đom đóm",
         "caption": "Lửa hồng rực tay, sao đầy trời.",
         "paragraphs": [
@@ -142,7 +142,7 @@
       },
       {
         "title": "Dâng vua",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p12.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p12.jpg",
         "artAlt": "Lang Liêu mang khay gỗ với bánh chưng vuông lá dong và bánh giầy tròn trắng dâng lên vua Hùng ngồi trên chiếu, quan hai bên nhìn chăm chú",
         "caption": "Mâm cao cỗ đầy… và một khay lam.",
         "paragraphs": [
@@ -152,7 +152,7 @@
       },
       {
         "title": "Vua cắt bánh",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p13.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p13.jpg",
         "artAlt": "Vua Hùng già cầm bánh chưng mở lá dong, hơi nóng bốc thơm lừng, cơm nếp xanh, đậu vàng, thịt nâu đẹp mắt, quan hai bên ngửi thơm chăm chú",
         "caption": "Thơm lên cả điện.",
         "paragraphs": [
@@ -162,7 +162,7 @@
       },
       {
         "title": "Ý trong bánh",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p14.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p14.jpg",
         "artAlt": "Lang Liêu quỳ dang hai tay chỉ bánh giầy tròn và bánh chưng vuông trước vua Hùng, ánh nắng cửa điện chiếu vào hai chiếc bánh",
         "caption": "“Bánh vuông như Đất. Bánh tròn như Trời.”",
         "paragraphs": [
@@ -174,7 +174,7 @@
       },
       {
         "title": "Ngôi báu trao đi",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p15.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p15.jpg",
         "artAlt": "Vua Hùng trao ấn vàng cho Lang Liêu quỳ cung nhận, các hoàng tử vỗ tay quanh, sân điện treo cờ hoa đỏ vàng",
         "caption": "Ngôi báu về người hiểu hạt gạo.",
         "paragraphs": [
@@ -185,7 +185,7 @@
       },
       {
         "title": "Mỗi độ Tết về",
-        "art": "assets/art-gemini/banh-chung-banh-giay-p16.png",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p16.jpg",
         "artAlt": "Gia đình ba thế hệ quây quần gói bánh chưng cạnh nồi đồng to bốc khói, trẻ con chờ bánh rón rén, cành đào Tết nở hồng, đèn lồng đỏ",
         "caption": "Nhà nhà gói bánh, nhớ Lang Liêu.",
         "paragraphs": [

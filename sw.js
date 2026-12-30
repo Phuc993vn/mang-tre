@@ -1,5 +1,5 @@
 /* Măng Tre — service worker nhẹ: cache tài sản, mạng trước cho nội dung */
-const CACHE = 'mangtre-v3';
+const CACHE = 'mangtre-v4';
 const ASSETS = [
   './',
   'index.html',
