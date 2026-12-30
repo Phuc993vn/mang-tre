@@ -12,7 +12,7 @@ const CONVS = {
   'cay-tre-tram-dot': 'https://gemini.google.com/app/49bb517b3cac60b7',
 };
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const OUT = join(ROOT, 'public', 'assets', 'art-gemini');
+const OUT = join(ROOT, 'assets', 'art-gemini');
 const DLDIR = join(ROOT, '.tmp', 'dl');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(new Date().toLocaleTimeString('vi-VN'), ...a);

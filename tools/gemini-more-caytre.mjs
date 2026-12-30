@@ -9,7 +9,7 @@ import { join, basename } from 'node:path';
 const CDP = 'http://127.0.0.1:9222';
 const CONV = 'https://gemini.google.com/app/49bb517b3cac60b7'; // hội thoại Cây Tre Trăm Đốt
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const OUT = join(ROOT, 'public', 'assets', 'art-gemini');
+const OUT = join(ROOT, 'assets', 'art-gemini');
 const TMP = join(ROOT, '.tmp');
 const STORY = JSON.parse(readFileSync(join(ROOT, 'data', 'stories', 'cay-tre-tram-dot.json'), 'utf8'));
 

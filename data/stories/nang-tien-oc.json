@@ -1,0 +1,238 @@
+{
+  "slug": "nang-tien-oc",
+  "title": "Nàng Tiên Ốc",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Nàng tiên ốc",
+    "detail": "Truyện cổ truyền miệng, ghi trong các tập truyện cổ tích Việt Nam đầu thế kỷ 20 (biệt bản Nàng tiên ốc). Không có tác giả cá nhân; thuộc phạm vi public domain. Bản gốc dưới đây kể lại trung thành cốt truyện truyền thống, rút gọn cho vừa đọc.",
+    "license": "Public domain (dân gian truyền miệng)"
+  },
+  "cover": "assets/art-gemini/nang-tien-oc-cover.jpg",
+  "coverAlt": "Cô bé áo nâu vá ngồi cạnh con ốc vàng to óng ánh trên bờ ruộng lúa chín, cô mỉm cười đặt vỏ ốc lên lòng bàn tay, chiều vàng",
+  "original": {
+    "label": "Bản dân gian truyền thống (kể lại trung thành)",
+    "paragraphs": [
+      "Ngày xưa có một cô bé mồ côi mẹ, ở với dì ghẻ. Dì bắt cô ở góc chuồng gà, cơm ăn là cơm thừa, canh cặn. Sớm khuya cô gánh nước, cắt cỏ, bửa củi, việc gì cũng đến tay cô, mà dì vẫn chê bai không ngớt.",
+      "Một buổi chiều mưa, cô ra bờ ruộng ngồi khóc. Bỗng thấy một con ốc vàng nhô lên khỏi bùn. Cô bưng ốc về thả vào âu nước, để giữa nhà. Từ hôm đó, lạ lùng thay: khi cô đi gặt về, nhà cửa đã quét tước sạch sẽ, cơm canh bày sẵn thơm phức. Ngày nào cũng vậy.",
+      "Ngày kia, dì ghẻ nghi, bèn lén rình sau bụy chuối. Dì thấy cô bé ngồi bên âu nước, vừa làm vừa nói chuyện với con ốc vàng. Dì nổi lòng tham, bắt con ốc đem về phòng mình, đậy kín giỏ, đợi của quý.",
+      "Nhưng từ hôm có ốc, nhà cửa dì càng bừa bãi, nồi cơm nát, canh thì mặn. Dì cáu, đập ốc, vỏ vỡ, ốc chết. Cô bé thương ốc, lặng lẽ nhặt vỏ ốc mang ra bờ ruộng chôn, khóc rất nhiều.",
+      "Từ đó, nàng tiên ốc không còn nữa. Người ta kể: lòng tốt không phải của để giành riêng; ai tham giữ lấy thì mất. Chỉ còn bờ ruộng ấy, mùa nào cũng nhớ một con ốc vàng."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Ốc ơi, ở trong vỏ",
+    "sections": [
+      {
+        "title": "Chiếc vỏ vàng",
+        "art": "assets/art-gemini/nang-tien-oc-p01.png",
+        "artAlt": "Cô bé tóc tết đôi áo nâu vá ngồi trên bờ ruộng cỏ xanh, quay tròn chiếc vỏ ốc vàng óng trên lòng bàn tay, nắng chiều qua lúa non",
+        "caption": "Vỏ ốc vàng, xoáy tròn như tóc bà.",
+        "paragraphs": [
+          "Chiếc vỏ ốc vàng nằm im giữa bờ cỏ. Xoáy tròn. Tròn như con xoáy tóc của bà ngoại ngày nào.",
+          "Út nhấc lên, đặt vào lòng bàn tay. Nặng chừng… một hạt mưa."
+        ]
+      },
+      {
+        "title": "Góc chuồng gà",
+        "art": "assets/art-gemini/nang-tien-oc-p02.png",
+        "artAlt": "Cô bé nhỏ co ro ngủ ở góc chuồng gà bằng tre sau nhà tranh, mền mỏng, đèn dầu leo lét, vài con gà ngủ gần",
+        "caption": "Chỗ ngủ của Út… là góc chuồng gà.",
+        "paragraphs": [
+          "Mẹ Út đi xa từ hồi Út còn bú. Nhà bà dì nuôi Út. Nhưng chỗ của Út là góc chuồng gà sau vườn.",
+          "Cơm là cơm thừa. Canh là canh cặn. Út ăn, không dám rơi hạt nào."
+        ]
+      },
+      {
+        "title": "Sớm khuya một tay",
+        "art": "assets/art-gemini/nang-tien-oc-p03.png",
+        "artAlt": "Buổi sớm sương mỏng, cô bé gánh hai quai nước trên quầng gỗ về phía nhà tranh, sau lưng bãi cỏ vừa cắt, gà ăn sáng rải rác",
+        "caption": "Nước, cỏ, củi… tay nào cũng là tay Út.",
+        "paragraphs": [
+          "Sớm gánh nước. Trưa cắt cỏ. Chiều bửa củi. Kít! Kít! Cái búa nhỏ nhập nhằng trên đốt tre.",
+          "Bà dì vẫn chê. Út không cãi. Út chỉ thở phèo một cái, rồi lại làm tiếp."
+        ]
+      },
+      {
+        "title": "Chiều mưa ra bờ ruộng",
+        "art": "assets/art-gemini/nang-tien-oc-p04.png",
+        "artAlt": "Chiều mưa phùn lâm thâm, cô bé ngồi xổm khóc bên bờ ruộng nước loang loáng, nước mắt nhỏ xuống mặt nước vòng tròn lan",
+        "caption": "Mưa rơi tõm. Nước mắt cũng tõm.",
+        "paragraphs": [
+          "Một chiều mưa, Út buồn quá, ra bờ ruộng ngồi. Mưa rơi tõm. Tõm. Nước mắt của Út cũng tõm.",
+          "“Mẹ ơi…” — Út nói khẽ, hơn tiếng mưa."
+        ]
+      },
+      {
+        "title": "Ốc vàng nhô lên",
+        "art": "assets/art-gemini/nang-tien-oc-p05.png",
+        "artAlt": "Con ốc vàng to vỏ óng ánh nhô lên khỏi bờ bùn ướt, đầu ốc thăm dò, cô bé ngạc nhiên nhìn gần, mưa tạnh, rách trời xanh",
+        "caption": "Sọc! Sọc! Ai đó bò ra.",
+        "paragraphs": [
+          "Bỗng bờ bùn động. Sọc! Sọc! Một con ốc vàng nhô lên. To hơn ốc thường một chút. Vỏ óng như ánh đèn tắt.",
+          "Út quên khóc. “Bạn ở đây bao lâu rồi nhỉ?”",
+          "Út bưng ốc về, thả vào cái âu nước giữa nhà."
+        ]
+      },
+      {
+        "title": "Đêm âu sáng",
+        "art": "assets/art-gemini/nang-tien-oc-p06.png",
+        "artAlt": "Trong đêm khuya, cái âu đồng đặt giữa nhà tỏa ánh vàng dịu như mặt trăng nhỏ, con ốc vàng trong âu lấp lánh, xó nhà được rọi sáng",
+        "caption": "Âu nước sáng như trăng nhỏ.",
+        "paragraphs": [
+          "Đêm ấy, lạ thay. Cái âu nước ánh lên vàng dịu. Như ai thả một vầng trăng nhỏ vào giữa nhà.",
+          "Út nằm góc chuồng gà, nhìn mãi rồi ngủ. Giấc ngủ mềm như mây."
+        ]
+      },
+      {
+        "title": "Sáng lạ thường",
+        "art": "assets/art-gemini/nang-tien-oc-p07.png",
+        "artAlt": "Cô bé đứng ngạc nhiên giữa nhà tranh đã sạch bong, nền quét, chổi tựa tường, mâm cơm nóng bày sẵn trên ghế tre thơm khói",
+        "caption": "Nhà sạch. Cơm thơm. Ai làm nhỉ?",
+        "paragraphs": [
+          "Sáng ra, Út mở mắt. Ủa? Sàn nhà quét sạch bong. Chén bát xếp ngay ngắn. Mâm cơm nóng bày sẵn, khói còn nghi ngút.",
+          "Ốc ơi, ở trong vỏ, hạt gạo ở trong trấu.",
+          "Út nhìn cái âu. Con ốc vàng thò vòi, khẽ gật. Như gật chào."
+        ]
+      },
+      {
+        "title": "Ngày dễ tay",
+        "art": "assets/art-gemini/nang-tien-oc-p08.png",
+        "artAlt": "Cô bé làm việc nhà với nụ cười, áo phơi trên dây đã gấp xếp, gạo đầy bồ, con ốc vàng trên âu nhìn theo, nắng cửa vàng",
+        "caption": "Việc nặng hóa nhẹ.",
+        "paragraphs": [
+          "Từ đó, ngày nào cũng thế. Út đi gặt, về đã có cơm. Út đi gánh, nước đã đầy vại. Việc nặng hóa nhẹ, việc dài hóa ngắn.",
+          "Bạn nhỏ thử chưa? Khi được ai giúp một tay… mệt cũng thành nhẹ."
+        ]
+      },
+      {
+        "title": "Bà dì rình",
+        "art": "assets/art-gemini/nang-tien-oc-p09.png",
+        "artAlt": "Người dì áo đỏ tía khăn sắt nấp sau bụy chuối, mắt nhìn trộm qua kẽ lá về phía cô bé ngồi cạnh âu nước vàng, trời chiều muộn",
+        "caption": "Bà dì nấp sau bụy chuối.",
+        "paragraphs": [
+          "Bà dì thấy lạ. Nhà nghèo mà cơm no, việc nhẹ. “Chắc có của quý!”",
+          "Bà lén rình sau bụy chuối. Kẽ lá hé ra một con mắt.",
+          "Bà thấy Út ngồi bên âu, vừa xếp áo vừa nói chuyện với… con ốc."
+        ]
+      },
+      {
+        "title": "Bắt ốc bỏ giỏ",
+        "art": "assets/art-gemini/nang-tien-oc-p10.png",
+        "artAlt": "Bàn tay người dì áo đỏ tía với chiếc nhẫn thô nhấc bênh con ốc vàng khỏi âu nước, bỏ vào giỏ tre đậy nắp, ốc rụt vòi",
+        "caption": "Ốc bỏ vào giỏ, đậy kín.",
+        "paragraphs": [
+          "Hôm sau, bà dì tới âu nước. Bà nhấc con ốc vàng lên, bỏ vào giỏ tre. Đậy nắp. Chốt cài kịch một tiếng.",
+          "“Của quý này, từ nay của riêng ta!”",
+          "Trong giỏ tối om, ốc rụt vòi im lặng."
+        ]
+      },
+      {
+        "title": "Nhà lộn xộn",
+        "art": "assets/art-gemini/nang-tien-oc-p11.png",
+        "artAlt": "Bếp nhà loạn xị: nồi cơm bốc khói khét, bát canh đổ lênh láng, người dì đứng chống nạnh cau mý, giỏ tre đậy nắp ở góc bàn",
+        "caption": "Càng giữ, càng mất.",
+        "paragraphs": [
+          "Bà đợi của quý. Nhưng lạ thay. Cơm nát. Canh mặn. Nhà cửa lộn xộn như chuồng chim.",
+          "Bà càng giục, việc càng dồn. Bà càng giữ, càng chẳng có gì."
+        ]
+      },
+      {
+        "title": "Út tìm ốc",
+        "art": "assets/art-gemini/nang-tien-oc-p12.png",
+        "artAlt": "Cô bé lội dọc bờ ruộng tìm kiếm, nước mắt nhỏ xuống vết chân ốc trên bùn ướt, hoàng hôn tím, từng vết xoáy nhỏ lấp lánh",
+        "caption": "Nước mắt rơi xuống vết chân ốc.",
+        "paragraphs": [
+          "Út về, thấy âu trống. Út chạy ra bờ ruộng tìm. Từng ụ cỏ, từng vệt bùn.",
+          "“Bạn ơi, bạn ở đâu?” Nước mắt Út rơi tõm. Rơi đúng vào một vết chân ốc cũ. Vết chân sâu và im."
+        ]
+      },
+      {
+        "title": "Lời trong mơ",
+        "art": "assets/art-gemini/nang-tien-oc-p13.png",
+        "artAlt": "Trong giấc mơ cô bé, con ốc vàng to tỏa sáng nói chuyện bên giường tre, dòng chữ sáng lượn quanh như sóng nước",
+        "caption": "“Lòng tốt không nằm trong giỏ đâu.”",
+        "paragraphs": [
+          "Đêm ấy Út mỏi mệt ngủ quên. Trong mơ, con ốc vàng hiện lên, sáng dịu:",
+          "“Út ơi, đừng buồn. Lòng tốt… không nằm trong giỏ đâu. Nó ở trong cách mình đối xử với nhau.”",
+          "Út tỉnh dậy. Ngoài hiên, sương đọng thành hạt tròn như vỏ ốc."
+        ]
+      },
+      {
+        "title": "Dì trả ốc về ruộng",
+        "art": "assets/art-gemini/nang-tien-oc-p14.png",
+        "artAlt": "Người dì áo đỏ tía cúi đầu mang giỏ tre ra bờ ruộng, mở nắp đặt con ốc vàng trở lại bờ cỏ ướt, cô bé Út đứng gần mỉm cười",
+        "caption": "“Tôi xin lỗi…” — dì nói khẽ.",
+        "paragraphs": [
+          "Bà dì nghe Út kể giấc mơ. Bà ngồi im rất lâu. Rồi bà bưng giỏ tre ra bờ ruộng.",
+          "Bà mở nắp, đặt ốc vàng xuống cỏ ướt. “Tôi xin lỗi”, bà nói khẽ. Khẽ như tiếng ốc bò."
+        ]
+      },
+      {
+        "title": "Ốc vàng trở lại",
+        "art": "assets/art-gemini/nang-tien-oc-p15.png",
+        "artAlt": "Con ốc vàng lại nhô lên bờ ruộng thăm dò trước mặt hai người, vỏ óng ánh, xung quanh lúa mới xanh mướt, trời trong xanh",
+        "caption": "Sọc! Sọc! Bạn về!",
+        "paragraphs": [
+          "Ốc vàng nằm im một chút. Rồi sọc! sọc! — nhô lên thăm dò. Bạn ở lại bờ ruộng. Nhưng nhà Út từ hôm ấy lại ấm.",
+          "Ốc ơi, ở trong vỏ, hạt gạo ở trong trấu.",
+          "Dì bớt gắt. Út bớt mệt. Bữa cơm nhà có tiếng cười khúc khích."
+        ]
+      },
+      {
+        "title": "Mùa lúa chín",
+        "art": "assets/art-gemini/nang-tien-oc-p16.png",
+        "artAlt": "Cánh đồng lúa chín vàng rộ, cô bé và bà dì cùng gặt lúa vui vẻ, cô bé chia bó lúa cho người hàng xóm già, con ốc vàng trên bờ ruộng gần đó",
+        "caption": "Điều lành… ở trong nhau.",
+        "paragraphs": [
+          "Mùa ấy lúa chín vàng rộ. Út gặt cùng dì. Gạo đầy bồ, Út bê một bát sang cho bà lão hàng xóm.",
+          "Ốc ơi, ở trong vỏ, điều lành ở trong nhau.",
+          "Vỏ ốc nhỏ mà đựng được cả tấm lòng."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Mở truyện", "kind": "lược bớt",
+      "orig": "Bản dân gian mở bằng lai lịch cô mồ côi ở với dì ghẻ, dần dần vào nỗi khổ.",
+      "pt": "Vào thẳng chiếc vỏ ốc vàng — “Xoáy tròn. Tròn như con xoáy tóc của bà ngoại.”",
+      "note": "Quy tắc 1: vật mồi nhỏ bé mở đầu; hình so sánh gắn người thân." },
+    { "beat": "Đời sống với dì ghẻ", "kind": "làm dịu",
+      "orig": "Dì ghẻ ngược đãi: chửi bới, đói khổ, ngủ góc chuồng gà.",
+      "pt": "Giữ ngủ góc chuồng, cơm thừa canh cặn; bỏ lời chửi — chỉ còn “bà vẫn chê, Út không cãi”.",
+      "note": "Quy tắc 6: khổ đủ để thương, không đè nặng tâm lý bé trước giờ ngủ." },
+    { "beat": "Ốc vàng giúp đỡ", "kind": "giữ nút cốt",
+      "orig": "Từ khi nhặt ốc về, nhà cửa sạch sẽ, cơm canh sẵn sàng mỗi ngày.",
+      "pt": "Giữ nguyên phép lạ; thêm đêm âu nước sáng như trăng nhỏ cho bé hình dung.",
+      "note": "Nút cốt “lòng tốt được đáp lại” giữ trọn." },
+    { "beat": "Điệp khúc cổ", "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "Mượn câu ca quen “Ốc ơi ở trong vỏ, hạt gạo ở trong trấu” (×2) → biến tấu kết: “điều lành ở trong nhau.”",
+      "note": "Đúng quy tắc 3: điệp khúc quen của dân gian + một chữ đổi ở câu cuối." },
+    { "beat": "Dì ghẻ tham lam", "kind": "làm dịu",
+      "orig": "Dì rình, bắt ốc, đập vỡ vỏ, ốc chết — bi kịch thật sự.",
+      "pt": "Dì bắt ốc bỏ giỏ đậy kín; ốc chỉ “rụt vòi im lặng”. Không ai chết.",
+      "note": "Chuẩn bị cho phần kết mềm — mất mát vẫn có (nhà lộn xộn, Út khóc) nhưng không vĩnh viễn." },
+    { "beat": "Hậu quả tham lam", "kind": "giữ nút cốt",
+      "orig": "Nhà cửa bừa bãi, cơm nát canh mặn, của quý không đến.",
+      "pt": "Giữ nguyên: “Bà càng giữ, càng chẳng có gì.”",
+      "note": "Moral trung tâm giữ nguyên văn ý, chỉ nén câu." },
+    { "beat": "Kết truyện", "kind": "đổi giọng kể",
+      "orig": "Ốc chết, cô bé chôn vỏ, khóc; nàng tiên ốc không còn — kết buồn.",
+      "pt": "Ốc hiện trong mơ dạy “lòng tốt không nằm trong giỏ”; dì hối lỗi, trả ốc về ruộng; nhà ấm lại, mùa lúa chia sẻ.",
+      "note": "Thay đổi lớn nhất và có chủ đích: quy tắc 6 (không rùng rợm/kết đè) + quy tắc 10 (không giảng đạo) — bài học tham-làm-mất vẫn nguyên, nhưng cho cả dì lẫn bé một lối về." },
+    { "beat": "Câu hỏi thở", "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "“Bạn nhỏ thử chưa? Khi được ai giúp một tay… mệt cũng thành nhẹ.”",
+      "note": "Quy tắc 5: một hơi thở giữa truyện cho bé cùng cảm." }
+  ],
+  "seedSentence": "Vỏ ốc nhỏ mà đựng được cả tấm lòng.",
+  "glossary": [
+    { "term": "âu nước", "note": "chậu đồng to đựng nước" },
+    { "term": "bồ gạo", "note": "thùng lớn đựng thóc gạo" },
+    { "term": "quầng gánh", "note": "đệm đỡ gánh trên vai" }
+  ]
+}

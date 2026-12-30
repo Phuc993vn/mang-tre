@@ -15,7 +15,7 @@ const VOICES = { 'hoai-my': 'vi-VN-HoaiMyNeural', 'nam-minh': 'vi-VN-NamMinhNeur
 const RATE = '-8%';
 
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const AUDIO = join(ROOT, 'public', 'assets', 'audio');
+const AUDIO = join(ROOT, 'assets', 'audio');
 const DATA = join(ROOT, 'data', 'stories');
 const BOOKS = {
   'chu-vit-xau-xi': { file: 'chu-vit-xau-xi.json' },

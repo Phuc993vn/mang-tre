@@ -8,7 +8,7 @@ import { join } from 'node:path';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const AUDIO = join(ROOT, 'public', 'assets', 'audio');
+const AUDIO = join(ROOT, 'assets', 'audio');
 const DATA = join(ROOT, 'data', 'stories');
 const BOOKS = {
   'chu-vit-xau-xi': { file: 'chu-vit-xau-xi.json' },

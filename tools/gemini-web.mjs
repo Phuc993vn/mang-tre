@@ -11,7 +11,7 @@ import { join } from 'node:path';
 
 const CDP = 'http://127.0.0.1:9222';
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const OUT = join(ROOT, 'public', 'assets', 'art-gemini');
+const OUT = join(ROOT, 'assets', 'art-gemini');
 const TMP = join(ROOT, '.tmp');
 const DATA = join(ROOT, 'data', 'stories');
 

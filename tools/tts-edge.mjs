@@ -20,7 +20,7 @@ const VOICES = {
 const OUT_RATE = '-10%';
 
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const AUDIO = join(ROOT, 'public', 'assets', 'audio');
+const AUDIO = join(ROOT, 'assets', 'audio');
 const DATA = join(ROOT, 'data', 'stories');
 const BOOKS = {
   'chu-vit-xau-xi': { file: 'chu-vit-xau-xi.json' },

@@ -3,7 +3,7 @@
 # (file giu nguyen ASCII de PowerShell 5.1 doc dung)
 Add-Type -AssemblyName System.Drawing
 
-$dir = "E:\truyen-thieunhi\public\assets\art-gemini"
+$dir = "E:\truyen-thieunhi\assets\art-gemini"
 if (-not (Test-Path $dir)) { Write-Host "Thu muc $dir chua co."; exit 1 }
 $C = 64          # kich thuoc vung goc kiem tra / so px cat
 $THRESH = 26     # khac mau moi kenh coi la "khac"

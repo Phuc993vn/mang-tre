@@ -10,7 +10,7 @@ import { join, basename } from 'node:path';
 const CDP = 'http://127.0.0.1:9222';
 const CONV = 'https://gemini.google.com/app/200d56a9b26695c9'; // hội thoại Chú Vịt Xấu Xí (đã có bảng nhân vật + 7 tranh)
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const OUT = join(ROOT, 'public', 'assets', 'art-gemini');
+const OUT = join(ROOT, 'assets', 'art-gemini');
 const TMP = join(ROOT, '.tmp');
 const STORY = JSON.parse(readFileSync(join(ROOT, 'data', 'stories', 'chu-vit-xau-xi.json'), 'utf8'));
 

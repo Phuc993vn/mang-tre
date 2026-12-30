@@ -11,6 +11,9 @@ ROOT = Path(__file__).resolve().parent.parent
 BOOKS = {
     "chu-vit-xau-xi": "chu-vit-xau-xi.json",
     "cay-tre-tram-dot": "cay-tre-tram-dot.json",
+    "banh-chung-banh-giay": "banh-chung-banh-giay.json",
+    "nang-tien-oc": "nang-tien-oc.json",
+    "rua-va-tho": "rua-va-tho.json",
 }
 VOICES = {
     "hoai-my": "vi-VN-HoaiMyNeural",

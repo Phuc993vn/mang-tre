@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { STYLE, NEG, STORIES } from './prompts.mjs';
 
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const OUT = join(ROOT, 'public', 'assets', 'art-gemini');
+const OUT = join(ROOT, 'assets', 'art-gemini');
 const MODEL = 'gemini-2.5-flash-image';
 const DELAY_MS = 8000; // nể free-tier
 

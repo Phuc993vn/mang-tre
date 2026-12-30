@@ -6,7 +6,7 @@ import { join } from 'node:path';
 
 const CDP = 'http://127.0.0.1:9222';
 const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
-const DIR = join(ROOT, 'public', 'assets', 'art-gemini');
+const DIR = join(ROOT, 'assets', 'art-gemini');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const FILES = ['chu-vit-s4.png', 'chu-vit-p02.png', 'cay-tre-p08.png'];

@@ -1,0 +1,235 @@
+{
+  "slug": "rua-va-tho",
+  "title": "Rùa và Thỏ",
+  "subtitle": "Aesop · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 6,
+  "origin": {
+    "name": "Aesop — “The Hare and the Tortoise” (khoảng thế kỷ 6 TCN)",
+    "detail": "Ngụ ngôn Hy Lạp cổ của Aesop, truyền lại qua các tập Phaedrus-La Fontaine và bản dịch tiếng Anh cổ (đều public domain). Bản gốc dưới đây dịch trung thành ngụ ngôn cổ, giữ nguyên mọi nút cốt.",
+    "license": "Public domain (cổ điển)"
+  },
+  "cover": "assets/art-gemini/rua-va-tho-cover.jpg",
+  "coverAlt": "Rùa mai xanh đốm vàng bước đều trên đường mòn rừng, Thỏ trắng tai dài chạy vun vút phía sau để lại vệt gió, hoa dại vàng hai bên",
+  "original": {
+    "label": "Bản ngụ ngôn cổ (dịch trung thành)",
+    "paragraphs": [
+      "Thỏ tự hào mình chạy nhanh nhất rừng, ngày nào cũng khoe với các bạn. Rùa chậm chạp nghe thế bèn nói: “Vậy ta thử đua một vòng xem sao.” Thỏ cười phá lên: “Đua với mi ư? Được thôi, ta còn ngủ một giấc dậy cũng thắng.”",
+      "Hai bên hẹn mốc đích là gốc đa đầu đường. Cuộc đua bắt đầu. Thỏ phóng vun vút, một lát đã vượt xa Rùa hàng dặm. Thấy Rùa còn lụm cụm mãi phía sau, Thỏ nằm xuống bãi cỏ ven đường, gác chân, ngủ ngon lành.",
+      "Rùa không hề dừng, cứ bước đều đều một nhịp, qua suối, qua đồi, suốt buổi trưa. Gần tới đích, Thỏ giật mình tỉnh, phóng như bay, nhưng vừa kịp thấy Rùa chạm vạch trước mình.",
+      "Bài học留存 đến nay: chậm mà chắc vẫn thắng người nhanh mà chủ quan."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Chậm mà chắc",
+    "sections": [
+      {
+        "title": "Chiếc lá chạm mũi",
+        "art": "assets/art-gemini/rua-va-tho-p01.png",
+        "artAlt": "Buổi sáng rừng thông, một chiếc lá vàng rơi nhẹ chạm lên mũi Rùa mai xanh đốm đang ngước nhìn, sương đọng trên cỏ",
+        "caption": "Rừng sáng, một chiếc lá rơi.",
+        "paragraphs": [
+          "Một chiếc lá rơi. Chạm nhẹ vào mũi Rùa. Rùa ngước lên. Trời xanh trong như vừa rửa.",
+          "Rừng buổi sáng còn dính sương. Chỗ nào cũng thơm mùi đất ẩm."
+        ]
+      },
+      {
+        "title": "Thỏ chạy vun vút",
+        "art": "assets/art-gemini/rua-va-tho-p02.png",
+        "artAlt": "Thỏ trắng tai dài chạy vun vút trên đường mòn để lại vệt gió và bụi hoa dại, các bạn sóc chim nhìn theo tròn mắt",
+        "caption": "Chạy một vòng rừng… mất một tách trà.",
+        "paragraphs": [
+          "Từ đầu đường, Thỏ phóng tới. Vút! Chỉ còn vệt gió và bụi hoa.",
+          "“Nhanh nhất rừng là mình đây!” Thỏ reo, răng cửa nhấp nháy. Sóc vỗ tay. Chim hót líu lo."
+        ]
+      },
+      {
+        "title": "Lời thách đố",
+        "art": "assets/art-gemini/rua-va-tho-p03.png",
+        "artAlt": "Rùa mai xanh ngước cổ nhìn Thỏ trắng đang kiêu hãnh đứng chống hông, bạn bè rừng vây quanh tò mò, trống trải bãi cỏ",
+        "caption": "“Vậy mình đua một vòng nhé?”",
+        "paragraphs": [
+          "Rùa từ tốn nói: “Nhanh thật đấy. Nhưng… mình đua một vòng nhé?”",
+          "Thỏ cười nghiêng ngả. “Đua với bạn? Được thôi! Mình ngủ dậy cũng thắng.”"
+        ]
+      },
+      {
+        "title": "Gốc đa làm mốc",
+        "art": "assets/art-gemini/rua-va-tho-p04.png",
+        "artAlt": "Gốc đa cổ thụ tán rộng đứng cuối đường mòn, dây leo đung đưa, bạn sóc cầm lá cỏ nhỏ làm cờ hiệu, đông bạn rừng tụ lại",
+        "caption": "Đích là gốc đa đầu đường.",
+        "paragraphs": [
+          "Cả bọn rủ nhau ra mắt. Mốc đích: gốc đa đầu đường. Sóc cầm một ngọn cỏ làm cờ.",
+          "Một, hai, ba… Chuột chù huýt gió. Cuộc đua bắt đầu!"
+        ]
+      },
+      {
+        "title": "Vút!",
+        "art": "assets/art-gemini/rua-va-tho-p05.png",
+        "artAlt": "Thỏ trắng phóng như tên xuyên qua rừng cây, thân thể kéo thành vệt mờ, lá bay tứ tung, phía sau xa Rùa nhỏ bé vừa bước",
+        "caption": "Thỏ biến mất sau khúc quành.",
+        "paragraphs": [
+          "Vút! Thỏ biến mất sau khúc quành. Lá bay tứ tung như trăng mưa.",
+          "Rùa… bước. Bước một. Rồi bước hai. Chân ngắn, nhưng không nghỉ."
+        ]
+      },
+      {
+        "title": "Chỗ cỏ mềm",
+        "art": "assets/art-gemini/rua-va-tho-p06.png",
+        "artAlt": "Thỏ trắng nằm duỗi chân trên bãi cỏ mềm ven đường dưới tán hoa vàng, mắt lim dim buồn ngủ, bướm bay lơ lửng",
+        "caption": "“Ngủ một giấc thôi…”",
+        "paragraphs": [
+          "Chạy được nửa đường, Thỏ ngoái lại. Xa phía sau, Rùa chỉ nhỏ bằng hạt đậu.",
+          "“Ối chà, còn sớm lắm.” Thỏ chọn chỗ cỏ mềm. Gió thổi dễ chịu. Bướm bay quanh. Mắt Thỏ lim dim…",
+          "“Một giấc thôi…” — rồi Thỏ ngủ."
+        ]
+      },
+      {
+        "title": "Bước đều",
+        "art": "assets/art-gemini/rua-va-tho-p07.png",
+        "artAlt": "Rùa mai xanh đốm bước đều trên đường mòn qua rừng, lòng bàn chân để vết nhỏ, mắt hiền nhìn thẳng phía trước",
+        "caption": "Bước một… rồi bước hai.",
+        "paragraphs": [
+          "Rùa đi ngang chỗ Thỏ ngủ. Nhẹ nhàng. Không cười, không buồn. Chỉ bước.",
+          "Chậm mà chắc, có sao đâu.",
+          "Qua suối. Lội bãi sỏi. Nắng lên tận đỉnh đầu. Rùa vẫn bước."
+        ]
+      },
+      {
+        "title": "Con suối mát",
+        "art": "assets/art-gemini/rua-va-tho-p08.png",
+        "artAlt": "Rùa lội qua dòng suối nông trong veo, nước xòe vòng tròn quanh mai, cá bé bơi lượn, đá cuội màu dưới nắng",
+        "caption": "Nước mát chảy quanh chân.",
+        "paragraphs": [
+          "Con suối chắn đường. Nước mát chảy vòng quanh chân Rùa. Cá bé bơi lượn chào.",
+          "Rùa chống chân, lội từng bước. Bốn chân ngắn… mà chưa từng bỏ cuộc."
+        ]
+      },
+      {
+        "title": "Mưa nhỏ",
+        "art": "assets/art-gemini/rua-va-tho-p09.png",
+        "artAlt": "Mưa nhỏ lất phất qua tán rừng, Rùa rút cổ vào mai vẫn tiến về phía trước, lá cây đỡ giọt mưa xanh mướt",
+        "caption": "Trời mưa… Rùa có sẵn nhà.",
+        "paragraphs": [
+          "Trời đổ mưa lất phất. Cây rung leaves rung. Rùa rút cổ vào mai — nhà mang theo, ấm ngon.",
+          "Mưa nhỏ thôi. Lát lại tạnh. Rùa bước tiếp."
+        ]
+      },
+      {
+        "title": "Giấc mơ của Thỏ",
+        "art": "assets/art-gemini/rua-va-tho-p10.png",
+        "artAlt": "Thỏ trắng ngủ say mỉm cười, bong bóng giấc mơ hiện Rùa thua cuộc với cờ trắng, hoa cỏ xếp thành vòng quanh",
+        "caption": "Thỏ mơ mình thắng… lần nữa.",
+        "paragraphs": [
+          "Trong giấc ngủ, Thỏ mơ. Mơ mình về đích trước. Mơ bạn bè vỗ tay. Mơ cả cờ hoa gió.",
+          "Nghiêng đầu. Nghiêng tai. Thỏ cười khe khẽ, ngủ say hơn."
+        ]
+      },
+      {
+        "title": "Gần gốc đa",
+        "art": "assets/art-gemini/rua-va-tho-p11.png",
+        "artAlt": "Gốc đa cổ thụ đã gần, tán cây đổ bóng mát, Rùa nhỏ bước vào bóng đó, các bạn rừng bên gốc đa bắt đầu reo lên",
+        "caption": "Bóng đa… tới gần rồi!",
+        "paragraphs": [
+          "Bóng đa xanh mát đổ dài trên đường. Rùa đã thấy bạn bù ở đích vẫy tay.",
+          "Chậm mà chắc, có sao đâu.",
+          "Bước cuối. Chân trước chống lên vạch cỏ."
+        ]
+      },
+      {
+        "title": "Chạm vạch!",
+        "art": "assets/art-gemini/rua-va-tho-p12.png",
+        "artAlt": "Rùa mai xanh chạm chân vạch đích bằng cỏ trước gốc đa, sóc giơ ngọn cờ cao reo mừng, các bạn rừng nhảy tưng vây quanh",
+        "caption": "Rùa… về nhất!",
+        "paragraphs": [
+          "Chạm! Chân Rùa đặt lên vạch cỏ. Cả rừng ồ lên. Sóc giơ ngọn cờ cao chót vót.",
+          "“Rùa về nhất! Rùa về nhất!” — reo đến lá rung."
+        ]
+      },
+      {
+        "title": "Thỏ tỉnh giấc",
+        "art": "assets/art-gemini/rua-va-tho-p13.png",
+        "artAlt": "Thỏ trắng giật mình tỉnh dậy tóc tai xơ lên, nhìn xa khói bụi, vội phóng như bay trong tư thế căng đà, hoa cỏ né sang hai bên",
+        "caption": "Vút! Nhưng muộn rồi.",
+        "paragraphs": [
+          "Tiếng reo bay tới tai Thỏ. Thỏ bật dậy, tai dựng ngược. “Hả? Gốc đa? Reo gì thế?”",
+          "Vút! Thỏ phóng nhanh nhất đời. Cỏ né sang hai bên. Nhưng ở vạch đích… bạn bè đã vây kín."
+        ]
+      },
+      {
+        "title": "Bạn về nhì",
+        "art": "assets/art-gemini/rua-va-tho-p14.png",
+        "artAlt": "Thỏ trắng đến nơi hổ thẹn đưa tận tay chúc mừng Rùa đang được đội vòng hoa cỏ trên cổ, các bạn rừng vỗ tay quanh",
+        "caption": "“Bạn giỏi thật đấy!”",
+        "paragraphs": [
+          "Thỏ đến, thở hồng hộc. Rùa đang đội vòng hoa cỏ trên cổ. Bạn forest đặt vòng lên đầu Rùa tròn ủ.",
+          "Thỏ cúi xuống, nói thật lòng: “Bạn giỏi thật đấy. Mình khinh địch rồi.”",
+          "Rùa cười: “Mình chỉ đi… đều một nhịp thôi.”"
+        ]
+      },
+      {
+        "title": "Món quà của Rùa",
+        "art": "assets/art-gemini/rua-va-tho-p15.png",
+        "artAlt": "Rùa để Thỏ trắng ngồi lên mai xanh, cả hai cùng về trong hoàng hôn vàng, bạn rừng theo sau hát ca, bóng dài trên đường mòn",
+        "caption": "Cưỡi lên mai, về cùng nhau.",
+        "paragraphs": [
+          "Rùa nói: “Hay là… mình chở bạn về?” Thỏ tròn mắt. Ngồi lên mai xanh, ênh như thuyền nhỏ.",
+          "Chậm rãi. Ấm áp. Cả rừng đi sau, hát nghêu ngao về nhà."
+        ]
+      },
+      {
+        "title": "Đi đều một nhịp",
+        "art": "assets/art-gemini/rua-va-tho-p16.png",
+        "artAlt": "Hoàng hôn rừng vàng cam, đường mòn về nhà, vết chân Rùa đều đặn in dài trên đất ẩm, hoa dại khép cánh ngủ",
+        "caption": "Chậm mà chắc… về tới nơi.",
+        "paragraphs": [
+          "Chậm mà chắc, về đích đầu.",
+          "Đi đều một nhịp, cũng về tới trời.",
+          "Ngày mai, Rùa lại bước. Bạn nhỏ cũng vậy nhé — cứ đi đều, đừng ngại chậm."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Mở truyện", "kind": "thêm mới",
+      "orig": "Ngụ ngôn mở bằng “Thỏ khoe mình chạy nhanh nhất rừng”.",
+      "pt": "Vào bằng chiếc lá rơi chạm mũi Rùa — khung rừng sớm, rồi mới tới Thỏ.",
+      "note": "Quy tắc 1: vật mồi nhỏ mở đầu, cho bé vào không khí trước khi vào chuyện." },
+    { "beat": "Lời thách đố", "kind": "giữ nút cốt",
+      "orig": "Rùa đề nghị đua; Thỏ cười khinh địch.",
+      "pt": "Giữ nguyên lời thách và câu “ngủ dậy cũng thắng”.",
+      "note": "Nút gây toàn bộ câu chuyện — giữ đúng, chỉ thêm “Rùa từ tốn nói” cho đúng chất nhân vật." },
+    { "beat": "Mốc đích", "kind": "thêm mới",
+      "orig": "Chỉ nói “đến một mốc nào đó”.",
+      "pt": "Chọn cụ thể: gốc đa đầu đường, sóc cầm ngọn cỏ làm cờ.",
+      "note": "Bé cần thấy đích bằng mắt; chi tiết cờ cỏ cho cảnh kết reo mừng." },
+    { "beat": "Thỏ ngủ", "kind": "giữ nút cốt",
+      "orig": "Thỏ vượt xa, nằm xuống cỏ ngủ ngon.",
+      "pt": "Giữ nguyên; thêm bướm bay, gió thổi cho “buồn ngủ” thành hình.",
+      "note": "Nguyên nhân thua giữ trọn — chủ quan vì vượt xa." },
+    { "beat": "Hành trình của Rùa", "kind": "thêm mới",
+      "orig": "Chỉ một câu: “Rùa cứ bước đều suốt buổi trưa.”",
+      "pt": "Bốn trang: qua suối, mưa nhỏ rút cổ vào mai, mơ của Thỏ, bóng đa tới gần — kèm điệp khúc.",
+      "note": "Trái tim Leoz-Studio ở đây: mở rộng phần “đi đều” thành những trang bé đọc được nhịp." },
+    { "beat": "Điệp khúc biến tấu", "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "“Chậm mà chắc, có sao đâu” (×2) → kết: “Chậm mà chắc, về đích đầu.”",
+      "note": "Quy tắc 3: hai lần lặp, lần ba đổi đuôi — đúng mẫu." },
+    { "beat": "Kết bạn thay vì thắng-thua", "kind": "đổi giọng kể",
+      "orig": "Kết bằng câu chúc miệng “chậm mà chắc thắng nhanh mà chủ quan”.",
+      "pt": "Thỏ xin lỗi thật lòng, Rùa chở Thỏ về trên mai — cùng về trong hoàng hôn.",
+      "note": "Quy tắc 10: không giảng đạo — moral nằm trong cảnh Rùa chở Thỏ; thêm cho kết ấm trước giờ ngủ." },
+    { "beat": "Hạt giống", "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "“Đi đều một nhịp, cũng về tới trời.”",
+      "note": "Quy tắc 7: câu bé mang theo, áp được cho việc học chữ, tập đánh răng, mọi thứ." }
+  ],
+  "seedSentence": "Đi đều một nhịp, cũng về tới trời.",
+  "glossary": [
+    { "term": "mốc đích", "note": "dấu cuối đường chạy về tới" },
+    { "term": "khinh địch", "note": "coi thường bạn thi cùng" },
+    { "term": "ngụ ngôn", "note": "chuyện ngắn dạy bài học nhẹ nhàng" }
+  ]
+}

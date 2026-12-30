@@ -1,0 +1,244 @@
+{
+  "slug": "banh-chung-banh-giay",
+  "title": "Bánh Chưng Bánh Giầy",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — legend về Vua Hùng và Lang Liêu",
+    "detail": "Truyện cổ truyền miệng, ghi chép trong các cuốn sách dân gian học đầu thế kỷ 20 (truyền thuyết Lang Liêu — bánh chưng bánh giầy). Không có tác giả cá nhân; thuộc phạm vi public domain. Bản gốc dưới đây kể lại trung thành dòng chuyện truyền thống, rút gọn cho vừa đọc.",
+    "license": "Public domain (dân gian truyền miệng)"
+  },
+  "cover": "assets/art-gemini/banh-chung-banh-giay-cover.jpg",
+  "coverAlt": "Lang Liêu áo nâu ngồi gói bánh chưng vuông bằng lá dock bên nồi đồng to bốc khói, phía trên là bánh giầy tròn trắng và bầu trời sao, ánh lửa ấm",
+  "original": {
+    "label": "Bản dân gian truyền thống (kể lại trung thành)",
+    "paragraphs": [
+      "Vua Hùng thứ sáu có mười tám người con. Vua già rồi, muốn nhường ngôi, bèn truyền lệnh: lễ tế Trời Đất sắp đến, mỗi hoàng tử hãy tìm một món ăn thật ngon để dâng lên, món nào đẹp ý nhất sẽ được truyền ngôi báu.",
+      "Các hoàng tử đua nhau đi tìm của quý. Người săn hươu đen, người bắt cá sông, người lặn lấy ngọc, người tìm hạt dẻ núi, thứ gì quý hiếm cũng lùng cho bằng được. Riêng Lang Liêu — người con mất mẹ sớm, quanh năm một ruộng một nhà — không có gì sang quý. Chàng chỉ có lúa nếp nhà mình trồng.",
+      "Đêm trước lễ, Lang Liêu nằm mộng thấy một vị thần hiện lên bảo: “Hạt gạo tuy nhỏ mà quý. Trong hạt gạo có Trời có Đất. Hãy lấy gạo làm bánh, mọi ý nghĩa đều ở trong đó.”",
+      "Lang Liêu tỉnh dậy, chọn gạo nếp ngon nhất, vo bằng nước suối. Chàng giã đậu, ướp thịt, rửa lá dong. Chàng gói một chiếc bánh vuông, trong có gạo, có đậu, có thịt, coi như hình Đất. Chàng đồ xôi, giã nhuyễn, nặn một chiếc bánh tròn trắng, coi như hình Trời. Đêm đêm chàng nhóm lửa, canh nồi bánh cho chín đều.",
+      "Lễ đến, các hoàng tử bưng những mâm cao cỗ đầy. Lang Liêu chỉ dâng hai chiếc bánh: bánh vuông lá dong, bánh tròn trắng ngần. Vua lấy làm lạ, cắt bánh nếm. Bánh thơm, bùi, ngọt. Lang Liêu tâu: “Bánh vuông như Đất, bánh tròn như Trời. Con lấy lòng con làm nên món tế Trời Đất.”",
+      "Vua khen Lang Liêu hiểu ý sâu, đủ hiền đủ tâm, bèn truyền ngôi cho chàng. Từ đó, mỗi độ Tết đến, dân gian nhớ ơn Lang Liêu, nhà nhà gói bánh chưng, giã bánh giầy. Bánh xanh vuông, bánh trắng tròn, nằm cạnh nhau trên mâm cúng Tổ tiên mình mãi đến nay."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Bánh tròn, bánh vuông, đều từ gạo",
+    "sections": [
+      {
+        "title": "Nắm gạo cuối mùa",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p01.png",
+        "artAlt": "Chàng trai trẻ áo nâu tóc vấn ngồi trước rổ gạo nếp, bàn tay xòe nắm gạo vàng óng ánh nắng, sau lưng ruộng lúa chín và mái nhà tranh",
+        "caption": "Nhà Lang Liêu chỉ có… một nắm gạo.",
+        "paragraphs": [
+          "Nắm gạo cuối mùa nằm gọn trong lòng bàn tay. Ấm ấm. Lang Liêu cầm lên, ngửi. Hương lúa non như cỏ mới cắt.",
+          "Nhà chàng không có ngọc. Không có hươu đen. Chỉ có ruộng lúa, chiếc cuốc, và mẹ đã đi xa."
+        ]
+      },
+      {
+        "title": "Lời vua hỏi",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p02.png",
+        "artAlt": "Vua Hùng già râu bạc trắng áo long vàng ngồi trên chiếu hoa trong điện gỗ, đưa tay truyền lệnh, các hoàng tử áo lụa quỳ nghe",
+        "caption": "“Ai dâng món đẹp ý nhất, truyền ngôi cho người ấy.”",
+        "paragraphs": [
+          "Trong điện, vua Hùng ngả lưng trên chiếu. Râu bạc dài tới ngực. Vua nói, giọng khẽ như gió:",
+          "“Ta già rồi. Lễ Tết này, các con hãy tìm một món ăn. Món nào tế Trời Đất đẹp ý nhất… ta truyền ngôi cho người ấy.”"
+        ]
+      },
+      {
+        "title": "Anh em săn của lạ",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p03.png",
+        "artAlt": "Nhóm hoàng tử áo lụa đỏ xanh dắt ngựa chở rương gỗ trên đường đèo, có người vác chim lạ, có người ôm gáo ngọc, núi non xa mờ",
+        "caption": "Săn chim lạ, lặn tìm ngọc…",
+        "paragraphs": [
+          "Các hoàng tử nháo nhào lên. Người săn chim lạ. Người lặn bắt cá quý. Người đào hạt dẻ núi. Ngựa chạy rầm rập, bụi bay tận mây.",
+          "Lang Liêu đứng nhìn, tay vẫn nắm hạt gạo. Của nhà mình… có mỗi thế thôi."
+        ]
+      },
+      {
+        "title": "Ngồi bờ ruộng",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p04.png",
+        "artAlt": "Buổi chiều tà, Lang Liêu áo nâu ngồi bơ vơ trên bờ ruộng lúa chín vàng, đàn cò trắng bay trên trời, chiếc cuốc nằm cạnh",
+        "caption": "Ruộng lúa im, cò bay về.",
+        "paragraphs": [
+          "Chiều xuống, Lang Liêu ra bờ ruộng ngồi. Lúa chín vàng tới chân. Đàn cò trắng bay về núi.",
+          "“Mình có gì để dâng vua nhỉ?” Chàng hỏi con cò. Con cò vụt bay. Câu hỏi ở lại, thăm thẳm."
+        ]
+      },
+      {
+        "title": "Ông già trong mơ",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p05.png",
+        "artAlt": "Trong giấc mơ ánh vàng dịu, ông già tiên râu tóc bạc trắng áo choàng trắng chỉ tay vào hạt gạo to tỏa sáng, Lang Liêu ngủ gối lên cuốc",
+        "caption": "“Hạt gạo tuy nhỏ, mà trong đó có Trời Đất.”",
+        "paragraphs": [
+          "Đêm ấy, Lang Liêu ngủ quên ở góc nhà. Trong mơ có ông già. Râu trắng, áo trắng, mắt sáng như đóm.",
+          "Ông chỉ vào hạt gạo: “Này con, hạt gạo tuy nhỏ. Nhưng trong hạt gạo… có Trời, có Đất đấy.”",
+          "Rồi ông cười khà khà, tan vào khói. Lang Liêu giật mình tỉnh. Ngoài trời còn sao."
+        ]
+      },
+      {
+        "title": "À, ra thế!",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p06.png",
+        "artAlt": "Lang Liêu đứng dang tay giữa ruộng, một tay cầm hạt gạo, mắt sáng bừng, nhìn trời tròn phía trên và thửa ruộng vuông phía dưới, nắng sớm vàng",
+        "caption": "Vuông như Đất. Tròn như Trời.",
+        "paragraphs": [
+          "Sáng ra, Lang Liêu nhìn trời. Trời… tròn. Chàng nhìn ruộng. Ruộng… vuông.",
+          "Tim đập thình thịch. “À, ra thế! Bánh vuông như Đất. Bánh tròn như Trời!”",
+          "Chàng vốc nắm gạo, chạy về nhà. Gió theo sau, ào ào."
+        ]
+      },
+      {
+        "title": "Đong gạo, vo nước suối",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p07.png",
+        "artAlt": "Lang Liêu quỳ bên dòng suối trong veo đang vo gạo nếp trắng ngần trong rổ tre, nước suối lấp lánh nắng, hoa dại bên bờ",
+        "caption": "Gạo ngon nhất, nước trong nhất.",
+        "paragraphs": [
+          "Chàng đong gạo. Hạt nào hạt nấy tròn mẩy. Vo bằng nước suối đầu nguồn. Xoạt! Xoạt! Nước trong veo trôi qua ngón tay.",
+          "Gạo chàng chọn là gạo nhà mẹ để lại. Chàng vo chậm. Chậm lắm. Như đang nói chuyện với mẹ."
+        ]
+      },
+      {
+        "title": "Đậu, thịt, lá dong",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p08.png",
+        "artAlt": "Mâm tre gỗ với đậu vàng, thịt ba rọi, lá dong xanh mướt và lạt giang xếp sẵn, đôi tay Lang Liêu đang rửa lá dong bên chum nước",
+        "caption": "Chuẩn bị tươm tất.",
+        "paragraphs": [
+          "Đậu vàng, giã dập. Thịt ba rọi, ướp tiêu. Lá dong rửa hai nước, để ráo.",
+          "Lang Liêu xếp từng chiếc lá. Thẳng thớm. Gọn gàng. Như xếp lời chào lên mâm."
+        ]
+      },
+      {
+        "title": "Gói bánh vuông",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p09.png",
+        "artAlt": "Đôi bàn tay cận cảnh gói bánh chưng vuông vức bằng lá dong xanh, buộc lạt giang thành chữ bút, gạo đậu thịt lộ một góc, nồi đồng to phía sau",
+        "caption": "Bốn góc lá gấp ngay ngắn.",
+        "paragraphs": [
+          "Lá dong trải xuống. Gạo trải trước. Đậu, thịt, rồi gạo phủ sau cùng. Bốn góc lá gập vào. Vuông vức!",
+          "Lạt giang buộc chữ thập. Rút! Rút! Dây căng tròn. Bánh nằm im như viên gạch non xanh."
+        ]
+      },
+      {
+        "title": "Giã bánh tròn",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p10.png",
+        "caption": "Thịch! Thịch! Xôi dẻo quánh lại.",
+        "artAlt": "Lang Liêu và cô bé hàng xóm cùng giã xôi trong cối đá, chiếc chày gỗ nâng lên, bột trắng văng nhẹ, hai người cười tươi",
+        "paragraphs": [
+          "Xôi chín, đổ ra cối đá. Thịch! Thịch! Chày nặng nhịp nhàng. Cô bé hàng xóm chạy sang giúp. Hai người giã, miệng cười không ngớt.",
+          "Xôi dẻo quánh lại, trắng như mây. Nặn tròn. Vo mượt. Bánh giầy tròn ơi là tròn!"
+        ]
+      },
+      {
+        "title": "Canh nồi bánh",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p11.png",
+        "artAlt": "Đêm khuya, lửa đỏ soi cạnh nồi đồng to bốc khói trắng, Lang Liêu ngồi chống gối canh lửa, trời đầy sao, vài đốm đom đóm",
+        "caption": "Lửa hồng rực tay, sao đầy trời.",
+        "paragraphs": [
+          "Nồi đồng to sôi lục bục. Từng tiếng. Thong thả. Lang Liêu nhóm thêm tí nháng, ngồi canh.",
+          "Bánh tròn, bánh vuông, đều từ gạo.",
+          "Ngoài trời sao rắc đầy sân. Đom đóm bay vào, tưởng là sao rơi xuống thăm."
+        ]
+      },
+      {
+        "title": "Dâng vua",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p12.png",
+        "artAlt": "Lang Liêu mang khay gỗ với bánh chưng vuông lá dong và bánh giầy tròn trắng dâng lên vua Hùng ngồi trên chiếu, quan hai bên nhìn chăm chú",
+        "caption": "Mâm cao cỗ đầy… và một khay lam.",
+        "paragraphs": [
+          "Ngày lễ, điện vua rực rỡ. Mâm cao, cỗ đầy, sơn son thếp vàng. Chim lạ, cá quý, ngọc sáng lấp lánh.",
+          "Lang Liêu vào sau cùng. Chàng dâng một khay lam gỗ. Trên đó: một bánh vuông, một bánh tròn. Im ỉm."
+        ]
+      },
+      {
+        "title": "Vua cắt bánh",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p13.png",
+        "artAlt": "Vua Hùng già cầm bánh chưng mở lá dong, hơi nóng bốc thơm lừng, cơm nếp xanh, đậu vàng, thịt nâu đẹp mắt, quan hai bên ngửi thơm chăm chú",
+        "caption": "Thơm lên cả điện.",
+        "paragraphs": [
+          "Vua cầm chiếc bánh vuông lên. Bóc lớp lá. Xì! Hơi nóng thoát ra. Cơm nếp xanh, đậu vàng, thịt nâu.",
+          "Vua nếm. Quan nhìn. Cả điện lặng đi… rồi thơm thoáng khắp nơi. Vua gật đầu: “Ngon. Ngon lắm!”"
+        ]
+      },
+      {
+        "title": "Ý trong bánh",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p14.png",
+        "artAlt": "Lang Liêu quỳ dang hai tay chỉ bánh giầy tròn và bánh chưng vuông trước vua Hùng, ánh nắng cửa điện chiếu vào hai chiếc bánh",
+        "caption": "“Bánh vuông như Đất. Bánh tròn như Trời.”",
+        "paragraphs": [
+          "Vua hỏi: “Con làm bánh này, ý nghĩa gì?”",
+          "Lang Liêu tâu: “Bánh vuông như Đất — có gạo, có đậu, có thịt, như Đất nuôi mình. Bánh tròn như Trời — xôi trắng, tròn đầy, như Trời che mình.”",
+          "Bánh tròn, bánh vuông, đều từ gạo.",
+          "Vua nghe, mắt ngân ngấn. Các hoàng tử cúi đầu. Lần đầu tiên, ai cũng thấy hạt gạo… to lạ."
+        ]
+      },
+      {
+        "title": "Ngôi báu trao đi",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p15.png",
+        "artAlt": "Vua Hùng trao ấn vàng cho Lang Liêu quỳ cung nhận, các hoàng tử vỗ tay quanh, sân điện treo cờ hoa đỏ vàng",
+        "caption": "Ngôi báu về người hiểu hạt gạo.",
+        "paragraphs": [
+          "Vua đứng dậy. Chậm rãi. Ngài nói: “Hiểu hạt gạo, tức hiểu dân. Hiểu dân, tức xứng ngồi đây.”",
+          "Ấn vàng trao qua tay Lang Liêu. Ấm. Nặng. Như nắm gạo hôm nào… mà to hơn thôi.",
+          "Cả sân vỗ tay như mưa."
+        ]
+      },
+      {
+        "title": "Mỗi độ Tết về",
+        "art": "assets/art-gemini/banh-chung-banh-giay-p16.png",
+        "artAlt": "Gia đình ba thế hệ quây quần gói bánh chưng cạnh nồi đồng to bốc khói, trẻ con chờ bánh rón rén, cành đào Tết nở hồng, đèn lồng đỏ",
+        "caption": "Nhà nhà gói bánh, nhớ Lang Liêu.",
+        "paragraphs": [
+          "Từ đó, mỗi độ Tết về, nhà nhà gói bánh. Trẻ con rửa lá, bà gói, ông canh lửa. Nồi bánh sôi lục bục cả đêm.",
+          "Bánh tròn, bánh vuông, đều từ lòng.",
+          "Điều ngọt nhất trong hạt gạo, là đôi tay mình tự nấu lên.",
+          "Hạt gạo nhà mình… cũng chạm được tới trời."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Mở truyện", "kind": "lược bớt",
+      "orig": "Bản dân gian giới thiệu vua Hùng thứ sáu có 18 hoàng tử, hoàn cảnh triều đình, lý do tìm người nối ngôi.",
+      "pt": "Vào thẳng nắm gạo cuối mùa trong tay Lang Liêu — “Ấm ấm. Hương lúa non như cỏ mới cắt.”",
+      "note": "Quy tắc 1 (vật mồi mở đầu): bé cầm được món nhỏ trước khi nghe chuyện lớn. Bối cảnh 18 hoàng tử dồn vào một câu." },
+    { "beat": "Lời thách của vua", "kind": "giữ nút cốt",
+      "orig": "“Lễ tế Trời Đất sắp đến, mỗi hoàng tử hãy tìm một món ăn thật ngon để dâng lên.”",
+      "pt": "Giữ nguyên ý, tách câu ngắn, thêm hình ảnh “giọng khẽ như gió”.",
+      "note": "Giữ đúng đề bài trung tâm của truyện; chỉ đổi nhịp nói cho dễ nghe." },
+    { "beat": "Các anh săn của quý", "kind": "làm dịu",
+      "orig": "Các hoàng tử lùng sơn hào hải vị, tranh dành của lạ, có tiếng ganh ghét nhau.",
+      "pt": "Chỉ còn hình ảnh vui: “Ngựa chạy rầm rập, bụi bay tận mây.” — không ai xấu, chỉ vội.",
+      "note": "Quy tắc 6: không dựng anh em thù ghét; bé nghe xong vẫn thương cả nhà." },
+    { "beat": "Ngồi bờ ruộng", "kind": "thêm mới",
+      "orig": "Không có cảnh này — Lang Liêu buồn vì nghèo, được kể bằng lời người kể.",
+      "pt": "Thêm cảnh chiều tà ngồi bờ ruộng, hỏi con cò: “Mình có gì để dâng vua nhỉ?”",
+      "note": "Câu hỏi thở (quy tắc 5) + cho cảnh vật làm bạn lắng nghe." },
+    { "beat": "Giấc mơ thần dạy", "kind": "giữ nút cốt",
+      "orig": "Thần hiện lên bảo: “Hạt gạo tuy nhỏ mà quý, trong hạt gạo có Trời có Đất.”",
+      "pt": "Giữ nguyên câu cửa miệng của thần; thêm “râu trắng, áo trắng, mắt sáng như đóm” và tiếng cười “khà khà”.",
+      "note": "Nút cốt quan trọng nhất giữ nguyên văn; chi tiết hình giúp bé nhớ." },
+    { "beat": "Cách làm bánh", "kind": "thêm mới",
+      "orig": "Bản dân gian chỉ nói “chàng lấy gạo làm bánh”.",
+      "pt": "Ba trang minh bạch: đong gạo vo suối — đậu thịt lá dong — gói vuông, giã tròn, với tượng thanh “Rược! Thịch! Rút!”. ",
+      "note": "Quy tắc 4 (tượng thanh) + cho bé thấy món ăn làm từ đôi tay, không phải phép màu." },
+    { "beat": "Điệp khúc biến tấu", "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "“Bánh tròn, bánh vuông, đều từ gạo” (×2) → kết: “Bánh tròn, bánh vuông, đều từ lòng.”",
+      "note": "Nhịp ru xuyên truyện; chữ “gạo” hóa thành “lòng” ở câu kết — đúng quy tắc 3." },
+    { "beat": "Vua nếm và truyền ngôi", "kind": "giữ nút cốt",
+      "orig": "Vua nếm bánh, khen ngon, hỏi ý nghĩa, Lang Liêu giảng Đất–Trời, vua truyền ngôi.",
+      "pt": "Giữ đủ từng bước; thêm “ai cũng thấy hạt gạo… to lạ” và câu của vua “Hiểu hạt gạo, tức hiểu dân.”",
+      "note": "Câu vua nói là lời Leoz-Studio thêm để chốt moral bằng hình ảnh, không giảng đạo (quy tắc 10)." },
+    { "beat": "Kết — tục lệ Tết", "kind": "giữ nút cốt",
+      "orig": "“Từ đó dân gian nhớ ơn Lang Liêu, nhà nhà gói bánh chưng bánh giầy.”",
+      "pt": "Thêm cảnh gia đình ba thế hệ gói bánh và hạt giống kết: “Hạt gạo nhà mình… cũng chạm được tới trời.”",
+      "note": "Quy tắc 7: câu mang theo đi ngủ, gắn với chính bếp nhà bé." }
+  ],
+  "seedSentence": "Hạt gạo nhà mình cũng chạm được tới trời.",
+  "glossary": [
+    { "term": "lá dong", "note": "lá to xanh, dùng gói bánh chưng" },
+    { "term": "lạt giang", "note": "dây tre mềm, buộc bánh" },
+    { "term": "khay lam", "note": "mâm gỗ nông dân, quanh năm" }
+  ]
+}
