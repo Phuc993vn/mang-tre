@@ -29,13 +29,13 @@ const MIME = {
   '.md': 'text/markdown; charset=utf-8',
 };
 
-// /...    -> public/...
+// /...    -> tệp ở gốc repo (site tĩnh chạy được cả local lẫn GitHub Pages)
 // /data/  -> data/...
 function resolve(urlPath) {
   const clean = decodeURIComponent(urlPath.split('?')[0]);
   if (clean.startsWith('/data/')) return { file: join(ROOT, 'data', clean.slice(6)), status: true };
   const sub = clean === '/' ? 'index.html' : clean.slice(1);
-  return { file: join(ROOT, 'public', sub), status: true };
+  return { file: join(ROOT, sub), status: true };
 }
 
 const server = http.createServer(async (req, res) => {
