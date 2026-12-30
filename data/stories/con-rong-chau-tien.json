@@ -27,7 +27,7 @@
     "sections": [
       {
         "title": "Cái nôi bằng tơ",
-        "art": "assets/art-gemini/con-rong-chau-tien-p01.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p01.jpg",
         "artAlt": "Một cái bọc tròn trắng ngà phát sáng nhẹ nằm giữa nhánh rừng thông, vỏ ngoài như tơ mềm, mây sương vây quanh, tinh mơ",
         "caption": "Cái nôi kỳ lạ bằng tơ.",
         "paragraphs": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Người của biển",
-        "art": "assets/art-gemini/con-rong-chau-tien-p02.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p02.jpg",
         "artAlt": "Lạc Long Quân chàng rồng hiền dạng người áo long xanh biển viền vảy bạc tóc xanh đen, đứng trên sóng dạy dân làng chài kéo lưới, cá bạc lấp lánh",
         "caption": "Biển có chú rồng hiền.",
         "paragraphs": [
@@ -47,7 +47,7 @@
       },
       {
         "title": "Người của núi",
-        "art": "assets/art-gemini/con-rong-chau-tien-p03.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p03.jpg",
         "artAlt": "Âu Cơ nàng tiên áo lụa hồng đất tóc đen dài cài hoa đào, ngồi cạnh nhà tranh dạy các bà mẹ ươm dâu non, kén tằm trắng trong khay tre",
         "caption": "Núi có nàng tiên dịu.",
         "paragraphs": [
@@ -57,7 +57,7 @@
       },
       {
         "title": "Gặp nhau nơi bờ biển",
-        "art": "assets/art-gemini/con-rong-chau-tien-p04.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p04.jpg",
         "artAlt": "Bờ biển nắng sớm, Lạc Long Quân và Âu Cơ đứng nói chuyện cạnh thuyền con, sóng vẽ hoa trắng, chim biển bay vòng trên trời xanh",
         "caption": "Sóng hát. Mây dừng lại.",
         "paragraphs": [
@@ -67,7 +67,7 @@
       },
       {
         "title": "Đám cưới bên sóng",
-        "art": "assets/art-gemini/con-rong-chau-tien-p05.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p05.jpg",
         "artAlt": "Đám cưới đơn sơ trên bãi cát, Lạc Long Quân và Âu Cơ chắp tay cúi chào dân làng quần áo nâu vá, dây hoa rừng đeo cổ hai người, hoàng hôn vàng",
         "caption": "Một nhà, hai quê: núi và biển.",
         "paragraphs": [
@@ -77,7 +77,7 @@
       },
       {
         "title": "Bọc trăm trứng",
-        "art": "assets/art-gemini/con-rong-chau-tien-p06.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p06.jpg",
         "artAlt": "Âu Cơ ngồi bên giường tre đặt cái bọc tròn trắng ngà, hai tay ủ ấm, Lạc Long Quân ngồi gần nhìn, ánh nến vàng dịu",
         "caption": "Nôi nhỏ… đếm mãi không hết.",
         "paragraphs": [
@@ -88,7 +88,7 @@
       },
       {
         "title": "Trăm tiếng cười",
-        "art": "assets/art-gemini/con-rong-chau-tien-p07.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p07.jpg",
         "artAlt": "Trăm em bé khỏe mạnh tóc đen mượt chạy chơi trên bãi cỏ, có em áo xanh biển có em áo hồng núi, cha mẹ cười nhìn, hoa dại nở vàng",
         "caption": "Một, hai… một trăm em!",
         "paragraphs": [
@@ -98,7 +98,7 @@
       },
       {
         "title": "Trẻ lớn nhanh",
-        "art": "assets/art-gemini/con-rong-chau-tien-p08.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p08.jpg",
         "artAlt": "Các em bé lớn dần thành thiếu niên, nhóm áo xanh tập bơi thuyền trên vũng, nhóm áo hồng leo đồi hái lá, cha mẹ đứng giữa hướng dẫn",
         "caption": "Trẻ khôn lớn từng ngày.",
         "paragraphs": [
@@ -108,7 +108,7 @@
       },
       {
         "title": "Chuyện khó nói",
-        "art": "assets/art-gemini/con-rong-chau-tien-p09.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p09.jpg",
         "artAlt": "Đêm trăng, Lạc Long Quân và Âu Cơ ngồi trên phiến đá bờ biển nói chuyện nghiêm túc, tay trong tay, sóng lặng, sao trời",
         "caption": "“Biển gọi mình… núi gọi mình…”",
         "paragraphs": [
@@ -119,7 +119,7 @@
       },
       {
         "title": "Chia hai ngả",
-        "art": "assets/art-gemini/con-rong-chau-tien-p10.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p10.jpg",
         "artAlt": "Năm mươi người con áo xanh theo cha xuống thuyền buồm ra khơi, năm mươi người áo hồng theo mẹ lên triền đồi, hai dòng người vẫy tay nhau, nắng sớm",
         "caption": "Năm mươi xuống biển. Năm mươi lên non.",
         "paragraphs": [
@@ -131,7 +131,7 @@
       },
       {
         "title": "Học sóng, học thuyền",
-        "art": "assets/art-gemini/con-rong-chau-tien-p11.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p11.jpg",
         "artAlt": "Lạc Long Quân dạy các con áo xanh buộc buồm, gỡ lưới, sóng bạc, cá đầy khoang thuyền gỗ, nắng muối",
         "caption": "Biển dạy sức mạnh.",
         "paragraphs": [
@@ -141,7 +141,7 @@
       },
       {
         "title": "Học lúa, học chim",
-        "art": "assets/art-gemini/con-rong-chau-tien-p12.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p12.jpg",
         "artAlt": "Âu Cơ dạy các con áo hồng gieo hạt lúa nương, gùi tre đầy bông lúa, sương núi mỏng, chim rừng bay qua nương lúa non xanh",
         "caption": "Núi dạy sự nhẫn nại.",
         "paragraphs": [
@@ -151,7 +151,7 @@
       },
       {
         "title": "Nhìn nhau từ xa",
-        "art": "assets/art-gemini/con-rong-chau-tien-p13.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p13.jpg",
         "artAlt": "Một em bé áo hồng đứng trên lưng núi chỉ tay về phía biển xa có cánh buồm nhỏ, mẹ Âu Cơ ôm vai, mây trắng lững lờ",
         "caption": "“Kia, nhà em con kia.”",
         "paragraphs": [
@@ -162,7 +162,7 @@
       },
       {
         "title": "Quà qua lại",
-        "art": "assets/art-gemini/con-rong-chau-tien-p14.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p14.jpg",
         "artAlt": "Hai nhóm người áo xanh và áo hồng trao gùi muối trắng và gùi măng cho nhau bên lửa trại nhỏ ở chân đèo, khói lam bay nhẹ",
         "caption": "Muối lên núi. Măng xuống biển.",
         "paragraphs": [
@@ -172,7 +172,7 @@
       },
       {
         "title": "Ngày hẹn về bãi cũ",
-        "art": "assets/art-gemini/con-rong-chau-tien-p15.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p15.jpg",
         "artAlt": "Ngày lễ, một trăm người áo xanh áo hồng sum họp trên bãi biển cũ, đốt lửa lớn, múa vòng quanh lửa, cha mẹ đứng giữa mỉm cười, đêm sao",
         "caption": "Trăm người về đúng hẹn.",
         "paragraphs": [
@@ -183,7 +183,7 @@
       },
       {
         "title": "Người Việt mình",
-        "art": "assets/art-gemini/con-rong-chau-tien-p16.png",
+        "art": "assets/art-gemini/con-rong-chau-tien-p16.jpg",
         "artAlt": "Buổi sáng làng Việt, trẻ em thả diều trên triền đê, diều vẽ hình rồng nhỏ và chim tiên, ruộng lúa xanh nối ra biển xa, nắng mới",
         "caption": "Con Rồng cháu Tiên — là mình đó.",
         "paragraphs": [

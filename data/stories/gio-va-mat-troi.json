@@ -27,7 +27,7 @@
     "sections": [
       {
         "title": "Chiếc áo trên móc tre",
-        "art": "assets/art-gemini/gio-va-mat-troi-p01.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p01.jpg",
         "artAlt": "Một chiếc áo choàng nâu sòng vá nhẹ treo trên móc tre cạnh cửa nhà tranh, sương sớm còn đọng trên mái rạ, hàng cây lặng gió",
         "caption": "Chiếc áo quen thuộc của bác khách.",
         "paragraphs": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Bác khách qua đèo",
-        "art": "assets/art-gemini/gio-va-mat-troi-p02.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p02.jpg",
         "artAlt": "Bác lữ khách râu ngắn đội mũ tròn nâu mặc áo choàng vác gậy gỗ đi bộ trên đường đèo đá, túi vải đeo hông, sáng sớm xanh",
         "caption": "Bác bước đi, phong trần một chút.",
         "paragraphs": [
@@ -47,7 +47,7 @@
       },
       {
         "title": "Hai vị trên đỉnh đèo",
-        "art": "assets/art-gemini/gio-va-mat-troi-p03.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p03.jpg",
         "artAlt": "Trên mây đỉnh đèo, Gió hình người dải lụa xanh xám má phồng và Mặt Trời vàng tròn tia nắng mềm đứng nhìn xuống bác khách nhỏ bé dưới đường, hai vị nhìn nhau tinh nghịch",
         "caption": "Gió gặp Mặt Trời trên mây.",
         "paragraphs": [
@@ -57,7 +57,7 @@
       },
       {
         "title": "Cuộc thi nhỏ",
-        "art": "assets/art-gemini/gio-va-mat-troi-p04.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p04.jpg",
         "artAlt": "Gió và Mặt Trời nhìn xuống bác khách đang mặc áo choàng bước giữa đèo, hai vị bắt tay thỏa thuận, mây trắng cuộn",
         "caption": "“Ai làm bác cởi áo trước?”",
         "paragraphs": [
@@ -67,7 +67,7 @@
       },
       {
         "title": "Gió thổi phù phù",
-        "art": "assets/art-gemini/gio-va-mat-troi-p05.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p05.jpg",
         "artAlt": "Gió thổi rào rào lá bay tứ tán, mũ bác khách sắp bay phải giữ tay, tóc râu tung, áo choàng bay phần phật",
         "caption": "Phù phù! Mũ suýt bay.",
         "paragraphs": [
@@ -78,7 +78,7 @@
       },
       {
         "title": "Gió càng mạnh",
-        "art": "assets/art-gemini/gio-va-mat-troi-p06.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p06.jpg",
         "artAlt": "Gió cuộn thành dòng xoáy lớn cuốn bụi mù, bác khách cúi người cúc kín áo choàng, khăn quấn cổ, bước tạt vào mép đá né gió",
         "caption": "Áo càng… chặt hơn.",
         "paragraphs": [
@@ -90,7 +90,7 @@
       },
       {
         "title": "Gió thổi mệt",
-        "art": "assets/art-gemini/gio-va-mat-troi-p07.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p07.jpg",
         "artAlt": "Gió nằm dài trên đám mây thở hồng hộc, dải lụa xám rũ, lá cây rơi xuống lặng, bác khách phía dưới vẫn bước",
         "caption": "Phù… gió hết hơi rồi.",
         "paragraphs": [
@@ -100,7 +100,7 @@
       },
       {
         "title": "Mặt Trời nhích lên",
-        "art": "assets/art-gemini/gio-va-mat-troi-p08.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p08.jpg",
         "artAlt": "Mặt Trời nhích lên cao hơn, nắng vàng mật đổ xuống dốc đá ấm áp, hoa dại ven đường hé mở, bác khách ngước lên cảm nhận",
         "caption": "Nắng vàng như mật ấm.",
         "paragraphs": [
@@ -110,7 +110,7 @@
       },
       {
         "title": "Bác tháo khăn",
-        "art": "assets/art-gemini/gio-va-mat-troi-p09.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p09.jpg",
         "artAlt": "Bác khách lau mồ hôi trán, tháo khăn quấn cổ cầm trên tay, nắng nhẹ vàng, mát mặt, bác mỉm cười thở ra nhẹ nhõm",
         "caption": "Trán bác bóng những giọt mồ hôi.",
         "paragraphs": [
@@ -120,7 +120,7 @@
       },
       {
         "title": "Áo được cởi ra",
-        "art": "assets/art-gemini/gio-va-mat-troi-p10.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p10.jpg",
         "artAlt": "Bác khách cởi áo choàng vắt trên vai, vén hai tay áo trong, bước đi nhẹ nhõm giữa nắng vàng, mũ đội lại ngay ngắn",
         "caption": "Bác cởi áo… vắt lên vai.",
         "paragraphs": [
@@ -131,7 +131,7 @@
       },
       {
         "title": "Nghỉ chân dưới tán cây",
-        "art": "assets/art-gemini/gio-va-mat-troi-p11.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p11.jpg",
         "artAlt": "Bác khách ngồi nghỉ dưới tán cây xanh mát bên đường, đặt gậy và bị đồ xuống cỏ, chia miếng bánh khô cho chú chim sẻ đậu gần, nắng loang qua lá",
         "caption": "Nắng vừa đủ, gió cũng vừa đủ.",
         "paragraphs": [
@@ -141,7 +141,7 @@
       },
       {
         "title": "Gió hiểu ra",
-        "art": "assets/art-gemini/gio-va-mat-troi-p12.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p12.jpg",
         "artAlt": "Gió ngồi cạnh Mặt Trời trên mây, gãi đầu ngượng nghịu, Mặt Trời cười hiền không đắc ý, hai vị nhìn xuống bác khách nhỏ bé dưới đèo",
         "caption": "“Ông chỉ… tỏa sáng thôi mà.”",
         "paragraphs": [
@@ -152,7 +152,7 @@
       },
       {
         "title": "Gió tập thổi dịu",
-        "art": "assets/art-gemini/gio-va-mat-troi-p13.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p13.jpg",
         "artAlt": "Gió thổi nhẹ qua cánh đồng lúa làm bông lúa nghiêng êm, đẩy cánh thuyền buồm nhỏ trên sông êm ả, sấy những áo phơi trên dây",
         "caption": "Thổi nhẹ cũng có việc tốt.",
         "paragraphs": [
@@ -162,7 +162,7 @@
       },
       {
         "title": "Hai vị cùng giúp",
-        "art": "assets/art-gemini/gio-va-mat-troi-p14.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p14.jpg",
         "artAlt": "Chiều về, gió lành đưa bác khách qua hết đoạn đèo, nắng chiều nhuộm cam con đường, bóng bác dài trên đá, áo choàng vắt vai phất phơ",
         "caption": "Gió đưa đường, nắng giữ ấm.",
         "paragraphs": [
@@ -172,7 +172,7 @@
       },
       {
         "title": "Áo về lại móc tre",
-        "art": "assets/art-gemini/gio-va-mat-troi-p15.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p15.jpg",
         "artAlt": "Tối về, bác khách treo lại áo choàng lên móc tre cạnh cửa, đèn dầu vàng ấm, tách trà nóng bốc khói trên bàn gỗ",
         "caption": "Áo treo lại móc, ấm sực.",
         "paragraphs": [
@@ -182,7 +182,7 @@
       },
       {
         "title": "Câu chuyện bé kể",
-        "art": "assets/art-gemini/gio-va-mat-troi-p16.png",
+        "art": "assets/art-gemini/gio-va-mat-troi-p16.jpg",
         "artAlt": "Đêm quán trọ, bác khách kể chuyện đèo cho nhóm trẻ ngồi quanh, ngoài song — cửa sổ trăng non, gió nhẹ lùa, nến vàng",
         "caption": "Ai tỏa ấm, người quanh tự buông tay.",
         "paragraphs": [
