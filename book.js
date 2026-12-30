@@ -36,7 +36,7 @@ function isRefrain(p, refrain) {
 
 async function run() {
   const slug = new URLSearchParams(location.search).get('slug') || 'cay-tre-tram-dot';
-  const st = await getJSON(`/data/stories/${slug}.json`);
+  const st = await getJSON(`data/stories/${slug}.json`);
   document.title = `${st.title} (truyện tranh) — Măng Tre`;
   $('#lnk-doc').href = `story.html?slug=${slug}`;
 
@@ -191,7 +191,7 @@ async function run() {
     stopAll();
     const key = pageKey();
     if (voice.mode === 'hoai-my' || voice.mode === 'nam-minh') {
-      audio.src = `/assets/audio/${slug}/${voice.mode}/${key}.mp3`;
+      audio.src = `assets/audio/${slug}/${voice.mode}/${key}.mp3`;
       audio.playbackRate = voice.rate;
       audio.onended = advance;
       audio.onerror = () => { setPlaying(false); vText.textContent = 'Chưa có bản ghi — chọn giọng khác'; };

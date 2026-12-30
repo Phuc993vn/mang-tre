@@ -17,8 +17,8 @@ async function getJSON(url) {
 /* ---------- Trang chủ ---------- */
 async function renderHome() {
   const wrap = $('#cards');
-  const { stories } = await getJSON('/data/index.json');
-  const data = await Promise.all(stories.map((s) => getJSON(`/data/stories/${s}.json`)));
+  const { stories } = await getJSON('data/index.json');
+  const data = await Promise.all(stories.map((s) => getJSON(`data/stories/${s}.json`)));
   wrap.innerHTML = '';
   data.forEach((st, i) => {
     const card = el('div', 'card');
@@ -113,7 +113,7 @@ function renderOrigPane(st) {
 
 async function renderStory() {
   const slug = new URLSearchParams(location.search).get('slug') || 'cay-tre-tram-dot';
-  const st = await getJSON(`/data/stories/${slug}.json`);
+  const st = await getJSON(`data/stories/${slug}.json`);
   document.title = `${st.title} — Măng Tre`;
 
   const root = $('#story-root');
