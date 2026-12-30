@@ -1,0 +1,5 @@
+# Măng Tre — bỏ qua khi đưa lên web
+.browser-profile/
+.tmp/
+.gemini-key
+*.log

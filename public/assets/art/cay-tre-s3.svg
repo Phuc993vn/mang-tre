@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 3 — Bụt chỉ cây tre trăm đốt, một đốt hé mở ánh vàng</title>
+  <defs>
+    <linearGradient id="night3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2E3D52"/><stop offset="1" stop-color="#6B7E9C"/>
+    </linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#night3)"/>
+  <circle cx="150" cy="110" r="54" fill="#F2B950" stroke="#3E3128" stroke-width="4"/>
+  <circle cx="132" cy="98" r="8" fill="#E8C777"/><circle cx="168" cy="126" r="5" fill="#E8C777"/>
+  <g fill="#F2B950"><path d="M600 90 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 Z"/><path d="M700 200 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z"/><path d="M80 250 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 Z"/></g>
+  <path d="M0 470 Q220 390 440 462 T800 440 V600 H0 Z" fill="#5E8A63" stroke="#3E3128" stroke-width="4"/>
+  <path d="M0 530 Q300 480 620 532 T800 516 V600 H0 Z" fill="#4C7452"/>
+  <!-- bụng tre rậm -->
+  <g stroke="#46684C" stroke-width="8" stroke-linecap="round" opacity=".8">
+    <path d="M80 470 q-10 -70 6 -108"/><path d="M116 472 q-2 -60 14 -92"/><path d="M640 468 q10 -64 -4 -100"/><path d="M680 470 q2 -56 -12 -86"/>
+  </g>
+  <!-- cây tre trăm đốt trung tâm -->
+  <g transform="translate(430 0)">
+    <path d="M0 470 L-10 70" stroke="#C9A24B" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-4 470 L-14 70" stroke="#8FA05C" stroke-width="8" stroke-linecap="round"/>
+    <g stroke="#3E3128" stroke-width="3.2">
+      <path d="M-18 110 h22 M-19 150 h22 M-20 190 h23 M-20 230 h23 M-21 270 h23 M-21 310 h23 M-22 350 h23 M-22 390 h23 M-17 72 h20"/>
+    </g>
+    <path d="M-11 130 q-56 -10 -78 -46" stroke="#7FA07C" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M-80 90 q-24 4 -32 -14 q20 -8 32 6 Z" fill="#7FA07C"/>
+    <path d="M-12 300 q52 -8 72 -38" stroke="#7FA07C" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M56 266 q22 2 30 -14 q-20 -8 -30 4 Z" fill="#7FA07C"/>
+    <!-- đốt hé mở ánh vàng -->
+    <path d="M-21 190 h23 v40 h-23 Z" fill="#F2B950" stroke="#3E3128" stroke-width="3.2"/>
+    <path d="M-23 200 h12 M-23 212 h16 M-23 224 h10" stroke="#E8A13C" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="#F2B950" stroke-width="4" stroke-linecap="round">
+      <path d="M28 186 l16 -8 M30 210 l18 0 M28 234 l16 8"/>
+    </g>
+  </g>
+  <!-- khoai ngạc nhiên -->
+  <g transform="translate(620 462) scale(.95)">
+    <path d="M-8 38 L-8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <path d="M8 38 L8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-24" y="-22" width="48" height="64" rx="18" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+    <rect x="-20" y="-30" width="40" height="12" rx="6" fill="#3A4A52" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-13 -28 h4 M-3 -28 h4 M7 -28 h4" stroke="#FBF3E4" stroke-width="2.2"/>
+    <path d="M-24 -8 q-16 10 -14 26" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M24 -8 q16 10 14 26" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="-52" r="24" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-24 -56 q24 -26 48 0 q-10 -14 -24 -14 t-24 14 Z" fill="#3E3128"/>
+    <circle cx="-8" cy="-52" r="3.4" fill="#3E3128"/><circle cx="8" cy="-52" r="3.4" fill="#3E3128"/>
+    <circle cx="-12" cy="-58" r="1.8" fill="#3E3128"/><circle cx="12" cy="-58" r="1.8" fill="#3E3128"/>
+    <path d="M-9 -42 q9 9 18 0" stroke="#3E3128" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+    <circle cx="-14" cy="-46" r="3.4" fill="#E07856" opacity=".5"/><circle cx="14" cy="-46" r="3.4" fill="#E07856" opacity=".5"/>
+  </g>
+  <!-- bụt chỉ tre -->
+  <g transform="translate(210 450) scale(.92)">
+    <path d="M-34 44 L-16 -26 L16 -26 L34 44 Z" fill="#E8A13C" stroke="#3E3128" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M-22 6 L22 6" stroke="#C96B84" stroke-width="9"/>
+    <path d="M24 -12 q24 -8 32 -26" stroke="#E8A13C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="58" cy="-42" r="8" fill="#F6D7B8" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="0" cy="-48" r="23" fill="#F6D7B8" stroke="#3E3128" stroke-width="3.4"/>
+    <circle cx="0" cy="-76" r="9" fill="#FFFDF6" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-23 -52 q23 -22 46 0 q-8 -16 -23 -16 t-23 16 Z" fill="#FFFDF6"/>
+    <path d="M-10 -40 q10 26 20 0 q-4 20 -10 22 q-6 -2 -10 -22 Z" fill="#FFFDF6"/>
+    <path d="M-11 -50 q3 -3 6 0 M5 -50 q3 -3 6 0" stroke="#3E3128" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+    <circle cx="-15" cy="-44" r="3.2" fill="#E07856" opacity=".45"/><circle cx="15" cy="-44" r="3.2" fill="#E07856" opacity=".45"/>
+    <path d="M-14 48 h18 M2 48 h18" stroke="#8C6A4F" stroke-width="6" stroke-linecap="round"/>
+    <!-- gậy trúc -->
+    <path d="M-44 52 L-26 -86" stroke="#7FA07C" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-26 -86 q-12 -4 -16 -14 q12 -2 16 8 Z" fill="#7FA07C"/>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

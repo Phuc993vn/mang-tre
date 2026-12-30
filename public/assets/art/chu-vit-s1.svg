@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 1 — Ổ trứng dưới tán ngải cứu, quả trứng to nằm cuối</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#F6ECD9"/>
+  <circle cx="680" cy="100" r="52" fill="#F2B950" stroke="#3E3128" stroke-width="4"/>
+  <g stroke="#E07856" stroke-width="4" stroke-linecap="round">
+    <path d="M680 66 v-14 M680 134 v14 M646 100 h-14 M714 100 h14"/>
+  </g>
+  <path d="M180 110 q30 -20 60 0" stroke="#FFFDF6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- bờ sông -->
+  <path d="M0 470 Q400 420 800 470 V600 H0 Z" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+  <path d="M0 540 Q400 500 800 540 V600 H0 Z" fill="#5E8A63"/>
+  <path d="M420 520 q40 -8 80 0 M560 560 q40 -8 80 0" stroke="#7FB5C9" stroke-width="26" fill="none" stroke-linecap="round" opacity=".7"/>
+  <!-- tán ngải cứu -->
+  <g transform="translate(190 300)">
+    <path d="M0 180 v-120 M0 120 q-52 -8 -68 -52 M0 96 q50 -10 64 -48 M0 60 q-34 -8 -44 -40 M0 44 q30 -8 40 -36" stroke="#7FA07C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-64" cy="58" rx="52" ry="34" fill="#8FB08A" stroke="#3E3128" stroke-width="4" transform="rotate(-14 -64 58)"/>
+    <ellipse cx="60" cy="40" rx="50" ry="32" fill="#7FA07C" stroke="#3E3128" stroke-width="4" transform="rotate(12 60 40)"/>
+    <ellipse cx="-40" cy="-2" rx="40" ry="26" fill="#8FB08A" stroke="#3E3128" stroke-width="4"/>
+    <ellipse cx="38" cy="-30" rx="36" ry="24" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+    <g stroke="#5E8A63" stroke-width="3"><path d="M-88 50 q8 -6 16 -2 M-72 70 q8 -6 16 -2 M40 32 q8 -6 16 -2 M56 12 q8 -6 16 -2"/></g>
+  </g>
+  <!-- ổ trứng + mẹ vịt -->
+  <g transform="translate(430 420)">
+    <!-- ổ -->
+    <ellipse cx="0" cy="60" rx="150" ry="40" fill="#D9C6A6" stroke="#3E3128" stroke-width="4"/>
+    <path d="M-140 44 q20 -10 40 0 M80 76 q20 -10 40 0 M-60 86 q20 -10 40 0" stroke="#C4AE86" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- trứng -->
+    <g fill="#FFFDF6" stroke="#3E3128" stroke-width="3.4">
+      <ellipse cx="-70" cy="26" rx="22" ry="30" transform="rotate(-8 -70 26)"/>
+      <ellipse cx="-24" cy="20" rx="22" ry="30" transform="rotate(4 -24 20)"/>
+      <ellipse cx="22" cy="26" rx="22" ry="30" transform="rotate(9 22 26)"/>
+      <ellipse cx="-46" cy="-16" rx="22" ry="30" transform="rotate(-3 -46 -16)"/>
+      <ellipse cx="0" cy="-22" rx="22" ry="30" transform="rotate(6 0 -22)"/>
+    </g>
+    <!-- hai vỏ trứng đã nở -->
+    <g fill="#FFFDF6" stroke="#3E3128" stroke-width="3">
+      <path d="M-96 -4 q-8 -20 8 -26 q10 16 -8 26 Z"/>
+      <path d="M50 -6 q10 -18 24 -14 q0 18 -24 14 Z"/>
+    </g>
+    <!-- quả trứng to -->
+    <ellipse cx="66" cy="-24" rx="30" ry="40" fill="#F6ECD9" stroke="#3E3128" stroke-width="4" transform="rotate(-6 66 -24)"/>
+    <path d="M54 -44 q8 -6 14 -2" stroke="#D9C6A6" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <!-- mẹ vịt ủ -->
+    <g transform="translate(-8 -96) scale(.9)">
+      <ellipse cx="0" cy="26" rx="52" ry="34" fill="#B07C3F" stroke="#3E3128" stroke-width="3.6"/>
+      <path d="M-44 18 q-16 8 -8 24" fill="#96652F" stroke="#3E3128" stroke-width="3.6"/>
+      <path d="M8 -6 q10 -20 24 -26" stroke="#B07C3F" stroke-width="17" fill="none" stroke-linecap="round"/>
+      <circle cx="42" cy="-36" r="17" fill="#B07C3F" stroke="#3E3128" stroke-width="3.6"/>
+      <path d="M57 -38 q15 4 0 11 q-9 0 -9 -6 Z" fill="#E8A13C" stroke="#3E3128" stroke-width="2.6"/>
+      <circle cx="44" cy="-40" r="2.9" fill="#3E3128"/>
+      <path d="M-14 58 v10 M12 58 v10" stroke="#E8A13C" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <!-- hai vịt con đã nở chạy chơi -->
+  <g transform="translate(600 500) scale(.7)">
+    <ellipse cx="0" cy="0" rx="22" ry="16" fill="#F2C950" stroke="#3E3128" stroke-width="3.4"/>
+    <circle cx="16" cy="-14" r="11" fill="#F2C950" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M26 -16 q10 2 0 7 Z" fill="#E07856" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="18" cy="-16" r="2" fill="#3E3128"/>
+    <path d="M-6 14 l-3 8 M6 14 l3 8" stroke="#E07856" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(680 462) scale(.6)">
+    <ellipse cx="0" cy="0" rx="22" ry="16" fill="#F2C950" stroke="#3E3128" stroke-width="3.4"/>
+    <circle cx="16" cy="-14" r="11" fill="#F2C950" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M26 -16 q10 2 0 7 Z" fill="#E07856" stroke="#3E3128" stroke-width="2"/>
+    <circle cx="18" cy="-16" r="2" fill="#3E3128"/>
+    <path d="M-6 14 l-3 8 M6 14 l3 8" stroke="#E07856" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <!-- chữ pích pích -->
+  <text x="500" y="330" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#6B5A48">pích! pích!</text>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

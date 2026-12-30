@@ -1,0 +1,291 @@
+{
+  "slug": "cay-tre-tram-dot",
+  "title": "Cây Tre Trăm Đốt",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 7,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam (truyền miệng)",
+    "detail": "Cốt truyện dân gian lưu truyền miệng, không bản quyền. Bản gốc dưới đây là bản kể tham chiếu trung thành với cốt truyện truyền thống, viết bằng văn phong kể chuyện thường để tiện so sánh với bản Leoz-Studio.",
+    "license": "Dân gian truyền miệng — public domain"
+  },
+  "cover": "assets/art-gemini/cay-tre-cover.jpg",
+  "coverAlt": "Cậu Khoai tóc đen khăn rằn đứng cạnh cây tre trăm đốt vàng ánh dưới trăng, ông Bụt tóc bạc áo vàng cam cười hiền phía sau",
+  "original": {
+    "label": "Bản gốc (tham chiếu)",
+    "paragraphs": [
+      "Ngày xưa, có một người con trai nhà nghèo tên là Khoai. Cha mất sớm, Khoai phải đi ở cho một phú ông giàu nhất làng để lấy tiền nuôi mẹ.",
+      "Khoai ở đợt cho phú ông suốt ba năm. Sớm gánh nước, trưa cày ruộng, tối chăn trâu, chẳng ngày nào được nghỉ. Cuối năm thứ ba, Khoai đến xin tiền công. Phú ông vuốt râu nói: “Ba năm nay mày ăn nhà tao, ở nhà tao, vậy là tao đã trả công mày rồi. Nay tao cho mày thêm ba bữa cơm no và ba đồng xu. Về đi.”",
+      "Khoai cầm ba đồng xu, tạm biệt phú ông mà trở về nhà mẹ.",
+      "Đi được một quãng, Khoai gặp một ông lão ăn xin. Ông lão nói: “Tôi đói lắm, cho tôi miếng ăn.” Khoai bèn bẻ nửa nải cơm đưa cho ông. Đi tới đầu cầu, Khoai lại gặp ông lão ấy. Lần này Khoai đưa nốt phần cơm còn lại và một đồng xu. Tới bến sông, trời tối, ông lão ấy hiện ra lần thứ ba. Khoai đưa luôn hai đồng xu còn lại rồi ra về tay không.",
+      "Hóa ra ông lão ấy chính là Bụt. Thấy Khoai nghèo mà thật lòng, Bụt dẫn Khoai ra bờ tre, chỉ vào một cây tre có một trăm đốt và bảo: “Con chặt cây tre này mang về nhà. Khi cần gì, con chỉ cần hô: ‘Khắc nhập, khắc xuất’, đốt tre sẽ mở ra cho con lấy vàng bạc, gạo thịt. Nhưng mỗi lần chỉ lấy đủ dùng.”",
+      "Khoai cảm tạ Bụt, chặt tre mang về. Đêm đó đói quá, Khoai thử hô: “Khắc nhập, khắc xuất!” Bỗng các đốt tre hé mở, bên trong toàn là vàng bạc và gạo. Khoai lấy đúng một bát gạo và một nén vàng nhỏ, khép đốt tre lại, từ đó ngày càng làm ăn sung túc.",
+      "Tin cây tre thần lan tới tai phú ông. Phú ông đem cả nhà cửa, ruộng vườn, trâu bò và tiền bạc ra đổi lấy cây tre. Khoai bằng lòng đổi.",
+      "Phú ông khiêng tre về nhà, xếp sẵn mười cái rương trống, rồi hô: “Khắc nhập, khắc xuất!” Tre không mở. Phú ông hô to hơn, hô tới khản cả giọng, cây tre vẫn im lìm, chẳng có gì cả. Phú ông ngồi ôm cây tre, tiếc của cả ngày lẫn đêm, cuối cùng trắng tay.",
+      "Còn Khoai được nhà, được ruộng, đón mẹ về nuôi, giúp đỡ cả hàng xóm láng giềng. Người làng từ đó vẫn bảo: tre thần chỉ nghe lời người tử tế."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, hình ảnh đời thường gần bé. Xem docs/VAN-PHONG-LEOZ-STUDIO.md.",
+    "refrain": "Tre ơi, tre đợi ai?",
+    "sections": [
+      {
+        "title": "Hạt cơm cuối cùng",
+        "art": "assets/art/cay-tre-s1.svg",
+        "artAlt": "Cậu Khoai gánh nước và cày ruộng dưới nắng vàng, bác phú ông trùm tròn áo đỏ tía ngồi đếm tiền trong nhà gỗ",
+        "caption": "Ba năm làm công — dãi nắng dầm mưa.",
+        "paragraphs": [
+          "Một hạt cơm rơi xuống sân đá, lăn hai vòng, nằm im. Cậu Khoai nhặt lên, thổi phù phù, để dành cho bữa sáng. Đó là bữa cơm cuối cùng của ba năm làm công.",
+          "Ba năm ấy, gà chưa kịp gáy thì cậu đã gánh nước. Trưa nắng đổ lửa, cậu vẫn cày. Tối trâu ngủ trước, cậu ngủ sau. Còn bác phú ông ngồi trong nhà, đếm những đồng tiền tròn vo, tròn vo."
+        ]
+      },
+      {
+        "title": "Ba đồng xu",
+        "art": "assets/art-gemini/cay-tre-p02.png",
+        "artAlt": "Bác phú ông béo áo đỏ tía trùm khăn lục bình đưa ba đồng xu nhỏ vào lòng bàn tay cậu Khoai áo nâu vá vá bên cửa nhà gỗ, cậu cúi đầu cảm ơn",
+        "caption": "Ba đồng xu nằm trong lòng bàn tay, còn ấm.",
+        "paragraphs": [
+          "Cuối năm, cậu đến xin công. Bác phú ông vuốt râu: “Ba năm cậu ăn no, ngủ ấm. Tôi cho cậu thêm ba bữa cơm chiều nay, và ba đồng xu. Về đi.”",
+          "Ba đồng xu nằm trong lòng bàn tay, còn ấm. Cậu chào bác, vác chiếc gậy tre, về thăm mẹ. Gió qua bờ tre, xào xạc.",
+          "Tre ơi, tre đợi ai? — Tre đợi cậu Khoai về."
+        ]
+      },
+      {
+        "title": "Gõ cửa lần một",
+        "art": "assets/art-gemini/cay-tre-p03.png",
+        "artAlt": "Cổng làng gỗ dưới nắng, ông lão tóc bạc râu dài áo vàng cam chìa tay xin, cậu Khoai áo nâu khăn rằn đang bẻ nửa nải cơm chia cho ông",
+        "caption": "Cậu chia ngay nửa nải cơm.",
+        "paragraphs": [
+          "Cổng làng vừa khép sau lưng, một ông lão tóc bạc đứng dưới nắng. “Cho tôi miếng cơm, con ơi.” Cậu chia ngay nửa nải cơm."
+        ]
+      },
+      {
+        "title": "Hai bàn tay nhẹ hềnh",
+        "art": "assets/art-gemini/cay-tre-p04.png",
+        "artAlt": "Bến sông trời sẫm tím như đổ mực, ông lão tóc bạc áo vàng cam cười hiền nhận hai đồng xu cuối từ đôi bàn tay trống trải của cậu Khoai",
+        "caption": "Cho đi cả ba lần, hết cả ba xu.",
+        "paragraphs": [
+          "Đầu cầu, ông lão ấy lại đứng đó, áo vàng cam phất phơ. “Cho tôi miếng cơm nhé.” Cậu đưa nốt nửa nải, cộng thêm một đồng xu.",
+          "Tới bến sông, trời sẫm như đổ mực. Ông lão ấy vẫn đứng đó, cười hiền. “Còn gì nữa không, con?” Cậu đặt vào tay ông hai đồng xu cuối. Hai bàn tay cậu nhẹ hềnh."
+        ]
+      },
+      {
+        "title": "Một hình bóng",
+        "art": "assets/art-gemini/cay-tre-p05.png",
+        "artAlt": "Chieu vàng, cậu Khoai đi bộ nhẹ nhàng tay không trên đường quê, phía sau là ba hình bóng mờ ảo của cùng một ông lão áo vàng cam chồng nhau như ba lần gặp",
+        "caption": "Ba lần gặp, một hình bóng.",
+        "paragraphs": [
+          "Bạn nhỏ nhìn kỹ đi: ba lần gặp, một hình bóng. Ông lão này đâu phải người thường đâu.",
+          "Cậu về tay không mà bước chân thật nhẹ. Đói một bữa thì sao, mình còn đôi tay."
+        ]
+      },
+      {
+        "title": "Cây tre trăm đốt",
+        "art": "assets/art-gemini/cay-tre-p06.png",
+        "artAlt": "Đêm trăng vàng tròn, ông lão tóc bạc áo vàng cam giơ gậy tre chỉ cây tre cao vót thân vàng ánh trăm đốt đều tăm tắp, cậu Khoai ngửa nhìn kinh ngạc",
+        "caption": "Một, hai, ba... trăm đốt tròn đều.",
+        "paragraphs": [
+          "Ông lão cười khà khà, dẫn cậu ra bờ tre. Trăng lên rồi. Một cây tre cao vót, thân vàng ánh, đốt nổi lên đều tăm tắp — đếm đi bạn: một, hai, ba... trăm đốt tròn đều.",
+          "“Cây này con chặt về,” ông nói. “Cần gì, con chỉ cần hô: khắc nhập, khắc xuất.” Nói xong, ông bước vào vầng trăng, mất tăm."
+        ]
+      },
+      {
+        "title": "Cọt!",
+        "art": "assets/art/cay-tre-s3.svg",
+        "artAlt": "Đêm trăng, cây tre trăm đốt vàng ánh, một đốt hé mở tỏa ánh vàng, cậu Khoai ngạc nhiên nhìn",
+        "caption": "Cọt! Đốt tre hé mở như nắp rương.",
+        "paragraphs": [
+          "Đêm đó, trong nhà tranh, cái bụng đói đánh trống. Cậu đặt cây tre xuống, run run hô: “Khắc nhập... khắc xuất!”",
+          "Cọt! Một đốt tre hé mở như nắp rương. Bên trong: gạo mới trắng ngần, và một nén vàng bé xíu. Cậu múc đúng một bát gạo, khép đốt tre lại, nói lời cảm ơn."
+        ]
+      },
+      {
+        "title": "Đúng một bát gạo",
+        "art": "assets/art-gemini/cay-tre-p08.jpg",
+        "artAlt": "Sáng sớm nắng vàng bên hiên nhà tranh, cậu Khoai múc gạo trắng từ đốt tre hé mở vào chiếc bát gỗ, nén vàng bé còn nằm trong đốt, nồi cơm bốc khói, chim sẻ đậu hàng rào",
+        "caption": "Múc đúng một bát, nói lời cảm ơn.",
+        "paragraphs": [
+          "Tre ơi, tre nhớ ai? — Tre nhớ cậu vừa cho đi cả cơm lẫn xu."
+        ]
+      },
+      {
+        "title": "Tin lan như gió",
+        "art": "assets/art/cay-tre-s4.svg",
+        "artAlt": "Bác phú ông bụng to áo đỏ tía đội khăn lục bình ôm rương tiền, đưa chìa khóa và giấy ruộng cho cậu Khoai để đổi cây tre",
+        "caption": "Cả nhà, cả ruộng — đổi một cây tre.",
+        "paragraphs": [
+          "Tin cây tre biết hát lan nhanh như gió. Bác phú ông đem theo chìa khóa nhà, tờ giấy ruộng, rương tiền, và cả con trâu cày, đến gõ cửa cậu Khoai.",
+          "“Cậu cho tôi cây tre, tôi cho cậu tất cả những thứ này!” Bác ôm chặt rương tiền, mắt sáng như hai đồng xu mới."
+        ]
+      },
+      {
+        "title": "Đón mẹ về",
+        "art": "assets/art-gemini/cay-tre-p10.png",
+        "artAlt": "Ngôi nhà tranh ấm khói bếp lên thẳng tắp, cậu Khoai dìu bà mẹ tóc trắng bước qua cổng, con trâu vàng đứng bên bờ ruộng xanh, nắng chiều hồng",
+        "caption": "Khói bếp lên, ấm cả một góc trời.",
+        "paragraphs": [
+          "Cậu Khoai nhìn đống của cải, nhìn lại cây tre, rồi gật đầu. “Bác giữ gìn nó cho kỹ nhé.”",
+          "Thế là cậu có nhà, có ruộng, có trâu. Cậu đón mẹ về, quét nhà, nhóm bếp. Khói bếp lên thẳng tắp, ấm cả một góc trời."
+        ]
+      },
+      {
+        "title": "Tre im",
+        "art": "assets/art/cay-tre-s5.svg",
+        "artAlt": "Bác phú ông mặt đỏ ngồi ôm cây tre bên những cái rương trống, lá tre rụng",
+        "caption": "Hô tới khản giọng, tre chỉ xào xạc lá.",
+        "paragraphs": [
+          "Bác phú ông vác tre về, xếp sẵn mười cái rương trống ở cạnh. “Khắc nhập! Khắc xuất!” Tre im.",
+          "Hô to hơn: “KHẮC NHẬP! KHẮC XUẤT!” Tre chỉ xào xạc lá, như đang cười nhỏ."
+        ]
+      },
+      {
+        "title": "Nửa bao gạo",
+        "art": "assets/art-gemini/cay-tre-p12.png",
+        "artAlt": "Chiều muộn, bác phú ông áo đỏ tía ngồi bệt xuống đất ôm cây tre im lặng, cậu Khoai đặt nửa bao gạo và nồi cháo ấm đang bốc khói bên cạnh",
+        "caption": "Cho nữa, khi người ta vừa mất.",
+        "paragraphs": [
+          "Hô tới khản giọng, bác ngồi phịch xuống đất, ôm chặt cây tre. Mặt bác đỏ như vỏ gấc. Trong các đốt tre, chỉ có tiếng gió thổi",
+          "Cậu Khoai nghe tin, xách nửa bao gạo sang cho bác. Bác ôm nồi cháo ấm, lặng đi rất lâu."
+        ]
+      },
+      {
+        "title": "Chồi non",
+        "art": "assets/art-gemini/cay-tre-p13.png",
+        "artAlt": "Mùa xuân nắng mới, cây tre cũ nảy những chồi non mập mạp xanh mướt, vườn nhà xanh rì một màu, bươm bướm nhỏ bay lượn",
+        "caption": "Tre cũ nảy chồi, vườn xanh rì.",
+        "paragraphs": [
+          "Mùa sau, cây tre cũ nảy chồi. Chồi nào cũng mập mạp, xanh mướt. Vườn nhà cậu Khoai xanh rì một màu."
+        ]
+      },
+      {
+        "title": "Bếp nuôi mẹ",
+        "art": "assets/art/cay-tre-s6.svg",
+        "artAlt": "Ngôi nhà tranh khói bếp ấm, cậu Khoai và mẹ già bên nồi cơm, vườn tre non xanh mướt, trẻ con đuổi nhau cười đùa",
+        "caption": "Ai qua đói thì cho bát cơm.",
+        "paragraphs": [
+          "Cậu mở bếp nuôi mẹ, ai qua đói thì cho bát cơm. Trẻ con trong làng đuổi nhau dưới tán tre, cười giòn như bánh đa."
+        ]
+      },
+      {
+        "title": "Tre ơi, tre về với ai?",
+        "art": "assets/art-gemini/cay-tre-p15.png",
+        "artAlt": "Cậu Khoai đứng mỉm cười dưới tán tre xanh rì lay động trong gió, xa xa trẻ con làng đuổi nhau cười đùa, ánh nắng xuyên qua lá",
+        "caption": "Tre về với người biết cho đi.",
+        "paragraphs": [
+          "Tre ơi, tre về với ai? — Tre về với người biết cho đi."
+        ]
+      },
+      {
+        "title": "Hạt cơm mình bớt ra",
+        "art": "assets/art-gemini/cay-tre-p16.png",
+        "artAlt": "Cận cảnh đôi bàn tay cậu Khoai mở một đốt tre nhỏ ánh vàng, hạt gạo trắng ngần nằm gọn trong lòng đốt tre, ánh sáng ấm dịu",
+        "caption": "Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra.",
+        "paragraphs": [
+          "Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "beat": "Mở truyện",
+      "kind": "đổi giọng kể",
+      "orig": "“Ngày xưa, có một người con trai nhà nghèo tên là Khoai.” — mở kiểu công thức cổ tích.",
+      "pt": "“Một hạt cơm rơi xuống sân đá, lăn hai vòng, nằm im.” — mở bằng một chi tiết bé chạm tay được.",
+      "note": "Quy tắc Leoz-Studio số 1 “vật mồi mở đầu”: thay công thức “ngày xưa” bằng hình ảnh đời thường để bé nhập chuyện ngay."
+    },
+    {
+      "beat": "Ba năm làm công",
+      "kind": "giữ nút cốt",
+      "orig": "Sớm gánh nước, trưa cày ruộng, tối chăn trâu, chẳng ngày nào được nghỉ.",
+      "pt": "Giữ đủ ba việc (gánh nước – cày – chăn trâu), tách thành ba câu ngắn nhịp bếp.",
+      "note": "Mọi việc cực của Khoai đều giữ nguyên; chỉ đổi nhịp câu và thêm đối lập “phú ông đếm những đồng tiền tròn vo”."
+    },
+    {
+      "beat": "Cảm xúc khi lãnh công",
+      "kind": "thêm mới",
+      "orig": "Khoai cầm ba đồng xu, tạm biệt phú ông mà trở về nhà mẹ.",
+      "pt": "“Ba đồng xu nằm trong lòng bàn tay, còn ấm.”",
+      "note": "Thêm chi tiết cảm giác để bé “giữ” được khoảnh khắc — bản kể dân gian không tả cảm xúc ở đây."
+    },
+    {
+      "beat": "Ba lần gặp ông lão",
+      "kind": "giữ nút cốt",
+      "orig": "Nửa nải cơm → nốt nửa nải + một xu → hai xu cuối. Ra về tay không.",
+      "pt": "Giữ đúng ba mức cho đi; thêm câu hỏi thở “Bạn nhỏ nhìn kỹ đi: ba lần gặp, một hình bóng.”",
+      "note": "Câu hỏi thở (quy tắc 5) để bé tự phát hiện ông lão là Bụt, thay vì người kể khai ra."
+    },
+    {
+      "beat": "Câu thần chú",
+      "kind": "giữ nút cốt",
+      "orig": "“Khắc nhập, khắc xuất.”",
+      "pt": "Giữ nguyên văn, không đổi một chữ.",
+      "note": "Câu thần chú và cây tre trăm đốt là “chữ ký” của truyện dân gian — bất biến khi kể lại."
+    },
+    {
+      "beat": "Lấy của cải từ tre",
+      "kind": "làm dịu",
+      "orig": "Đốt tre mở ra “vàng bạc, gạo thịt”, Khoai “ngày càng sung túc”.",
+      "pt": "Chú lấy đúng một bát gạo và một nén vàng bé xíu, khép đốt tre lại, nói lời cảm ơn.",
+      "note": "Đổi “sung túc” thành “lấy đủ dùng + biết ơn” — bài học nằm trong hành động, không cần giảng."
+    },
+    {
+      "beat": "Phú ông đổi cả gia sản",
+      "kind": "giữ nút cốt",
+      "orig": "Phú ông đem nhà cửa, ruộng vườn, trâu bò, tiền bạc ra đổi lấy cây tre.",
+      "pt": "Giữ nguyên danh sách tài sản đổi tre; thêm “mắt sáng như hai đồng xu mới”.",
+      "note": "Chỉ thêm một nét vẽ tham lam bằng hình ảnh so sánh gần bé."
+    },
+    {
+      "beat": "Tre im với phú ông",
+      "kind": "làm dịu",
+      "orig": "Hô tới khản giọng, “tiếc của cả ngày lẫn đêm, cuối cùng trắng tay”.",
+      "pt": "Giữ hệ quả thất bại nhưng bỏ chữ “tiếc của”, thay bằng “Bác ôm nồi cháo ấm, lặng đi rất lâu”.",
+      "note": "Bớt độ xoáy vào sự trừng phạt — trẻ 4–9 tuổi cần thấy hậu quả, không cần thấy nhân vật bị đè bẹp."
+    },
+    {
+      "beat": "Khoai sang cho phú ông gạo",
+      "kind": "thêm mới",
+      "orig": "Không có chi tiết này ở bản kể dân gian.",
+      "pt": "“Cậu Khoai nghe tin, xách nửa bao gạo sang cho bác.”",
+      "note": "Thêm tình tiết nhân hậu sau chiến thắng — nhân vật chính tử tế cả với người từng đối xử tệ với mình."
+    },
+    {
+      "beat": "Kết truyện",
+      "kind": "đổi giọng kể",
+      "orig": "“Người làng từ đó vẫn bảo: tre thần chỉ nghe lời người tử tế.” — kết bằng câu đạo lý.",
+      "pt": "Kết bằng hình ảnh: vườn tre non xanh rì, trẻ con đuổi nhau dưới tán tre, rồi hạt giống “Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra.”",
+      "note": "Quy tắc 10 “không giảng đạo”: bài học dấu vào hình ảnh để bé tự rút ra."
+    },
+    {
+      "beat": "Điệp khúc biến tấu",
+      "kind": "thêm mới",
+      "orig": "Không có.",
+      "pt": "“Tre ơi, tre đợi ai? → Tre ơi, tre nhớ ai? → Tre ơi, tre về với ai?” lặp ba lần, mỗi lần đổi một chữ.",
+      "note": "Chữ ký riêng của Leoz-Studio (quy tắc 3) — bản kể dân gian không dùng kết cấu điệp khúc."
+    },
+    {
+      "beat": "Ngôn ngữ toàn truyện",
+      "kind": "đổi giọng kể",
+      "orig": "Câu dài, mạch kể liền “rồi… thì…”, văn phong kể chuyện chuẩn.",
+      "pt": "Câu 4–14 từ, mỗi đoạn một câu rất ngắn làm nhịp nghỉ; từ tượng thanh chọn lọc: xào xạc, cọt, phù phù, khà khà.",
+      "note": "Đây là khác biệt lớn nhất: cùng cốt truyện, khác hoàn toàn nhịp thở của câu văn."
+    }
+  ],
+  "seedSentence": "Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra.",
+  "glossary": [
+    {
+      "term": "khắc nhập, khắc xuất",
+      "note": "câu hô thần chú trong truyện dân gian để đốt tre đóng vào — mở ra"
+    },
+    {
+      "term": "vỏ gấc",
+      "note": "vỏ quả gấc, màu đỏ tươi"
+    },
+    {
+      "term": "nải cơm",
+      "note": "cơm nắm gói lá chuối, mang theo khi đi đường"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 1 — Khoai làm công ba năm, phú ông đếm tiền</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#FBE8BD"/>
+  <circle cx="690" cy="100" r="52" fill="#F2B950" stroke="#3E3128" stroke-width="4"/>
+  <g stroke="#E07856" stroke-width="5" stroke-linecap="round">
+    <path d="M690 62 v-18 M690 138 v18 M652 100 h-18 M728 100 h18 M663 73 l-13 -13 M717 127 l13 13 M717 73 l13 -13 M663 127 l-13 13"/>
+  </g>
+  <path d="M120 110 q30 -20 60 0 q30 -20 60 0" stroke="#FFFDF6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- ruộng -->
+  <path d="M0 430 Q400 360 800 430 V600 H0 Z" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+  <path d="M60 470 q180 -18 340 0" stroke="#5E8A63" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M420 520 q180 -18 340 0" stroke="#5E8A63" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- nhà phú ông -->
+  <g transform="translate(560 300)">
+    <rect x="-110" y="0" width="220" height="130" rx="10" fill="#FFFDF6" stroke="#3E3128" stroke-width="4"/>
+    <path d="M-130 0 L0 -80 L130 0 Z" fill="#A6384F" stroke="#3E3128" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="-24" y="52" width="48" height="78" rx="8" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+    <rect x="-88" y="26" width="42" height="38" rx="6" fill="#7FB5C9" stroke="#3E3128" stroke-width="3.4"/>
+    <rect x="46" y="26" width="42" height="38" rx="6" fill="#7FB5C9" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M0 -80 v-26" stroke="#3E3128" stroke-width="5"/><circle cx="0" cy="-112" r="7" fill="#F2B950" stroke="#3E3128" stroke-width="3"/>
+  </g>
+  <!-- phú ông ngồi đếm tiền (qua cửa sổ) -->
+  <g transform="translate(560 352) scale(.62)">
+    <ellipse cx="0" cy="16" rx="46" ry="44" fill="#A6384F" stroke="#3E3128" stroke-width="4"/>
+    <path d="M-42 4 q-18 8 -16 24" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M42 4 q18 8 16 24" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <circle cx="-58" cy="30" r="7" fill="#F2C9A0" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="58" cy="30" r="7" fill="#F2C9A0" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="-58" cy="26" r="9" fill="#F2B950" stroke="#3E3128" stroke-width="2.4"/>
+    <circle cx="-38" cy="38" r="9" fill="#F2B950" stroke="#3E3128" stroke-width="2.4"/>
+    <circle cx="-20" cy="30" r="9" fill="#F2B950" stroke="#3E3128" stroke-width="2.4"/>
+    <circle cx="0" cy="-42" r="26" fill="#F2C9A0" stroke="#3E3128" stroke-width="4"/>
+    <path d="M-26 -64 q26 -14 52 0 l6 10 q-32 -10 -64 0 Z" fill="#5B6E8C" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-13 -46 q4 3 8 0 M5 -46 q4 3 8 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-6 -32 q6 -4 12 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="-18" cy="-36" r="4" fill="#E07856" opacity=".5"/><circle cx="18" cy="-36" r="4" fill="#E07856" opacity=".5"/>
+  </g>
+  <!-- khoai gánh nước -->
+  <g transform="translate(250 420)">
+    <rect x="-8" y="-96" width="16" height="70" rx="8" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-70 -120 Q0 -150 70 -120" stroke="#8C6A4F" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M-70 -120 v18 M70 -120 v18" stroke="#8C6A4F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-92 -98 a22 16 0 0 0 44 0 Z" fill="#7FB5C9" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M48 -98 a22 16 0 0 0 44 0 Z" fill="#7FB5C9" stroke="#3E3128" stroke-width="3.4"/>
+    <g transform="translate(0 0)">
+      <path d="M-8 38 L-8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+      <path d="M8 38 L8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+      <rect x="-24" y="-22" width="48" height="64" rx="18" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+      <rect x="-20" y="-30" width="40" height="12" rx="6" fill="#3A4A52" stroke="#3E3128" stroke-width="3"/>
+      <path d="M-13 -28 h4 M-3 -28 h4 M7 -28 h4" stroke="#FBF3E4" stroke-width="2.2"/>
+      <path d="M-24 -8 q-14 8 -10 20" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M24 -8 q14 8 10 20" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <circle cx="0" cy="-52" r="24" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.4"/>
+      <path d="M-24 -56 q24 -26 48 0 q-10 -14 -24 -14 t-24 14 Z" fill="#3E3128"/>
+      <circle cx="-8" cy="-52" r="2.7" fill="#3E3128"/><circle cx="8" cy="-52" r="2.7" fill="#3E3128"/>
+      <path d="M-7 -44 q7 6 14 0" stroke="#3E3128" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+      <circle cx="-14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/><circle cx="14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/>
+    </g>
+  </g>
+  <!-- hạt cơm rơi -->
+  <g fill="#FFFDF6" stroke="#3E3128" stroke-width="2.4">
+    <ellipse cx="330" cy="300" rx="9" ry="6" transform="rotate(-18 330 300)"/>
+    <ellipse cx="352" cy="345" rx="9" ry="6" transform="rotate(14 352 345)"/>
+    <ellipse cx="318" cy="385" rx="9" ry="6"/>
+  </g>
+  <!-- bờ tre xa -->
+  <g stroke="#5E8A63" stroke-width="8" stroke-linecap="round">
+    <path d="M60 430 q-6 -70 8 -110"/><path d="M100 430 q2 -60 18 -96"/><path d="M140 432 q6 -52 22 -84"/>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 5 — Đông trắng: chú vịt kẹt trong băng, bác nông dân phá băng bằng guốc gỗ</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#EAF0F2"/>
+  <path d="M260 90 q30 -22 60 0 q30 -22 60 0" stroke="#FFFDF6" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <circle cx="680" cy="110" r="38" fill="#FFFDF6" stroke="#3E3128" stroke-width="4" opacity=".95"/>
+  <!-- tuyết rơi -->
+  <g fill="#FFFDF6" stroke="#C9D6DC" stroke-width="1.4">
+    <circle cx="120" cy="160" r="5"/><circle cx="300" cy="220" r="4"/><circle cx="520" cy="150" r="5"/><circle cx="720" cy="240" r="4"/>
+    <circle cx="180" cy="300" r="4"/><circle cx="640" cy="330" r="5"/><circle cx="90" cy="380" r="4"/><circle cx="740" cy="420" r="4"/>
+  </g>
+  <!-- trời tuyết -->
+  <path d="M0 440 Q400 400 800 440 V600 H0 Z" fill="#FFFDF6" stroke="#3E3128" stroke-width="4"/>
+  <!-- mặt băng -->
+  <path d="M0 470 Q400 440 800 470 V600 H0 Z" fill="#CFE3EA"/>
+  <path d="M140 500 q60 -8 120 0 M440 520 q60 -8 120 0 M300 560 q60 -8 120 0" stroke="#FFFDF6" stroke-width="6" fill="none" stroke-linecap="round" opacity=".9"/>
+  <!-- vệt nứt băng quanh chú -->
+  <g stroke="#7FB5C9" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M330 470 l-30 -14 M346 476 l-10 -26 M368 478 l14 -22 M384 470 l30 -10"/>
+  </g>
+  <!-- lỗ nước + chú vịt kẹt trong băng -->
+  <ellipse cx="360" cy="500" rx="64" ry="26" fill="#7FB5C9" stroke="#3E3128" stroke-width="4"/>
+  <g transform="translate(360 470) scale(.85)">
+    <ellipse cx="0" cy="6" rx="34" ry="24" fill="#9A8A76" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-12 -14 q-2 -18 12 -26" stroke="#9A8A76" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="2" cy="-44" r="13" fill="#9A8A76" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M14 -46 q11 3 0 8 Z" fill="#6E6259" stroke="#3E3128" stroke-width="2.2"/>
+    <circle cx="6" cy="-47" r="2.3" fill="#3E3128"/>
+    <path d="M2 -55 q4 -2 8 0" stroke="#3E3128" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- hơi thở -->
+    <g fill="#FFFDF6" opacity=".8"><circle cx="30" cy="-64" r="6"/><circle cx="42" cy="-70" r="4"/><circle cx="52" cy="-64" r="3"/></g>
+  </g>
+  <!-- guốc gỗ + bác nông dân -->
+  <g transform="translate(470 380)">
+    <!-- guốc giơ cao -->
+    <g transform="translate(60 -80) rotate(-20)">
+      <path d="M-16 -8 q16 -12 32 0 l6 20 l-44 0 Z" fill="#C9A24B" stroke="#3E3128" stroke-width="3.4"/>
+      <path d="M-14 4 h40" stroke="#8C6A4F" stroke-width="5"/>
+    </g>
+    <!-- người -->
+    <path d="M-8 60 L-8 96" stroke="#4A5A48" stroke-width="12" stroke-linecap="round"/>
+    <path d="M8 60 L8 96" stroke="#4A5A48" stroke-width="12" stroke-linecap="round"/>
+    <rect x="-26" y="-24" width="52" height="92" rx="20" fill="#5B6E8C" stroke="#3E3128" stroke-width="3.6"/>
+    <path d="M-26 -6 q-20 6 -18 26" stroke="#5B6E8C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <path d="M26 -6 q24 -10 36 -30" stroke="#5B6E8C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="-52" r="24" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.6"/>
+    <!-- mũ rơm -->
+    <path d="M-28 -66 q28 -16 56 0 Z" fill="#F2B950" stroke="#3E3128" stroke-width="3.4"/>
+    <ellipse cx="0" cy="-66" rx="38" ry="8" fill="#F2B950" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-24 -74 h48" stroke="#A6384F" stroke-width="5"/>
+    <circle cx="-8" cy="-52" r="2.7" fill="#3E3128"/><circle cx="8" cy="-52" r="2.7" fill="#3E3128"/>
+    <path d="M-7 -42 q7 6 14 0" stroke="#3E3128" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+    <!-- chân đứng trên guốc -->
+    <path d="M-12 100 q-8 4 -14 0 M12 100 q8 4 14 0" stroke="#C9A24B" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- hơi nóng từ người -->
+  <g stroke="#E07856" stroke-width="3.4" fill="none" stroke-linecap="round" opacity=".6">
+    <path d="M560 300 q6 -10 0 -20 M580 310 q6 -10 0 -20 M600 320 q6 -10 0 -20"/>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truyện tranh — Măng Tre</title>
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="book">
+<a class="skip" href="#sach">Đến cuốn sách</a>
+
+<header class="topbar topbar--story">
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+      <path d="M22 42 C20 30 20 22 22 10" stroke="#7FA07C" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+      <path d="M22 16 C14 14 10 8 9 3 C17 4 21 9 22 15 Z" fill="#7FA07C"/>
+      <path d="M23 20 C30 19 35 14 36 9 C29 10 24 14 23 19 Z" fill="#5E8A63"/>
+      <circle cx="34" cy="33" r="6.5" fill="#F2B950"/>
+      <path d="M6 36 q4 -3 8 0 t8 0 t8 0 t8 0" stroke="#E07856" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-text">Măng Tre<small>về kệ truyện</small></span>
+  </a>
+  <nav class="topnav"><a id="lnk-doc" href="#">Xem dạng đọc</a></nav>
+</header>
+
+<main class="book-wrap" id="sach">
+  <article class="book" id="book-stage" aria-live="polite">
+    <p class="story-loading">Đang mở cuốn sách…</p>
+  </article>
+  <nav class="book-nav" aria-label="Chuyển trang">
+    <button id="b-prev" class="book-btn" title="Trang trước">‹</button>
+    <div id="book-dots" class="book-dots" role="tablist"></div>
+    <button id="b-next" class="book-btn" title="Trang sau">›</button>
+  </nav>
+
+  <section class="voice-bar" id="voice-bar" aria-label="Đọc truyện thành tiếng">
+    <button id="v-play" class="voice-play" title="Đọc / dừng">
+      <span id="v-play-icon">▶</span><span class="voice-play-text">Đọc truyện</span>
+    </button>
+    <label class="voice-field">
+      <span class="voice-label">Giọng đọc</span>
+      <select id="v-voice" class="voice-select">
+        <option value="hoai-my">Nữ kể chuyện · Hoài My</option>
+        <option value="nam-minh">Nam kể chuyện · Nam Minh</option>
+        <option value="browser-vi">Giọng trình duyệt (dự phòng)</option>
+      </select>
+    </label>
+    <label class="voice-field">
+      <span class="voice-label">Tốc độ</span>
+      <select id="v-rate" class="voice-select">
+        <option value="0.85">Chậm rãi</option>
+        <option value="1" selected>Bình thường</option>
+        <option value="1.1">Nhanh nhẹ</option>
+      </select>
+    </label>
+    <label class="voice-check" title="Đọc xong trang này tự chuyển trang sau">
+      <input type="checkbox" id="v-auto" checked>
+      <span>Tự lật trang</span>
+    </label>
+  </section>
+
+  <p class="book-count" id="book-count"></p>
+  <p class="book-hint">dùng ← → hoặc bấm nút · vuốt trên điện thoại</p>
+</main>
+
+<script src="book.js" type="module"></script>
+</body>
+</html>

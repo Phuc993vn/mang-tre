@@ -1,0 +1,16 @@
+{
+  "name": "Măng Tre — Truyện cổ tích & thiếu nhi",
+  "short_name": "Măng Tre",
+  "description": "Truyện cổ tích và thiếu nhi kể lại bằng văn phong Leoz-Studio, có bản gốc so sánh và tranh vẽ tay.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF3E4",
+  "theme_color": "#FBF3E4",
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 4 — Phú ông mang cả gia sản ra đổi cây tre</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#FBE8BD"/>
+  <circle cx="680" cy="96" r="46" fill="#F2B950" stroke="#3E3128" stroke-width="4"/>
+  <path d="M160 100 q30 -20 60 0" stroke="#FFFDF6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M0 450 Q220 380 460 452 T800 440 V600 H0 Z" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+  <!-- nhà tranh của khoai (bên phải) -->
+  <g transform="translate(640 330)">
+    <rect x="-90" y="10" width="180" height="100" rx="8" fill="#FFFDF6" stroke="#3E3128" stroke-width="4"/>
+    <path d="M-106 10 L0 -62 L106 10 Z" fill="#C9A24B" stroke="#3E3128" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-106 10 L-70 -16 M106 10 L70 -16 M0 -62 v-14" stroke="#C9A24B" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-18" y="44" width="36" height="66" rx="7" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.2"/>
+    <path d="M6 26 q6 4 12 0" stroke="#E07856" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- cây tre đặt nghiêng -->
+  <g transform="translate(400 0) rotate(6 0 300)">
+    <path d="M0 470 L-8 90" stroke="#C9A24B" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-3 470 L-11 90" stroke="#8FA05C" stroke-width="6" stroke-linecap="round"/>
+    <g stroke="#3E3128" stroke-width="2.8">
+      <path d="M-16 130 h19 M-17 168 h20 M-18 206 h20 M-18 244 h21 M-19 282 h21 M-19 320 h21 M-20 358 h21 M-20 396 h21"/>
+    </g>
+    <path d="M-9 160 q-48 -10 -68 -42" stroke="#7FA07C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M-9 330 q46 -8 64 -36" stroke="#7FA07C" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- rương tiền + chìa khóa + giấy -->
+  <g transform="translate(500 470)">
+    <rect x="-46" y="-30" width="92" height="52" rx="8" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.6"/>
+    <path d="M-46 -8 h92" stroke="#5E4632" stroke-width="5"/>
+    <rect x="-12" y="-14" width="24" height="20" rx="4" fill="#F2B950" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="0" cy="-4" r="2.6" fill="#3E3128"/>
+    <path d="M-56 -30 l14 -20 h64 l14 20" fill="#A6384F" stroke="#3E3128" stroke-width="3.4" stroke-linejoin="round"/>
+    <!-- chìa khóa -->
+    <g transform="translate(-84 -52) rotate(-16)">
+      <circle cx="0" cy="0" r="9" fill="none" stroke="#F2B950" stroke-width="6"/>
+      <path d="M7 5 L30 24 M24 16 l7 6 M17 10 l6 5" stroke="#F2B950" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- giấy ruộng -->
+    <g transform="translate(66 -54) rotate(10)">
+      <rect x="-20" y="-26" width="40" height="52" rx="4" fill="#FFFDF6" stroke="#3E3128" stroke-width="3"/>
+      <path d="M-12 -14 h24 M-12 -4 h24 M-12 6 h16 M-12 16 h20" stroke="#5B6E8C" stroke-width="3"/>
+    </g>
+  </g>
+  <!-- phú ông hào hứng ôm rương -->
+  <g transform="translate(250 440)">
+    <path d="M-8 74 L-8 96" stroke="#3E3128" stroke-width="11" stroke-linecap="round"/>
+    <path d="M8 74 L8 96" stroke="#3E3128" stroke-width="11" stroke-linecap="round"/>
+    <ellipse cx="0" cy="16" rx="46" ry="46" fill="#A6384F" stroke="#3E3128" stroke-width="3.6"/>
+    <path d="M-42 4 q-18 8 -16 24" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M42 4 q10 20 -2 34" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <circle cx="-58" cy="30" r="7" fill="#F2C9A0" stroke="#3E3128" stroke-width="2.8"/>
+    <circle cx="42" cy="42" r="7" fill="#F2C9A0" stroke="#3E3128" stroke-width="2.8"/>
+    <circle cx="42" cy="38" r="2.6" fill="#F2B950" stroke="#3E3128" stroke-width="1.2"/>
+    <circle cx="0" cy="-42" r="26" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.6"/>
+    <path d="M-26 -64 q26 -14 52 0 l6 10 q-32 -10 -64 0 Z" fill="#5B6E8C" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-13 -46 q4 3 8 0 M5 -46 q4 3 8 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-8 -30 q8 8 16 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="-18" cy="-36" r="4" fill="#E07856" opacity=".5"/><circle cx="18" cy="-36" r="4" fill="#E07856" opacity=".5"/>
+  </g>
+  <!-- khoai gật đầu -->
+  <g transform="translate(80 452) scale(.88)">
+    <path d="M-8 38 L-8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <path d="M8 38 L8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-24" y="-22" width="48" height="64" rx="18" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+    <rect x="-20" y="-30" width="40" height="12" rx="6" fill="#3A4A52" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-13 -28 h4 M-3 -28 h4 M7 -28 h4" stroke="#FBF3E4" stroke-width="2.2"/>
+    <path d="M-24 -8 q-16 10 -14 26" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M24 -8 q10 18 -4 28" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="0" cy="-52" r="24" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-24 -56 q24 -26 48 0 q-10 -14 -24 -14 t-24 14 Z" fill="#3E3128"/>
+    <circle cx="-8" cy="-52" r="2.7" fill="#3E3128"/><circle cx="8" cy="-52" r="2.7" fill="#3E3128"/>
+    <path d="M-7 -44 q7 6 14 0" stroke="#3E3128" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+    <circle cx="-14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/><circle cx="14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/>
+  </g>
+  <!-- trâu cày nhỏ xa -->
+  <g transform="translate(120 520) scale(.5)" opacity=".9">
+    <ellipse cx="0" cy="0" rx="46" ry="26" fill="#6B5A48" stroke="#3E3128" stroke-width="4"/>
+    <circle cx="44" cy="-22" r="16" fill="#6B5A48" stroke="#3E3128" stroke-width="4"/>
+    <path d="M50 -34 q10 -12 16 -2 M44 -36 q2 -14 12 -12" stroke="#3E3128" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M-44 -6 q-16 -2 -20 10" stroke="#6B5A48" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M-20 24 v10 M8 24 v10" stroke="#3E3128" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-58 8 q-18 26 -2 40" stroke="#D9C6A6" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

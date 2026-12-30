@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 5 — Phú ông hô thần chú, tre im lặng, lá rụng</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#F3D9C2"/>
+  <path d="M520 70 q30 -20 60 0" stroke="#FFFDF6" stroke-width="8" fill="none" stroke-linecap="round" opacity=".8"/>
+  <circle cx="120" cy="96" r="44" fill="#F2B950" stroke="#3E3128" stroke-width="4" opacity=".9"/>
+  <path d="M0 460 Q240 390 480 460 T800 450 V600 H0 Z" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+  <!-- mười rương trống -->
+  <g fill="#8C6A4F" stroke="#3E3128" stroke-width="3">
+    <rect x="60" y="500" width="64" height="38" rx="6"/><rect x="140" y="508" width="64" height="38" rx="6"/>
+    <rect x="220" y="500" width="64" height="38" rx="6"/><rect x="620" y="502" width="64" height="38" rx="6"/>
+    <rect x="700" y="510" width="64" height="38" rx="6"/><rect x="540" y="512" width="64" height="38" rx="6"/>
+  </g>
+  <path d="M60 518 h64 M140 526 h64 M220 518 h64 M620 520 h64 M700 528 h64 M540 530 h64" stroke="#5E4632" stroke-width="4"/>
+  <!-- cây tre (đứng im, lá rụng) -->
+  <g transform="translate(430 0)">
+    <path d="M0 460 L-6 110" stroke="#B09254" stroke-width="20" stroke-linecap="round"/>
+    <path d="M-2 460 L-8 110" stroke="#87975A" stroke-width="7" stroke-linecap="round"/>
+    <g stroke="#3E3128" stroke-width="3">
+      <path d="M-15 150 h19 M-16 188 h20 M-16 226 h20 M-17 264 h20 M-17 302 h20 M-18 340 h20 M-18 378 h20"/>
+    </g>
+    <path d="M-8 180 q-44 -8 -62 -38" stroke="#7FA07C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M-8 320 q42 -6 58 -32" stroke="#7FA07C" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- lá rụng -->
+    <g fill="#7FA07C" opacity=".9">
+      <path d="M40 200 q16 -4 24 8 q-16 6 -24 -8 Z"/><path d="M52 260 q16 -4 24 8 q-16 6 -24 -8 Z"/>
+      <path d="M-50 240 q-16 -2 -22 10 q16 4 22 -10 Z"/><path d="M36 320 q16 -4 24 8 q-16 6 -24 -8 Z"/>
+    </g>
+  </g>
+  <!-- chấm im lặng -->
+  <g fill="#3E3128" opacity=".55">
+    <circle cx="560" cy="180" r="5"/><circle cx="590" cy="170" r="5"/><circle cx="620" cy="182" r="5"/>
+  </g>
+  <!-- phú ông ngồi ôm tre, mặt đỏ -->
+  <g transform="translate(330 480)">
+    <path d="M-30 60 q-10 14 0 24 M30 60 q10 14 0 24" stroke="#3E3128" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <ellipse cx="0" cy="6" rx="52" ry="46" fill="#A6384F" stroke="#3E3128" stroke-width="3.6" transform="rotate(-14)"/>
+    <path d="M-42 0 q-22 4 -26 18" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M40 -4 q22 0 28 12" stroke="#A6384F" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <circle cx="-66" cy="20" r="8" fill="#F2C9A0" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="70" cy="10" r="8" fill="#F2C9A0" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="0" cy="-48" r="27" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.6"/>
+    <path d="M-27 -70 q27 -14 54 0 l6 10 q-33 -10 -66 0 Z" fill="#5B6E8C" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-13 -52 q4 3 8 0 M5 -52 q4 3 8 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-8 -34 q8 -6 16 0" stroke="#3E3128" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="-19" cy="-42" r="4" fill="#E07856"/><circle cx="19" cy="-42" r="4" fill="#E07856"/>
+    <ellipse cx="0" cy="-30" rx="14" ry="7" fill="#E07856" opacity=".35"/>
+  </g>
+  <!-- dòng hô -->
+  <g transform="translate(470 240)">
+    <path d="M0 0 q40 -18 78 0" fill="none" stroke="#3E3128" stroke-width="5" stroke-linecap="round"/>
+    <text x="96" y="-16" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#3E3128">khắc nhập…</text>
+    <text x="30" y="42" font-family="Georgia, serif" font-style="italic" font-size="26" fill="#6B5A48">…khắc xuất!</text>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>

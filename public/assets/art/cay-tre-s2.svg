@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Cảnh 2 — Ba lần gặp ông lão, Khoai cho hết cơm và tiền</title>
+  <defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .24 0 0 0 0 .19 0 0 0 0 .14 0 0 0 .06 0"/></filter></defs>
+  <rect width="800" height="600" fill="#F6E2C0"/>
+  <circle cx="130" cy="110" r="50" fill="#F2B950" stroke="#3E3128" stroke-width="4"/>
+  <path d="M420 90 q30 -20 60 0 q30 -20 60 0" stroke="#FFFDF6" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M0 440 Q200 380 400 440 T800 430 V600 H0 Z" fill="#7FA07C" stroke="#3E3128" stroke-width="4"/>
+  <path d="M0 500 Q300 460 800 500 V600 H0 Z" fill="#5E8A63"/>
+  <!-- con đường đất -->
+  <path d="M240 600 Q300 480 420 430 Q540 380 640 330" stroke="#D9C6A6" stroke-width="56" fill="none" stroke-linecap="round"/>
+  <!-- hàng tre -->
+  <g stroke="#5E8A63" stroke-width="9" stroke-linecap="round">
+    <path d="M80 440 q-8 -80 10 -124"/><path d="M120 442 q0 -70 20 -110"/><path d="M160 444 q8 -60 26 -92"/>
+  </g>
+  <!-- ba đồng xu bay -->
+  <g fill="#F2B950" stroke="#3E3128" stroke-width="3">
+    <circle cx="500" cy="220" r="13"/><circle cx="536" cy="200" r="13"/><circle cx="512" cy="170" r="13"/>
+  </g>
+  <g stroke="#3E3128" stroke-width="2.4"><path d="M492 220 h16 M500 212 v16 M528 200 h16 M536 192 v16 M504 170 h16 M512 162 v16"/></g>
+  <!-- nải cơm -->
+  <g transform="translate(360 350) rotate(-10)">
+    <ellipse cx="0" cy="0" rx="26" ry="17" fill="#FFFDF6" stroke="#3E3128" stroke-width="3.4"/>
+    <ellipse cx="-18" cy="10" rx="22" ry="14" fill="#F6ECD9" stroke="#3E3128" stroke-width="3.4"/>
+    <ellipse cx="18" cy="10" rx="22" ry="14" fill="#F6ECD9" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-34 2 q-22 6 -30 24" stroke="#7FA07C" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- ông lão (Bụt) chìa tay -->
+  <g transform="translate(520 440)">
+    <path d="M-34 44 L-16 -26 L16 -26 L34 44 Z" fill="#E8A13C" stroke="#3E3128" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M-22 6 L22 6" stroke="#C96B84" stroke-width="9"/>
+    <path d="M24 -12 q22 -2 26 12" stroke="#E8A13C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="52" cy="2" r="8" fill="#F6D7B8" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-24 -12 q-20 4 -24 18" stroke="#E8A13C" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <circle cx="-50" cy="8" r="8" fill="#F6D7B8" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="0" cy="-48" r="23" fill="#F6D7B8" stroke="#3E3128" stroke-width="3.4"/>
+    <circle cx="0" cy="-76" r="9" fill="#FFFDF6" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-23 -52 q23 -22 46 0 q-8 -16 -23 -16 t-23 16 Z" fill="#FFFDF6"/>
+    <path d="M-10 -40 q10 26 20 0 q-4 20 -10 22 q-6 -2 -10 -22 Z" fill="#FFFDF6"/>
+    <path d="M-11 -50 q3 -3 6 0 M5 -50 q3 -3 6 0" stroke="#3E3128" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+    <circle cx="-15" cy="-44" r="3.2" fill="#E07856" opacity=".45"/><circle cx="15" cy="-44" r="3.2" fill="#E07856" opacity=".45"/>
+    <path d="M-14 48 h18 M2 48 h18" stroke="#8C6A4F" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- khoai đưa cơm -->
+  <g transform="translate(290 450)">
+    <path d="M-8 38 L-8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <path d="M8 38 L8 58" stroke="#4A5A48" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-24" y="-22" width="48" height="64" rx="18" fill="#8C6A4F" stroke="#3E3128" stroke-width="3.4"/>
+    <rect x="-20" y="-30" width="40" height="12" rx="6" fill="#3A4A52" stroke="#3E3128" stroke-width="3"/>
+    <path d="M-13 -28 h4 M-3 -28 h4 M7 -28 h4" stroke="#FBF3E4" stroke-width="2.2"/>
+    <path d="M-24 -8 q-18 2 -22 14" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M24 -8 q26 -6 34 2" stroke="#8C6A4F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="62" cy="-6" r="8" fill="#F2C9A0" stroke="#3E3128" stroke-width="3"/>
+    <circle cx="0" cy="-52" r="24" fill="#F2C9A0" stroke="#3E3128" stroke-width="3.4"/>
+    <path d="M-24 -56 q24 -26 48 0 q-10 -14 -24 -14 t-24 14 Z" fill="#3E3128"/>
+    <circle cx="-8" cy="-52" r="2.7" fill="#3E3128"/><circle cx="8" cy="-52" r="2.7" fill="#3E3128"/>
+    <path d="M-7 -44 q7 6 14 0" stroke="#3E3128" stroke-width="2.7" fill="none" stroke-linecap="round"/>
+    <circle cx="-14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/><circle cx="14" cy="-46" r="3.4" fill="#E07856" opacity=".45"/>
+    <!-- gậy tre tựa -->
+    <path d="M-46 58 L-30 -78" stroke="#7FA07C" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect width="800" height="600" filter="url(#grain)"/>
+</svg>
