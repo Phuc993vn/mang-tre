@@ -2,20 +2,20 @@
 const $ = (s, p = document) => p.querySelector(s);
 
 const night = {
-  sim: localStorage.getItem('mt.nightSim') === '1',
+  sim: MTStore.raw('mt.nightSim') === '1',
   get active() { return this.sim || new Date().getHours() >= 20 || new Date().getHours() < 5; },
 };
 $('#nt-sim').classList.toggle('is-on', night.sim);
 $('#nt-sim').addEventListener('click', () => {
   night.sim = !night.sim;
-  localStorage.setItem('mt.nightSim', night.sim ? '1' : '0');
+  MTStore.rawSet('mt.nightSim', night.sim ? '1' : '0');
   $('#nt-sim').classList.toggle('is-on', night.sim);
   toast(night.sim ? '🧪 Đang giả lập sau 20:00 — đọc chậm, âm lượng mềm' : 'Đã tắt giả lập');
 });
 
 /* danh sách truyện */
 const { stories } = await fetch('data/index.json').then((r) => r.json());
-const picked = new Set(JSON.parse(localStorage.getItem('mt.night.pick') || '[]'));
+const picked = new Set(MTStore.get('mt.night.pick', []));
 const pickBox = $('#nt-pick');
 for (const s of stories) {
   const st = await fetch(`data/stories/${s}.json`).then((r) => r.json());
@@ -29,7 +29,7 @@ for (const s of stories) {
       if (picked.size >= 3) { toast('Chọn tối đa 3 truyện cho một đêm nhé!'); return; }
       picked.add(s);
     }
-    localStorage.setItem('mt.night.pick', JSON.stringify([...picked]));
+    MTStore.set('mt.night.pick', [...picked]);
     card.classList.toggle('is-on', picked.has(s));
   });
   pickBox.append(card);
@@ -168,10 +168,10 @@ function drawWave() {
 /* đèn lồng: nghe truyện cũng tính ngày đọc */
 function markReadToday() {
   try {
-    const days = JSON.parse(localStorage.getItem('mt.days') || '{}');
+    const days = MTStore.get('mt.days', {});
     const today = new Date().toISOString().slice(0, 10);
     days[today] = (days[today] || 0) + 1;
-    localStorage.setItem('mt.days', JSON.stringify(days));
+    MTStore.set('mt.days', days);
   } catch (e) {}
 }
 

@@ -54,7 +54,7 @@ async function renderHome() {
 
 /* ---------- Dấu cảm xúc (localStorage) ---------- */
 function stickers() {
-  try { return JSON.parse(localStorage.getItem('mt.stickers') || '{}'); } catch (e) { return {}; }
+  return MTStore.get('mt.stickers', {});
 }
 let currentFeel = '';
 function applyFeelFilter(feel) {
@@ -77,8 +77,7 @@ if (ff) {
 function renderLanterns() {
   const row = document.getElementById('lantern-row');
   if (!row) return;
-  let days = {};
-  try { days = JSON.parse(localStorage.getItem('mt.days') || '{}'); } catch (e) {}
+  let days = MTStore.get('mt.days', {});
   const today = new Date();
   const lit = new Set();
   // đi lùi từ hôm nay, đếm các ngày có đọc liên tiếp (bỏ qua ngày nghỉ? giữ tinh thần nhẹ: tính 7 ngày gần nhất có hoạt động)
@@ -101,7 +100,7 @@ function renderLanterns() {
     row.append(l);
   }
   let stars = 0;
-  try { stars = (JSON.parse(localStorage.getItem('mt.stars') || '{"n":0}') || { n: 0 }).n; } catch (e) {}
+  stars = MTStore.get('mt.stars', { n: 0 }).n || 0;
   const starEl = document.getElementById('lantern-stars');
   if (starEl) starEl.textContent = stars ? `Sao tập đọc của bé: ${'⭐'.repeat(Math.min(stars, 15))} (${stars})` : 'Bé đọc cùng AI ở mục Tập đọc để nhận sao nhé!';
 }

@@ -35,3 +35,6 @@
 ## Bản quyền
 - Chỉ viết lại từ **cốt truyện public domain** (dân gian truyền miệng, Andersen/Perrault/Grimm bản gốc đã PD) hoặc cốt truyện tự sáng tạo.
 - Không dịch, không phóng tác văn bản có bản quyền của bất kỳ NXB/người kể nào. Bản Leoz-Studio là văn bản mới 100%.
+
+## Quy tắc 11 — Hoàn cảnh dẫn cho chi tiết mở ("một hạt cơm rơi" phải có cội)
+Vật mồi mở đầu KHÔNG được xuất hiện đột ngột. Mọi chi tiết lạ (hạt cơm rơi, quả trứng to, vỏ ốc vàng, nôi giữa rừng) phải có ít nhất một mảnh hoàn cảnh dẫn: "Chuyện bắt đầu khi…", "Một buổi chiều nọ…", "Sáng hôm ấy, sau khi…". Nhân vật làm gì, ở đâu, lúc nào — rồi chi tiết mới xuất hiện. Các sự việc giữa truyện cũng vậy: tin tức lan phải có nguồn (ai nói?), người lạ xuất hiện phải có hướng đến từ đâu, thứ cho đi phải có lý do. Thêm hoàn cảnh, nhân vật phụ, chi tiết sự vật để truyện vừa hấp dẫn vừa logic — không giải thích dài dòng, chỉ một hai câu đặt cảnh.

@@ -9,9 +9,9 @@ const slug = new URLSearchParams(location.search).get('slug') || 'cay-tre-tram-d
 const sfx = new Sfx();
 
 const st = await fetch(`data/stories/${slug}.json`).then((r) => r.json());
-const settings = load('mt.reader', {});
+const settings = MTStore.get('mt.reader', {});
 function load(k, d) { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || '{}') }; } catch (e) { return d; } }
-function save() { localStorage.setItem('mt.reader', JSON.stringify(settings)); }
+function save() { MTStore.set('mt.reader', settings); }
 
 /* ---------- dựng danh sách khung ---------- */
 const panels = [];
@@ -315,7 +315,7 @@ function speakLine(b) {
 
 /* ---------- B6: đọc cùng AI ---------- */
 const alongPop = $('#rd-along-pop');
-let alongStars = load('mt.stars', { n: 0 }).n;
+let alongStars = MTStore.get('mt.stars', { n: 0 }).n;
 function renderStars() {
   $('#rd-along-stars').textContent = '⭐'.repeat(Math.min(alongStars, 12)) || 'Chưa có sao — đọc thử nhé!';
 }
@@ -364,7 +364,7 @@ $('#rd-along-mic').addEventListener('click', () => {
     const heard = [...e.results[0]].map((r) => r.transcript).join(' ');
     const score = similarity($('#rd-along-sentence').textContent, heard);
     if (score >= 0.45) {
-      alongStars++; localStorage.setItem('mt.stars', JSON.stringify({ n: alongStars }));
+      alongStars++; MTStore.set('mt.stars', { n: alongStars });
       $('#rd-along-cheer').textContent = CHEERS[Math.floor(Math.random() * CHEERS.length)];
       renderStars(); toast('⭐ Bé nhận được 1 sao đọc!');
     } else {
@@ -375,7 +375,7 @@ $('#rd-along-mic').addEventListener('click', () => {
   rec.start();
 });
 $('#rd-along-done').addEventListener('click', () => {
-  alongStars++; localStorage.setItem('mt.stars', JSON.stringify({ n: alongStars }));
+  alongStars++; MTStore.set('mt.stars', { n: alongStars });
   $('#rd-along-cheer').textContent = CHEERS[Math.floor(Math.random() * CHEERS.length)];
   renderStars();
 });
@@ -383,7 +383,7 @@ $('#rd-along-done').addEventListener('click', () => {
 /* ---------- D5: dấu cảm xúc ---------- */
 const stickerPop = $('#rd-sticker-pop');
 function openStickers() {
-  const mine = load('mt.stickers', {});
+  const mine = MTStore.get('mt.stickers', {});
   if (mine[slug]) $('#rd-sticker-note').textContent = 'Con đã đóng dấu truyện này rồi — đổi dấu khác cũng được nhé!';
   else $('#rd-sticker-note').textContent = '';
   stickerPop.hidden = false;
@@ -392,9 +392,9 @@ $('#rd-sticker-x').addEventListener('click', () => { stickerPop.hidden = true; }
 $('#rd-stickers').addEventListener('click', (e) => {
   const btn = e.target.closest('button[data-feel]');
   if (!btn) return;
-  const mine = load('mt.stickers', {});
+  const mine = MTStore.get('mt.stickers', {});
   mine[slug] = { feel: btn.dataset.feel, ts: Date.now() };
-  localStorage.setItem('mt.stickers', JSON.stringify(mine));
+  MTStore.set('mt.stickers', mine);
   $('#rd-sticker-note').textContent = 'Đã lưu vào Đèn lồng của con 🏮';
   setTimeout(() => { stickerPop.hidden = true; }, 900);
 });
@@ -404,10 +404,10 @@ function markReadToday() {
   if (markReadToday.done) return;
   markReadToday.done = true;
   try {
-    const days = JSON.parse(localStorage.getItem('mt.days') || '{}');
+    const days = MTStore.get('mt.days', {});
     const today = new Date().toISOString().slice(0, 10);
     days[today] = (days[today] || 0) + 1;
-    localStorage.setItem('mt.days', JSON.stringify(days));
+    MTStore.set('mt.days', days);
   } catch (e) {}
 }
 

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khu phụ huynh — Măng Tre Cổ Tích</title>
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="parent" class="pt-body">
+
+<header class="pt-bar">
+  <a href="./">🏠 Về tủ truyện</a>
+  <strong>👨‍👩‍👧 Khu phụ huynh</strong>
+  <span class="pt-lock">🛡️ chỉ phụ huynh</span>
+</header>
+
+<main class="pt-main">
+  <section class="pt-gate" id="pt-gate" hidden>
+    <h2>Nhập PIN phụ huynh</h2>
+    <input id="pt-pin" type="password" inputmode="numeric" maxlength="6" placeholder="••••">
+    <button class="pt-btn" id="pt-pin-go">Mở →</button>
+    <p class="pt-note">Quên PIN? Xoá dữ liệu trang trong phần Cài đặt trình duyệt để đặt lại (sẽ mất tiến độ đèn lồng).</p>
+  </section>
+
+  <div id="pt-root" hidden>
+    <section class="pt-card">
+      <h2>📊 Tuần này của bé</h2>
+      <div class="pt-stats" id="pt-stats"></div>
+      <div class="pt-lanterns" id="pt-lanterns"></div>
+    </section>
+
+    <section class="pt-card">
+      <h2>💕 Dấu cảm xúc bé đã đóng</h2>
+      <div id="pt-feels" class="pt-feels"></div>
+    </section>
+
+    <section class="pt-card">
+      <h2>👶 Hồ sơ bé trên máy này</h2>
+      <div id="pt-users" class="pt-users"></div>
+      <div class="pt-row">
+        <input id="pt-newname" maxlength="20" placeholder="Tên bé mới">
+        <button class="pt-btn" id="pt-adduser">➕ Thêm bé</button>
+      </div>
+    </section>
+
+    <section class="pt-card">
+      <h2>⚙️ Cài đặt gia đình</h2>
+      <label class="pt-set">Hẹn giờ radio mặc định
+        <select id="pt-timer">
+          <option value="0">không hẹn</option>
+          <option value="10">10 phút</option>
+          <option value="15">15 phút</option>
+          <option value="20">20 phút</option>
+          <option value="30">30 phút</option>
+        </select>
+      </label>
+      <label class="pt-set">Ngôn ngữ trình đọc mặc định
+        <select id="pt-lang">
+          <option value="vi">Tiếng Việt</option>
+          <option value="both">Song ngữ VI–EN</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+      <label class="pt-set pt-check"><input type="checkbox" id="pt-night"> Tự bật chế độ ru ngủ sau 20:00</label>
+      <label class="pt-set">Google Sign-In Client ID <small>(điền để bật nút Đăng nhập Google — lấy từ Google Cloud Console)</small>
+        <input id="pt-gcid" placeholder="xxxx.apps.googleusercontent.com">
+      </label>
+      <div class="pt-row">
+        <button class="pt-btn" id="pt-save">💾 Lưu cài đặt</button>
+        <button class="pt-btn pt-btn--ghost" id="pt-export">⬇️ Xuất dữ liệu (JSON)</button>
+        <button class="pt-btn pt-btn--ghost" id="pt-logout">🚪 Thoát khu phụ huynh</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="auth.js"></script>
+<script type="module" src="parent.js"></script>
+</body>
+</html>
