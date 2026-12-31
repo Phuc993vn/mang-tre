@@ -328,9 +328,9 @@
     const last = readUsers().find((u) => u.id === auth.last);
     if (last) MTAuth.user = last;
     else if (auth.last === 'parent' && auth.pin) MTAuth.user = { id: 'parent', name: 'Phụ huynh', avatar: '👨‍👩‍👧', color: '#7FA07C', kind: 'parent' };
-    else if (auth.last === null && !readUsers().length && !sessionStorage.getItem('mt.asked')) {
+    else if (document.body.dataset.page === 'home' && auth.last === null && !readUsers().length && !sessionStorage.getItem('mt.asked')) {
       sessionStorage.setItem('mt.asked', '1');
-      setTimeout(() => openModal('signup'), 700); // lần đầu ghé thăm: mời đăng ký
+      setTimeout(() => openModal('signup'), 700); // lần đầu vào trang chủ: mời đăng ký
     }
     mountButtons();
     MTAuth._emit();

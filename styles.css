@@ -725,6 +725,7 @@ a.card-cta{text-decoration:none;display:inline-block}
 .brand-logo{width:46px;height:46px;object-fit:contain;border-radius:12px;flex:0 0 auto}
 
 /* ---------- Đăng nhập & hồ sơ ---------- */
+.auth-modal[hidden]{display:none !important}
 .auth-modal{position:fixed;inset:0;z-index:200;background:rgba(36,29,22,.62);backdrop-filter:blur(6px);
   display:grid;place-items:center;padding:1rem;opacity:0;transition:opacity .35s ease}
 .auth-modal.is-in{opacity:1}
