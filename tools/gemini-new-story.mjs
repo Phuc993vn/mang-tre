@@ -25,6 +25,11 @@ const STORIES = {
   'tam-cam': 'tam-cam.json',
   'cay-khare': 'cay-khare.json',
   'so-dua': 'so-dua.json',
+  'thach-sanh': 'thach-sanh.json',
+  'chu-cuoi': 'chu-cuoi.json',
+  'ong-lao-danh-ca': 'ong-lao-danh-ca.json',
+  'co-be-ban-diem': 'co-be-ban-diem.json',
+  'thanh-giong': 'thanh-giong.json',
 };
 
 const SHEETS_VN = {
@@ -88,6 +93,35 @@ const SHEETS_VN = {
 (3) CO UT - co gai tre ao hong nhat, toc tet dai, mat hien, dung le phieng.
 (4) HAI CO CHI - hai co gai ao gam do, khan chat, dung dung trang trieu.
 (5) PHU ONG - ong gia giau co, ao the den, dung day uy nghi`,
+
+  'thach-sanh': `Bang nhan vat tren nen kem #FBF3E4, nhan vat dung canh nhau toan than, cung ti le:
+(1) THACH SANH - chang trai tre cao kheo ao nau vai tho, mat hien, tay chai, sau lung cay dan go.
+(2) RAN TO - con ran lon than vang nau, mat vang, khong chang hai.
+(3) LY THONG - nguoi gay do khan long, ao quan, mat tinnh toan.
+(4) CONG CHUA - co gai dep ao hong, mat hien.
+(5) CAY DA - cay da co thu tan rong, re to`,
+  'chu-cuoi': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) CHU CUOI - be trai toc cho mom, ao nau, mat tron hien, cam sao tre.
+(2) VO CUOI - co gai ao yem hong, toc bun.
+(3) COP ME - cop to long vang van, mat hien.
+(4) COP CON - cop con vang van nho.
+(5) CAY THUOC - cay hoa do nho trong chau dat`,
+  'ong-lao-danh-ca': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) ONG LAO - ong gia rau bac ao nau va, mat hien.
+(2) BA VO - ba gia toc bun kin, mat gat ma khong du.
+(3) CA VANG - ca vang to vay ong nhu vang rong, mat tron sang.
+(4) THUNG GO - thung go cu lam nha, cua van nho`,
+  'co-be-ban-diem': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) CO BE BAN DIEM - be gai toc vang xon mat xanh, quan ao cu som, quang khan cu, chan tran do lanh, tay cam bo diem.
+(2) BA NGOAI - ba gia toc bac trang, ao choang to, mat hien tu.
+(3) BA HANG XOM - phu nu toc bac quang khan day, cam den long.
+(4) QUE DIEM - bo diem go dai, dau que do`,
+  'thanh-giong': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) GIONG BE - cau be ba tuoi nam im tren giuong tre, mat tron sang.
+(2) TRANG SI GIONG - chang trai vam vo ao giap sat loang, cam roi sat.
+(3) NGUA SAT - ngua den bang sat, long bon, mui phun khoi hong.
+(4) BA ME - phu nu nong dan ao nau, van hien.
+(5) SU GIA - nguoi dua co vua, ao the`,
 };
 
 const STYLE_VN = `Tranh minh họa sách thiếu nhi, màu gouache phẳng mềm có vân giấy nhẹ. Bảng màu ấm cố định: nền kem #FBF3E4, nâu mực ấm #3E3128, đất nung #E07856, xanh râu #7FA07C, vàng mật #F2B950, xanh trời nhạt #7FB5C9, hồng trái mơ #C96B84. Nét tròn trịa thân thiện, mắt chấm tròn, má hồng, không bóng đổ gắt, ánh sáng dịu từ trái trên. TUYỆT ĐỐI không có chữ, số, logo hay watermark trong tranh. Khung ngang tỉ lệ 4:3.`;

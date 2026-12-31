@@ -1,0 +1,245 @@
+{
+  "slug": "ong-lao-danh-ca",
+  "title": "Ông Lão Đánh Cá và Con Cá Vàng",
+  "subtitle": "A. Pushkin · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "A. S. Pushkin — “Chú đánh cá và con cá vàng” (1833)",
+    "detail": "Truyện cổ thi của Pushkin (1833, public domain). Bản Leoz-Studio giữ nguyên nút: cá vàng trả ơn, lòng tham mù mắt, và chiếc thùng gỗ cuối truyện.",
+    "license": "Public domain (cổ điển)"
+  },
+  "cover": "assets/art-gemini/ong-lao-danh-ca-cover.jpg",
+  "coverAlt": "Ông lão râu bạc áo nâu đứng trên thuyền gỗ nhỏ giữa biển xanh, tay buông lưới, con cá vàng to óng ánh nhô khỏi mặt nước nói chuyện, trời chiều vàng",
+  "original": {
+    "label": "Bản Pushkin (kể lại trung thành)",
+    "paragraphs": [
+      "Ông lão đánh cá và bà vợ sống trong chiếc thùng gỗ cũ bên biển. Một hôm ông đánh được con cá vàng biết nói, xin được thả, hứa trả ơn. Ông thả cá, không đòi gì.",
+      "Bà vợ biết chuyện, sai ông đòi cái máng lợn. Được máng lợn, bà đòi chiếc nhà gỗ. Được nhà, bà đòi làm quý bà, rồi nữ hoàng, rồi Nữ hoàng biển cả, muốn cá vàng hầu bà.",
+      "Cá vàng không nói gì. Sáng hôm sau, mọi thứ biến mất: ông lão vẫn thấy bà vợ ngồi trước chiếc thùng gỗ cũ.",
+      "Bản Leoz giữ trọn nút này — bài học lòng tham nói bằng hình ảnh, không cần mắng cho."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Biển lặng",
+    "sections": [
+      {
+        "title": "Chiếc thùng gỗ bên bờ",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p01.png",
+        "artAlt": "Một chiếc thùng gỗ cũ lớn nằm nghiêng trên bãi cát bên biển làm nhà, cửa ván nhỏ, đèn dầu le lói, sóng vỗ đêm",
+        "caption": "Nhà là một chiếc thùng gỗ.",
+        "paragraphs": [
+          "Ngày xưa, cạnh biển xanh có một chiếc thùng gỗ cũ. Nghiêng nghiêng, mưa nắng bạc màu.",
+          "Trong thùng có hai người: ông lão đánh cá và bà vợ. Nghèo, mà đủ tiếng cười — thỉnh thoảng."
+        ]
+      },
+      {
+        "title": "Ông lão xuống biển",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p02.png",
+        "artAlt": "Sáng sớm ông lão râu bạc áo vá chèo thuyền gỗ nhỏ ra khơi buông lưới, nước biển hồng ánh nắng đầu, mây nhẹ",
+        "caption": "Sáng thả lưới — chiều kéo lưới.",
+        "paragraphs": [
+          "Ông lão râu bạc, tay chai vì lưới. Sáng nào cũng chèo thuyền ra khơi.",
+          "Cái lưới rách vá ba lần, mà ông vẫn buông nó từng ngày, ung dung như thở."
+        ]
+      },
+      {
+        "title": "Lưới nặng lạ thường",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p03.png",
+        "artAlt": "Ông lão kéo lưới căng tay, mặt trời lên to, nước biển lấp lánh, lưới mắc một vệt vàng sáng dưới nước",
+        "caption": "Kéo mà nặng — gì trong này?",
+        "paragraphs": [
+          "Hôm ấy lưới nặng lạ. Ông kéo, căng tay, gân xanh nổi lên.",
+          "Trong lưới không phải tôm cá. Mà là một vệt vàng sáng rực."
+        ]
+      },
+      {
+        "title": "Con cá vàng",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p04.png",
+        "artAlt": "Con cá vàng to vảy óng như vàng ròng nằm trong lưới, mắt tròn long lanh nhìn ông lão, nước nhỏ dài",
+        "caption": "Vảy vàng ròng, mắt long lanh.",
+        "paragraphs": [
+          "Một con cá vàng! Vảy óng như vàng ròng, đuôi vẫy một dải nắng nhỏ.",
+          "Cá nhìn ông lão. Ông lão nhìn cá. Biển quanh thuyền bỗng rất im."
+        ]
+      },
+      {
+        "title": "Lời cá khẩn cầu",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p05.png",
+        "artAlt": "Con cá vàng nghiêng đầu nói với ông lão trên thuyền, vòng sóng nhỏ vàng tỏa quanh, ông lão cúi xuống lắng nghe",
+        "caption": "“Thả tôi về — tôi trả ơn.”",
+        "paragraphs": [
+          "Cá vàng lên tiếng, tiếng trong như chuông sóng: “Ông ơi, thả tôi về biển. Tôi nhớ nhà.”",
+          "“Sau này ông cần gì, cứ ra bờ này gọi. Tôi trả ơn được.”"
+        ]
+      },
+      {
+        "title": "Buông tay thả cá",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p06.png",
+        "artAlt": "Ông lão cúi người tháo lưới thả cá vàng về nước, cá lặn đi để lại vòng tròn sóng vàng, mặt ông hiền từ",
+        "caption": "Ông cười, buông tay — cá về.",
+        "paragraphs": [
+          "Ông lão mỉm cười: “Về đi, về nhà đi. Ơn đông gì, ai giúp người ta thì người ta vui.”",
+          "Cá vàng lặn xuống, để lại một vòng sóng vàng tròn mãi chưa tan. Biển lặng."
+        ]
+      },
+      {
+        "title": "Về kể bà nghe",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p07.png",
+        "artAlt": "Ông lão ngồi kể chuyện bên thùng gỗ, bà vợ tóc búi nghe mà mắt mở to, tay vo tơi sợi, đèn dầu nhỏ",
+        "caption": "Bà nghe xong, đôi mắt sáng lên.",
+        "paragraphs": [
+          "Tối về, ông kể chuyện cá vàng cho bà nghe. Vốn kể cho vui.",
+          "Bà nghe xong đứng bật dậy: “Ông ư là ông! Sao không đòi gì đi!”"
+        ]
+      },
+      {
+        "title": "Lần thứ nhất",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p08.png",
+        "artAlt": "Ông lão ngại ngùng đứng bên bờ biển gọi, sóng xanh nhẹ, xa xa vệt vàng nhô lên, ông quay đi không dám nhìn thẳng",
+        "caption": "“Cá ơi… nhà tôi cần cái máng lợn.”",
+        "paragraphs": [
+          "Bà sai ông ra bờ kêu cá. Ông ngại lắm, mà vợ đã sai.",
+          "“Cá vàng ơi… nhà tôi cần… cái máng lợn.” Nói xong, mặt ông đỏ như tôm luộc."
+        ]
+      },
+      {
+        "title": "Cá vẫn hiền",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p09.png",
+        "artAlt": "Cá vàng nhô lên trả lời hiền hậu, nước biển trong xanh, ông lão nhận lời cúi đầu",
+        "caption": "“Về đi, sẽ có.”",
+        "paragraphs": [
+          "Cá vàng nhô lên: “Về đi ông. Nhà ông sẽ có máng lợn mới.”",
+          "Về tới thùng gỗ: máng lợn mới toanh, gỗ thơm. Bà cười to. Biển lặng."
+        ]
+      },
+      {
+        "title": "Món sau món khác",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p10.png",
+        "artAlt": "Bà vợ chỉ tay trông giọng đứng trước thùng gỗ, ông lão ngồi nghe cụp rũ, mây bắt đầu kéo",
+        "caption": "Được cái này — lại thèm cái kia.",
+        "paragraphs": [
+          "Máng lợn mới chưa kịp sứt, bà đã đòi tiếp: nhà gỗ! Được nhà gỗ, bà đòi nhà ngói.",
+          "Được nhà ngói, bà đòi làm quý bà có người hầu. Ông lão cứ mỗi lần lại ra bờ, mỗi lần lại ngại hơn."
+        ]
+      },
+      {
+        "title": "Biển đổi sắc",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p11.png",
+        "artAlt": "Biển chuyển xám, sóng dậy trắng đầu, mây kéo kín, ông lão đứng bờ cát ướt gọi nhỏ, gió thổi tung râu",
+        "caption": "Gọi lần nào, biển sầm lần đó.",
+        "paragraphs": [
+          "Lạ thay: mỗi lần ông ra gọi, biển lại đổi sắc một chút.",
+          "Từ xanh lơ, sang xanh sậm, sang xám mờ → sóng dậy trắng đầu. Như biển cũng đang buồn."
+        ]
+      },
+      {
+        "title": "Quý bà trong gương",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p12.png",
+        "artAlt": "Bà vợ mặc gấm đỏ ngồi trước gương đồng, vòng vàng đầy tay, hai người hầu đứng quạt, ông lão đứng góc phòng rách cũ",
+        "caption": "Vàng đầy tay — mặt không cười.",
+        "paragraphs": [
+          "Giờ bà thành quý bà, gấm đỏ, vàng đầy tay, người hầu quạt hai bên.",
+          "Mà mặt bà không thấy vui. Bà chỉ nhìn gương, rồi quay ra quát: ông mặc áo vá, đứng xa xa cho gọn trong nhà!"
+        ]
+      },
+      {
+        "title": "Ông bị đuổi ra sau",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p13.png",
+        "artAlt": "Ông lão áo vá ngồi sau chuồng ngựa thổi hơi ấm tay, nhìn vào cửa sổ nhà ngói sáng đèn, mưa phùn bắt đầu rơi",
+        "caption": "Chồng thành người ngoài cửa.",
+        "paragraphs": [
+          "Bà cho ông ra chuồng ngựa ở. Ông ngồi sau vách, thổi hơi ấm vào bàn tay.",
+          "Đêm đó mưa phùn. Tiếng cười trong nhà nghe xa lắc."
+        ]
+      },
+      {
+        "title": "Đòi làm nữ hoàng",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p14.png",
+        "artAlt": "Bà vợ đeo vương miện đứng trên ban công chỉ thẳng ra biển, binh lính xếp hàng, ông lão run run đứng dưới",
+        "caption": "“Tao muốn làm nữ hoàng!”",
+        "paragraphs": [
+          "Được quý bà ít ngày, bà lại gào: “Tao muốn làm nữ hoàng! Gọi cá đi!”",
+          "Ông lão run run bò dậy ra bờ. Lần này ông xin lỗi cá trước: “Cá ơi, chuyện quá tầm rồi.”"
+        ]
+      },
+      {
+        "title": "Đòi cả biển",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p15.png",
+        "artAlt": "Bão tố dữ dội, sóng đen cao như núi, trời tím sũng, cá vàng nhô lên giữa bão nhìn ông lão, mắt buồn",
+        "caption": "“Tao muốn cá hầu tao — muốn cả biển!”",
+        "paragraphs": [
+          "Nữ hoàng chưa no. Bà đòi tiếp: “Cá phải hầu ta! Ta muốn cả biển!”",
+          "Lần này ra tới bờ, trời tím sũng, sóng đen cao như núi. Cá vàng nhô lên, mắt buồn chứ không giận. Nó chỉ hỏi nhỏ: “Bà thật muốn vậy?”"
+        ]
+      },
+      {
+        "title": "Cá lặn xuống",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p16.png",
+        "artAlt": "Cá vàng lặn sâu dần trong làn nước tối, chỉ còn vệt sáng nhỏ mờ dần, ông lão đứng bờ nhìn theo",
+        "caption": "Cá không nói gì — cá chỉ lặn đi.",
+        "paragraphs": [
+          "Ông lão ấp úng kể. Cá vàng không trả lời.",
+          "Nó lặn xuống, vệt vàng nhỏ mờ dần, rồi mất hút. Biển im một nhịp dài."
+        ]
+      },
+      {
+        "title": "Sáng hôm sau",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p17.png",
+        "artAlt": "Bình minh trong trẻo, mọi lâu đài ngói gấm biến mất, bãi cát chỉ còn chiếc thùng gỗ cũ và hai người già đứng cạnh",
+        "caption": "Mọi thứ… về lại như chưa.",
+        "paragraphs": [
+          "Sáng hôm sau, nắng lên trong trẻo. Lâu đài, gấm vàng, người hầu — hết sạch.",
+          "Bãi cát chỉ còn chiếc thùng gỗ cũ. Và hai người già đứng cạnh nó."
+        ]
+      },
+      {
+        "title": "Bà lão ngồi trước thùng",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p18.png",
+        "artAlt": "Bà vợ ngồi trên bậc thùng gỗ áo nâu trở lại, nhìn xa xăm, gió biển thổi tóc bạc, ông lão đứng gần khẽ đặt tay lên vai",
+        "caption": "Bà ngồi đó, nhìn ra biển rất lâu.",
+        "paragraphs": [
+          "Bà lão ngồi trước thùng gỗ, nhìn ra biển rất lâu rất lâu.",
+          "Gió biển thổi tóc bạc. Ông lão không nói gì, chỉ đứng gần, đặt tay lên vai bà."
+        ]
+      },
+      {
+        "title": "Máng lợn cũ",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p19.png",
+        "artAlt": "Tối đến, ông lão sửa lại máng lợn gỗ bằng đinh nhỏ, bà nhóm lửa nồi cháo, khói ấm bay nhẹ trong thùng gỗ ấm lại tiếng cười",
+        "caption": "Điều vừa đủ — có khi là điều nhất.",
+        "paragraphs": [
+          "Tối đó, ông sửa lại máng lợn, bà nhóm lửa nồi cháo. Khói ấm bay nhẹ.",
+          "Trong thùng gỗ lại có tiếng cười. Tiếng cười — thứ mà vàng không mua được."
+        ]
+      },
+      {
+        "title": "Biển lặng trở lại",
+        "art": "assets/art-gemini/ong-lao-danh-ca-p20.png",
+        "artAlt": "Biển sáng xanh lơ êm ả, ông lão chèo thuyền buông lưới như thuở đầu, vệt vàng nhỏ xa xa lóe lên chào, nắng mới",
+        "caption": "Biển lặng — sóng không giữ thù.",
+        "paragraphs": [
+          "Hôm sau, ông lại chèo thuyền ra khơi, buông cái lưới vá ba lần.",
+          "Xa xa, một vệt vàng nhỏ lóe lên rồi biến mất. Biển lặng — như chưa từng giận.",
+          "Biển lặng cho người biết đủ. Và ông lão, vốn chưa từng tham."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Mở đầu", "kind": "giữ", "orig": "Vợ chồng ông lão sống trong thùng gỗ bên biển", "pt": "Giữ nguyên, thêm chi tiết đèn dầu tiếng cười", "note": "Khung cảnh nghèo mà ấm làm nền so sánh cuối." },
+    { "beat": "Thả cá", "kind": "giữ", "orig": "Ông thả cá không đòi ơn", "pt": "Giữ + câu “ai giúp người ta thì người ta vui”", "note": "Nhân cách ông lão — điểm tựa cả truyện." },
+    { "beat": "Chuỗi đòi hỏi", "kind": "giữ", "orig": "Máng lợn → nhà gỗ → nhà ngói → quý bà → nữ hoàng → biển", "pt": "Rút còn: máng lợn → nhà → quý bà → nữ hoàng → cả biển", "note": "Gọn hơn cho bé mà vẫn đủ cầu thang lòng tham." },
+    { "beat": "Biển đổi sắc", "kind": "giữ", "orig": "Biển mỗi lần sôi sục hơn", "pt": "Xanh lơ → xám → sóng trắng → đen", "note": "Dấu hiệu tâm trạng biển, giữ đúng Pushkin." },
+    { "beat": "Kết", "kind": "giữ", "orig": "Cá lặn mất, bà ngồi lại trước thùng gỗ", "pt": "Giữ + thêm tối nồi cháo, tiếng cười, sáng sau ra khơi", "note": "Không mắng mỏ — hình ảnh tự nói điều đủ." },
+    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Biển lặng → biển lặng cho người biết đủ", "note": "Chuỗi 3 lần chuẩn Leoz." }
+  ],
+  "seedSentence": "Biển lặng cho người biết đủ.",
+  "glossary": [
+    { "term": "máng lợn", "note": "khe gỗ hứng nước mưa trên mái nhà" },
+    { "term": "quý bà", "note": "phụ nhân giàu có, có người hầu hạ" },
+    { "term": "thùng gỗ", "note": "thùng lớn cũ, người nghèo xưa ở được" }
+  ]
+}

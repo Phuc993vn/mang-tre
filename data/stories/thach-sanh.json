@@ -1,0 +1,249 @@
+{
+  "slug": "thach-sanh",
+  "title": "Thạch Sanh",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Thạch Sanh",
+    "detail": "Truyện cổ anh hùng nổi tiếng của dân gian Việt Nam. Bản Leoz-Studio kể gọt nhẹ phần đánh giết và giam cầm, giữ tinh thần người hiền luôn được che chở.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/thach-sanh-cover.jpg",
+  "coverAlt": "Chàng trai Thạch Sanh khoẻ mạnh áo nâu đứng cạnh cây đa cổ thụ tán rộng, tay ôm cây đàn gỗ, con ngựa gỗ buộc cạnh, nắng vàng qua lá, mặt hiền",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Thạch Sanh mồ côi cha mẹ từ nhỏ, sống một mình trong lều dưới gốc đa đầu làng, sức khỏe phi thường, tính tình hiền lành.",
+      "Có con chằn tinh quấy phá đường đi, vua sai dân bắt. Thạch Sanh đánh thắng chằn tinh cứu được công chúa đang đi qua, nhưng hàng xóm Lý Thông lừa giành công, được phong quan và giam Thạch Sanh.",
+      "Trong ngục, tiếng đàn của Thạch Sanh cứu bệnh cho công chúa, chân tướng được sáng. Lý Thông sợ tội bỏ trốn. Thạch Sanh được vua gả công chúa; tiệc cưới chỉ có nồi cơm nhỏ mà ăn không hết, nuôi suốt ngày.",
+      "Bản Leoz đổi phần quái vật thành con rắn lớn (không ghê rợn), bỏ chi tiết tra tấn, kết thúc bằng tấm lòng mở lều nuôi khách đường xa."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Cây đa đứng đó",
+    "sections": [
+      {
+        "title": "Gốc đa đầu làng",
+        "art": "assets/art-gemini/thach-sanh-p01.png",
+        "artAlt": "Gốc đa cổ thụ tán rộng như chiếc ô khổng lồ đứng cuối làng, rễ tỏa quanh, dây leo đung đưa, nắng chiều xuyên qua lá thành chấm vàng trên đất",
+        "caption": "Cây gì mà rộng thế, che mát cả một góc trời.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một gốc đa. Cây đứng ở đầu làng đã lâu lắm, tán rộng như chiếc ô khổng lồ.",
+          "Dưới gốc đa có một căn lều nhỏ. Và trong lều ấy, có một con người. Chuyện của cây đa cũng là chuyện của người ấy."
+        ]
+      },
+      {
+        "title": "Cậu bé gốc đa",
+        "art": "assets/art-gemini/thach-sanh-p02.png",
+        "artAlt": "Chàng trai trẻ Thạch Sanh cường tráng áo nâu vá đứng cạnh gốc đa, bó củi sau lưng, mặt vuông hiền, tay chai, nhìn xa",
+        "caption": "Mồ côi mà vươn lên thẳng như cây.",
+        "paragraphs": [
+          "Thạch Sanh mồ côi cha mẹ từ bé. Cậu lớn lên ở lều cây đa, ăn củi đổi gạo, ngủ nghe lá rơi.",
+          "Cậu cao khỏe như tre non, mà hiền như đất. Cây đa đứng đó — che cho cậu nắng, che cho cậu mưa."
+        ]
+      },
+      {
+        "title": "Buổi sáng của Thạch Sanh",
+        "art": "assets/art-gemini/thach-sanh-p03.png",
+        "artAlt": "Thạch Sanh khiêng bó củi to một tay ra khỏi rừng sáng sớm, sương còn trắng, chim hót trên cây, mồ hôi lấm trán, nụ cười hiền",
+        "caption": "Một tay khiêng cả bó củi to.",
+        "paragraphs": [
+          "Sáng nào Thạch Sanh cũng vào rừng chở củi. Bó củi to bằng cổ xe, cậu khiêng một tay.",
+          "Chiều về, cậu gảy cây đàn gỗ mẹ để lại. Tiếng đàn thô mà ấm, chim trên đa nghe mãi không bay."
+        ]
+      },
+      {
+        "title": "Tiếng kêu từ đường qua",
+        "art": "assets/art-gemini/thach-sanh-p04.png",
+        "artAlt": "Từ đường mòn xa xa, dòng người dân chạy loạn cầm nón cơm, mặt sợ hãi chỉ về phía rừng sâu, bụi mù",
+        "caption": "Chạy đi! Trong rừng có… có…",
+        "paragraphs": [
+          "Một hôm, đường qua rừng bỗng vắng hút. Người đi qua chạy ngược về, mặt tái ngắt.",
+          "“Trong rừng có con rắn to bằng cột nhà! Nó chắn giữa đường, ai qua nó nhìn ai run!”",
+          "Thạch Sanh để bó củi xuống, nhìn về phía rừng. Cậu nghe cả tiếng chim trong đó im bặt."
+        ]
+      },
+      {
+        "title": "Con rắn chắn đường",
+        "art": "assets/art-gemini/thach-sanh-p05.png",
+        "artAlt": "Con rắn vàng nâu to thân nằm xoắn chắn ngang đường mòn, đầu ngẩng cao mắt vàng nhìn, rừng hai bên tối, bụi gai rung",
+        "caption": "Thân to như cột nhà, mắt vàng như đèn.",
+        "paragraphs": [
+          "Thạch Sanh nấp sau bụi nhìn. Quả thật: con rắn to nằm chắn giữa đường, thân xoắn như đống tay võng.",
+          "Nó không phá ai, chỉ nằm đó mà nhìn. Mà chỉ cần nhìn, người ta đã run."
+        ]
+      },
+      {
+        "title": "Thạch Sanh lên đường",
+        "art": "assets/art-gemini/thach-sanh-p06.png",
+        "artAlt": "Thạch Sanh xắn tay áo cầm một cây gậy gỗ chắc, bước qua rừng tới chỗ con rắn, bụi cỏ né hai bên, trời chiều",
+        "caption": "“Nằm giữa đường thì dân đi sao được.”",
+        "paragraphs": [
+          "Thạch Sanh quay về đốn một cây gậy gỗ chắc nhất. Cậu nói với cây đa: “Mình đi phát đường cho dân qua, đa ơi.”",
+          "Rồi cậu bước thẳng vào rừng. Cỏ hai bên né ra như biết đường."
+        ]
+      },
+      {
+        "title": "Cuộc gặp",
+        "art": "assets/art-gemini/thach-sanh-p07.png",
+        "artAlt": "Thạch Sanh và con rắn lớn đối mặt trên đường mòn, Thạch Sanh cầm gậy nhưng không đánh, hai mắt nhìn thẳng, rắn ngẩng đầu nhìn lại",
+        "caption": "Ai gan hơn — im lặng nói hết.",
+        "paragraphs": [
+          "Gặp nhau giữa đường, rắn ngẩng đầu lên. Thạch Sanh đứng im, gậy trong tay mà không giơ.",
+          "Hai cái nhìn gặp nhau. Rừng im phăng phắc. Ai gan hơn ai — im lặng nói hết."
+        ]
+      },
+      {
+        "title": "Chiếc gậy nhẹ như lông",
+        "art": "assets/art-gemini/thach-sanh-p08.png",
+        "artAlt": "Thạch Sanh nhẹ nhàng ấn ngọn gậy gỗ lên đầu con rắn, rắn chùng mình rơi xuống khỏi thân xoắn, dây leo tuôn theo, bụi bay",
+        "caption": "Chỉ một nhát — nhẹ như đặt tay.",
+        "paragraphs": [
+          "Bỗng rắn lao tới. Thạch Sanh chỉ ấn ngọn gậy xuống. Một nhát, nhẹ như đặt tay lên vai bạn.",
+          "Con rắn chùng xuống, thân tuôn ra khỏi đường như dây leo tuột cành. Nó rùng mình, rồi lặng lẽ trườn vào rừng sâu."
+        ]
+      },
+      {
+        "title": "Đường thông",
+        "art": "assets/art-gemini/thach-sanh-p09.png",
+        "artAlt": "Đường mòn thông thoáng trở lại, dòng người qua lại thoi thoi, Thạch Sanh ngồi trên tảng đá cạnh đường uống nước, chim trở về hót",
+        "caption": "Dân lành lại qua, chim lại về.",
+        "paragraphs": [
+          "Đường thông trở lại. Dân chúng qua lại thoi thoi, ai cũng cúi chào người ngồi trên tảng đá.",
+          "Thạch Sanh chỉ cười, vác gậy về lều. Cây đa đứng đó — lá xào xạc như vỗ tay."
+        ]
+      },
+      {
+        "title": "Đôi mắt sau vòm rượu",
+        "art": "assets/art-gemini/thach-sanh-p10.png",
+        "artAlt": "Lý Thông gầy gò đội khăn lông đứng sau quầy rượu trạm hàng cạnh đường, nhìn trộm Thạch Sanh đi qua, mắt xoay quanh toan tính",
+        "caption": "Trạm rượu đầu đường có người nhìn thấy tất cả.",
+        "paragraphs": [
+          "Trên đường có trạm rượu nhỏ. Chủ trạm tên Lý Thông, người nhỏ mà mắt tinh.",
+          "Lý Thông thấy cả chuyện cây gậy. Mắt hắn xoay quanh, xoay quanh, bắt đầu toan tính chuyện riêng."
+        ]
+      },
+      {
+        "title": "Chén rượu có đáy",
+        "art": "assets/art-gemini/thach-sanh-p11.png",
+        "artAlt": "Lý Thông mời Thạch Sanh ngồi uống rượu ngoài trạm, rót chén đầy cười giả lọt, Thạch Sanh nâng chén hiền lành, hoàng hôn",
+        "caption": "“Anh hùng thật! Uống chén này!”",
+        "paragraphs": [
+          "Lý Thông mời Thạch Sanh vào uống chén rượu: “Anh đánh rắn giỏi thật! Uống đi anh!”",
+          "Thạch Sanh hiền, uống. Chén lại chén nữa. Rượu chưa say mà chuyện đã say: Lý Thông dỗ cậu để mình nhận công với triều đình.",
+          "“Anh ở lều quê, để tôi lo phần quan hệ.” Thạch Sanh gật, chẳng để tâm."
+        ]
+      },
+      {
+        "title": "Công về tay người khác",
+        "art": "assets/art-gemini/thach-sanh-p12.png",
+        "artAlt": "Lý Thông mặc áo quan mới đội mũ đi lạch bạch vào thành, sau lưng xa Thạch Sanh vác gậy gỗ về lều cây đa, hai hướng trái ngược",
+        "caption": "Kẻ nói — người làm. Chuyện đời thường vậy.",
+        "paragraphs": [
+          "Mấy hôm sau, Lý Thông khoác áo quan vào thành tâu vua: người đánh rắn là hắn.",
+          "Vua tin, phong quan. Còn Thạch Sanh vẫn vác gậy về lều, chẳng hay biết gì."
+        ]
+      },
+      {
+        "title": "Tiếng đàn trong lều",
+        "art": "assets/art-gemini/thach-sanh-p13.png",
+        "artAlt": "Đêm trăng Thạch Sanh ngồi đánh cây đàn gỗ trước lều cây đa, tiếng đàn vẽ thành đường sóng nhỏ vàng nhẹ bay qua lá, chim muông đậu quanh nghe",
+        "caption": "Đàn thô mà tiếng đi tận mây.",
+        "paragraphs": [
+          "Đêm trăng, Thạch Sanh lại ôm đàn. Cây đàn gỗ thô, tự đục bằng tay mình.",
+          "Tiếng đàn bay qua tán đa, qua rừng, qua thành xa. Ai nghe cũng thấy lòng mình lắng lại."
+        ]
+      },
+      {
+        "title": "Công chúa buồn",
+        "art": "assets/art-gemini/thach-sanh-p14.png",
+        "artAlt": "Trong cung, công chúa áo hồng nằm thiếp trên gối, mặt nhợt nhạt, vua và cung nữ lo lắng quanh, thầy thuốc bắt mạch lắc đầu",
+        "caption": "Bệnh không thuốc nào chữa.",
+        "paragraphs": [
+          "Bấy giờ trong cung, công chúa mắc bệnh lạ. Ăn không ngon, ngủ không yên, thầy thuốc bó tay.",
+          "Bà thầy bói nói: chốn này thiếu một thứ âm thanh hiền lành. Tiếng đàn của người hiền mới chữa nổi."
+        ]
+      },
+      {
+        "title": "Vua mời tiếng đàn",
+        "art": "assets/art-gemini/thach-sanh-p15.png",
+        "artAlt": "Thạch Sanh mặc áo sạch mang đàn gỗ bước vào sân cung, lính dẫn đường, vua đứng đợi trên bậc thềm, hoa đăng hai bên",
+        "caption": "Người hiền được mời — không cần áo gấm.",
+        "paragraphs": [
+          "Người ta tìm khắp nơi, nghe nói gốc đa đầu làng có tiếng đàn hiền. Vua cho mời Thạch Sanh.",
+          "Thạch Sanh giặt áo nâu, ôm đàn gỗ vào cung. Không sắc màu, chỉ có tiếng đàn."
+        ]
+      },
+      {
+        "title": "Tiếng đàn chữa lành",
+        "art": "assets/art-gemini/thach-sanh-p16.png",
+        "artAlt": "Thạch Sanh ngồi đánh đàn cạnh giường công chúa, tiếng đàn vẽ sóng vàng nhẹ ôm lấy công chúa, công chúa hé mắt cười khỏe lại, cung nữ reo nhẹ",
+        "caption": "Một khúc đàn — bệnh chạy đâu mất.",
+        "paragraphs": [
+          "Thạch Sanh ngồi xuống gảy. Một khúc về rừng, một khúc về mưa, một khúc về mẹ.",
+          "Công chúa nghe, mắt long lanh, rồi bật cười khe khẽ. Bệnh như bị gió cuốn đi."
+        ]
+      },
+      {
+        "title": "Chân tướng",
+        "art": "assets/art-gemini/thach-sanh-p17.png",
+        "artAlt": "Trước sân cung, vua nghiêm mặt hỏi, Thạch Sanh thảnh thơi kể, Lý Thông áo quan run rẩy lùi ra sau bị hai lính giữ, mặt tái mét",
+        "caption": "Vua hỏi một câu — chuyện cũ sáng ra.",
+        "paragraphs": [
+          "Vua hỏi chuyện cây gậy đánh rắn. Thạch Sanh kể thẳng, không thêm không bớt.",
+          "Lý Thông đứng gần, càng nghe càng lùi. Chuyện rõ như ngày. Hắn sợ quá, vắt giày lên cổ chạy biệt xứ."
+        ]
+      },
+      {
+        "title": "Nồi cơm nhỏ",
+        "art": "assets/art-gemini/thach-sanh-p18.png",
+        "artAlt": "Đám cưới đơn sơ dưới gốc đa, nồi cơm đất nhỏ bốc khói trên bếp lửa, dòng người làng xếp hàng xới cơm ăn mãi không hết, đèn lồng treo trên đa",
+        "caption": "Nồi cơm tí xíu mà ăn mãi không hết.",
+        "paragraphs": [
+          "Vua gả công chúa cho Thạch Sanh. Đám cưới làm ngay dưới gốc đa, đúng chỗ cậu từng ngủ.",
+          "Cỗ chỉ có một nồi cơm đất nhỏ. Mà lạ: xới mãi, xới mãi, cả làng ăn cũng không hết.",
+          "Người bảo: cơm của người hiền thì cũng như đất — càng xới càng thêm."
+        ]
+      },
+      {
+        "title": "Lều mới dưới đa",
+        "art": "assets/art-gemini/thach-sanh-p19.png",
+        "artAlt": "Dân làng cùng nhau dựng căn lều rộng mới dưới gốc đa, Thạch Sanh bế xà, công chúa áo hồng bưng nước mời thợ, trẻ em reo cười quanh",
+        "caption": "Cả làng góp tay dựng lều.",
+        "paragraphs": [
+          "Sau đám cưới, dân làng góp tay dựng lại căn lều cho rộng — thành nơi nghỉ chân cho khách đường xa.",
+          "Ai qua đó đói có cơm, mệt có chỗ nằm, buồn có tiếng đàn."
+        ]
+      },
+      {
+        "title": "Cây đa của người hiền",
+        "art": "assets/art-gemini/thach-sanh-p20.png",
+        "artAlt": "Hoàng hôn, Thạch Sanh ngồi đánh đàn trước lều mới, công chúa ngồi cạnh nghe, khách đường xa ngồi quanh, đèn lồng đa sáng ấm, tán đa xanh mát",
+        "caption": "Cây đa đứng đó — che cho người hiền.",
+        "paragraphs": [
+          "Chiều chiều, dưới tán đa lại vang tiếng đàn. Công chúa ngồi cạnh, khách đường ngồi quanh.",
+          "Người hiền không nói mình hiền. Cây đa cũng vậy — không nói mình che mát.",
+          "Cây đa đứng đó, che cho người hiền. Và người hiền lại che cho cả làng."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Thân thế", "kind": "giữ", "orig": "Mồ côi sống lều gốc đa, khỏe mạnh hiền lành", "pt": "Giữ nguyên + chi tiết đàn gỗ mẹ để lại", "note": "Chiếc đàn thành vật mồi âm nhạc xuyên truyện." },
+    { "beat": "Con quái", "kind": "đổi nhẹ", "orig": "Chằn tinh quấy phá, Thạch Sanh chém giết", "pt": "Con rắn to chắn đường, bị ấn gậy một nhát nhẹ rồi rút vào rừng", "note": "Không máu me, không ghê rợn — thắng bằng gan hơn." },
+    { "beat": "Lý Thông cướp công", "kind": "giữ", "orig": "Lý Thông lừa giành công, phong quan, giam Thạch Sanh", "pt": "Giữ việc cướp công bằng chén rượu; bỏ phần giam ngục", "note": "Giam ngục thay bằng việc Thạch Sanh cứ ở lại lều đánh đàn." },
+    { "beat": "Công chúa bệnh", "kind": "giữ", "orig": "Tiếng đàn cứu công chúa, chân tướng sáng", "pt": "Giữ nguyên, tiếng đàn vẽ hình sóng vàng", "note": "Nút cốt giữ đúng như bản cổ." },
+    { "beat": "Xử Lý Thông", "kind": "đổi nhẹ", "orig": "Vua tội, xử chém Lý Thông", "pt": "Lý Thông sợ chạy biệt xứ", "note": "Không hình phạt nặng — chạy trốn là đủ." },
+    { "beat": "Nồi cơm thần", "kind": "giữ", "orig": "Tiệc cưới chỉ nồi cơm nhỏ ăn không hết", "pt": "Giữ nguyên + câu “cơm người hiền như đất”", "note": "Chi tiết dân gian đẹp, giữ làm cao trào đám cưới." },
+    { "beat": "Kết", "kind": "thêm", "orig": "Sống hạnh phúc", "pt": "Lều mới thành trạm nghỉ cho khách đường xa", "note": "Người hiền che cho làng — khớp hạt giống kết." }
+  ],
+  "seedSentence": "Cây đa đứng đó, che cho người hiền — và người hiền lại che cho cả làng.",
+  "glossary": [
+    { "term": "gốc đa", "note": "chân cây đa, rễ tỏa rộng thành ghế tự nhiên" },
+    { "term": "trạm rượu", "note": "quán nhỏ ven đường bán rượu cho khách qua" },
+    { "term": "vắt giày lên cổ", "note": "chạy trốn rất nhanh, chẳng kịp đi giày" }
+  ]
+}

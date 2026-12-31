@@ -27,7 +27,7 @@
     "sections": [
       {
         "title": "Quả khế chín đầu mùa",
-        "art": "assets/art-gemini/cay-khare-p01.png",
+        "art": "assets/art-gemini/cay-khare-p01.jpg",
         "artAlt": "Cận cảnh một quả khế vàng chín rực nằm giữa lá xanh trên cành, sương sớm đọng giọt tròn trong, nắng xuyên qua làm quả như phát sáng",
         "caption": "Chua chua, ngọt ngát — mùa khế về.",
         "paragraphs": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Hai anh em",
-        "art": "assets/art-gemini/cay-khare-p02.png",
+        "art": "assets/art-gemini/cay-khare-p02.jpg",
         "artAlt": "Trong sân nhà tranh, anh trai áo lụa đỏ khoanh tay đứng cạnh chồng thóc, em trai áo nâu khiêm tốn đứng xa hơn vóc dáng nhỏ hơn, cha mẹ già ngồi ghế tre giữa",
         "caption": "Cùng cha mẹ, khác nhau một trời.",
         "paragraphs": [
@@ -47,7 +47,7 @@
       },
       {
         "title": "Chia phần",
-        "art": "assets/art-gemini/cay-khare-p03.png",
+        "art": "assets/art-gemini/cay-khare-p03.jpg",
         "artAlt": "Người anh đứng giữa nhà lớn với rương gỗ chìa khóa, người em nhỏ bé ôm gậy đứng ở góc vườn cạnh cây khế nhỏ, hàng rào ngăn hai khoảng sân",
         "caption": "Anh lấy nhà to, em nhận cây khế.",
         "paragraphs": [
@@ -57,7 +57,7 @@
       },
       {
         "title": "Góc vườn của riêng em",
-        "art": "assets/art-gemini/cay-khare-p04.png",
+        "art": "assets/art-gemini/cay-khare-p04.jpg",
         "artAlt": "Buổi chiều, người em quây hàng rào tre quanh cây khế nhỏ, dựng lều lá nhỏ cạnh đó cho mẹ nằm nghỉ, khói cơm nhỏ lên ấm áp",
         "caption": "Tay mình làm, ấm một góc vườn.",
         "paragraphs": [
@@ -67,7 +67,7 @@
       },
       {
         "title": "Tưới cây mỗi sớm",
-        "art": "assets/art-gemini/cay-khare-p05.png",
+        "art": "assets/art-gemini/cay-khare-p05.jpg",
         "artAlt": "Sáng sương, người em tưới nước gáo gỗ cho cây khế, vun gốc bằng cuốc nhỏ, lá khế xanh mướt lấp lánh giọt nước",
         "caption": "Sớm một gáo nước, chiều một lần vun gốc.",
         "paragraphs": [
@@ -77,7 +77,7 @@
       },
       {
         "title": "Cây sai trĩu",
-        "art": "assets/art-gemini/cay-khare-p06.png",
+        "art": "assets/art-gemini/cay-khare-p06.jpg",
         "artAlt": "Cây khế cao sai trĩu quả vàng óng chín mọng chi chít, người em đứng dưới cây ngước nhìn há hốc mồm sung sướng, mẹ già cười ngồi ghế tre",
         "caption": "Cả cây vàng rực một màu.",
         "paragraphs": [
@@ -87,7 +87,7 @@
       },
       {
         "title": "Chú chim từ phương xa",
-        "art": "assets/art-gemini/cay-khare-p07.png",
+        "art": "assets/art-gemini/cay-khare-p07.jpg",
         "artAlt": "Bầu trời xám đục, chú chim thần to lông vàng ánh sải cánh đáp xuống cành khế, gió làm lá bay, người em đứng nhìn tròn mắt",
         "caption": "Bụp! Cả cành khế rung lên.",
         "paragraphs": [
@@ -97,7 +97,7 @@
       },
       {
         "title": "Lời chim nói",
-        "art": "assets/art-gemini/cay-khare-p08.png",
+        "art": "assets/art-gemini/cay-khare-p08.jpg",
         "artAlt": "Chim thần vàng cúi đầu nói chuyện với người em nhỏ dưới gốc cây khế, người em chắp tay lễ phép lắng nghe, vài quả khế rơi cạnh chân",
         "caption": "“Cho tôi ăn một quả, tôi trả túi ngọc.”",
         "paragraphs": [
@@ -107,7 +107,7 @@
       },
       {
         "title": "Mỗi ngày chim đến",
-        "art": "assets/art-gemini/cay-khare-p09.png",
+        "art": "assets/art-gemini/cay-khare-p09.jpg",
         "artAlt": "Chim thần vàng mổ từng quả khế chín trên cành, người em ngồi gốc cây đếm quả, mẹ cảm ơn chim, nắng chiều vàng",
         "caption": "Ăn một quả, chim gật đầu một cái.",
         "paragraphs": [
@@ -117,7 +117,7 @@
       },
       {
         "title": "Chim rủ về đảo",
-        "art": "assets/art-gemini/cay-khare-p10.png",
+        "art": "assets/art-gemini/cay-khare-p10.jpg",
         "artAlt": "Chim thần xòe rộng cánh vàng chờ người em trèo lên lưng, đùi chim đeo túi da to, người em ôm cổ chim hồi hộp",
         "caption": "“Ngồi lên lưng tôi, lấy túi ngọc.”",
         "paragraphs": [
@@ -127,7 +127,7 @@
       },
       {
         "title": "Bay qua biển mây",
-        "art": "assets/art-gemini/cay-khare-p11.png",
+        "art": "assets/art-gemini/cay-khare-p11.jpg",
         "artAlt": "Chim thần vàng bay giữa biển mây trắng bồng bềnh, người em trên lưng ôm cổ chim nhìn xuống ruộng làng nhỏ xíu xanh mướt, nắng như dải lụa vàng",
         "caption": "Gió tai óc ù ù, mây bay lướt ngang.",
         "paragraphs": [
@@ -137,7 +137,7 @@
       },
       {
         "title": "Đảo ngọc",
-        "art": "assets/art-gemini/cay-khare-p12.png",
+        "art": "assets/art-gemini/cay-khare-p12.jpg",
         "artAlt": "Đảo núi đá lung linh các viên ngọc vàng bạc ngũ sắc nằm khắp bãi cát trắng, chim thần chỉ vào đống túi da cho người em chọn",
         "caption": "Bãi cát trắng lấp lánh như sao rơi.",
         "paragraphs": [
@@ -147,7 +147,7 @@
       },
       {
         "title": "Túi da nhẹ bâng",
-        "art": "assets/art-gemini/cay-khare-p13.png",
+        "art": "assets/art-gemini/cay-khare-p13.jpg",
         "artAlt": "Người em ngồi sau lưng chim trên đường bay về, ôm chặt túi da nhỏ buộc dây gọn gàng, mắt lim dim tin tưởng, hoàng hôn tím",
         "caption": "Nhẹ bâng, mà ấm một bên sườn.",
         "paragraphs": [
@@ -157,7 +157,7 @@
       },
       {
         "title": "Mở túi ở nhà",
-        "art": "assets/art-gemini/cay-khare-p14.png",
+        "art": "assets/art-gemini/cay-khare-p14.jpg",
         "artAlt": "Trong lều lá đèn dầu, người em và mẹ mở túi da, ngọc vàng vàng bạc bạc ngũ sắc đổ ra sáng lấp lóa cả căn lều, hai người che mắt vì sáng",
         "caption": "Ngọc đổ ra — sáng cả căn lều.",
         "paragraphs": [
@@ -167,7 +167,7 @@
       },
       {
         "title": "Tin lan tới nhà anh",
-        "art": "assets/art-gemini/cay-khare-p15.png",
+        "art": "assets/art-gemini/cay-khare-p15.jpg",
         "artAlt": "Người anh áo lụa đứng bên cửa nhà lớn nghe người hàng xóm thì thầm chỉ tay về phía lều lá, mắt anh mở to tham lam phát sáng",
         "caption": "Tin dữ bay nhanh hơn gió.",
         "paragraphs": [
@@ -177,7 +177,7 @@
       },
       {
         "title": "Chim đến với anh",
-        "art": "assets/art-gemini/cay-khare-p16.png",
+        "art": "assets/art-gemini/cay-khare-p16.jpg",
         "artAlt": "Chim thần vàng đáp cành khế nhìn người anh áo lụa đang vội vàng gặt hái hết quả chín xếp thành đống, mồ hôi đổ",
         "caption": "Chim vẫn đến. Chim nhìn rất kỹ.",
         "paragraphs": [
@@ -187,7 +187,7 @@
       },
       {
         "title": "Túi to hơn",
-        "art": "assets/art-gemini/cay-khare-p17.png",
+        "art": "assets/art-gemini/cay-khare-p17.jpg",
         "artAlt": "Trên đảo ngọc, chim thần đưa cho người anh một chiếc túi da to gấp ba, anh ôm ghì cười tham, mắt nhắm lại vì tưởng tượng",
         "caption": "“Túi to này — của cậu.”",
         "paragraphs": [
@@ -197,7 +197,7 @@
       },
       {
         "title": "Mở giữa đò",
-        "art": "assets/art-gemini/cay-khare-p18.png",
+        "art": "assets/art-gemini/cay-khare-p18.jpg",
         "artAlt": "Trên thuyền giữa sông, người anh không nhịn nổi mở dây túi da to, khói than và bụi than bay ra phì phỏng làm anh hắt xì chói mắt, mặt đen than",
         "caption": "Phụt! Than bay đầy mặt.",
         "paragraphs": [
@@ -207,7 +207,7 @@
       },
       {
         "title": "Bài học từ bụi than",
-        "art": "assets/art-gemini/cay-khare-p19.png",
+        "art": "assets/art-gemini/cay-khare-p19.jpg",
         "artAlt": "Người anh mặt lem than ngồi trước cửa nhà, nhìn đôi tay chai sần của mình rồi nhìn phía vườn khế nơi em đang tưới cây, mắt anh mở ra hiểu ra",
         "caption": "Than không nóng — nó chỉ nhắc nhẹ.",
         "paragraphs": [
@@ -217,7 +217,7 @@
       },
       {
         "title": "Hai anh em góc vườn",
-        "art": "assets/art-gemini/cay-khare-p20.png",
+        "art": "assets/art-gemini/cay-khare-p20.jpg",
         "artAlt": "Hoàng hôn, hai anh em cùng tưới cây khế, anh cuốc vun gốc, em gáo tưới nước, mẹ già ngồi ghế tre cười, cây khế lại đơm hoa khế trắng li ti",
         "caption": "Ngọt từ miếng khế — mà ngọt nhất là mình cùng trồng.",
         "paragraphs": [

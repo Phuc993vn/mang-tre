@@ -1,0 +1,306 @@
+{
+  "slug": "thanh-giong",
+  "title": "Thánh Gióng",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Thánh Gióng",
+    "detail": "Truyện cổ anh hùng của dân gian Việt Nam. Bản Leoz-Studio kể giặc thành “gió bão phương Bắc” cho dịu, giữ trọn nút: cậu bé ba tuổi lên tiếng, vươn vai thành tráng sĩ, đuổi giặc, bay về trời.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/thanh-giong-cover.jpg",
+  "coverAlt": "Tráng sĩ Gióng khỏe khoắn trên ngựa sắt phi giữa cánh đồng, roi sắt vung, lửa vàng phun từ miệng ngựa, cờ lau bay, trời cầu vồng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Ở làng Phù Đổng, bà mẹ ướm chân vào vết chân lạ mà thụ thai, sinh ra cậu bé Gióng. Ba năm cậu nằm một chỗ, không nói không cười.",
+      "Nước có giặc Ân từ phương Bắc sang, vua sai sứ giả đi tìm người tài. Nghe tin, cậu bé ba tuổi bỗng lên tiếng đòi gặp sứ giả, xin ngựa sắt, roi sắt, áo giáp sắt, và bảo mẹ lo cơm cho cậu ăn.",
+      "Cậu mỗi bữa hết bảy nong cơm, ba nong cà, vươn vai thành tráng sĩ vạm vỡ. Khi giặc tới chân núi Trâu, Gióng cưỡi ngựa sắt xông ra, phun lửa đuổi giặc. Giặc tan, Gióng cởi giáp sắt bay về trời.",
+      "Vua nhớ công, phong là Phù Đổng Thiên Vương, lập đền thờ. Nơi ngựa hụp chân thành làng, nước dâng thành hồ; nơi đóng quân thành suối; roi sắt gãy cắm xuống đất mọc thành rừng tre.",
+      "Bản Leoz đổi giặc Ân thành “gió bão phương Bắc” cho dịu với bé nhỏ, các nút còn lại giữ nguyên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Vươn vai",
+    "sections": [
+      {
+        "title": "Vết chân trên luống cày",
+        "art": "assets/art-gemini/thanh-giong-p01.png",
+        "artAlt": "Luống cày ướt bên bờ ruộng in một vết chân lạ to hơn chân người thường, cỏ mọc quanh, sương sớm",
+        "caption": "Vết chân to hơn chân người — ai để lại?",
+        "paragraphs": [
+          "Chuyện bắt đầu từ một vết chân. Nó nằm trên luống cày bờ ruộng làng Phù Đổng, to hơn chân người thường một chút.",
+          "Cỏ mọc quanh vết chân như muốn giấu nó đi. Mà giấu làm sao được — vết chân đang đợi một người đến nhìn."
+        ]
+      },
+      {
+        "title": "Bà mẹ hiền",
+        "art": "assets/art-gemini/thanh-giong-p02.png",
+        "artAlt": "Người phụ nữ nông dân khỏe mạnh gánh gạo đi qua bờ ruộng, thấy vết chân lạ, ghé xuống ngắm, chân đặt hờ bên cạnh",
+        "caption": "Bà mẹ gánh gạo ghé nhìn.",
+        "paragraphs": [
+          "Người đến là một bà mẹ gánh gạo về làng. Bà thấy vết chân, ngồi xuống ngắm rất lâu.",
+          "Bà thầm nghĩ: to thế nhỉ. Rồi bà đặt bàn chân hờ lên thử — vừa muốn so, vừa sợ làm hỏng vết chân đẹp."
+        ]
+      },
+      {
+        "title": "Cậu bé nằm im",
+        "art": "assets/art-gemini/thanh-giong-p03.png",
+        "artAlt": "Trong nhà tranh, cậu bé ba tuổi đẹp đẻ nằm im trên giường tre, mắt mở to nhìn trần nhà, bên ngoài trẻ làng chạy cười đùa",
+        "paragraphs": [
+          "Từ hôm ấy, bà mẹ có thai. Chín mười tháng, sinh ra cậu bé kháu khỉnh, đặt tên Gióng.",
+          "Khác thường ở chỗ: ba năm trời, Gióng nằm một chỗ. Không nói, không cười. Chỉ đôi mắt là sáng dài dài, nhìn đâu nghe đấy."
+        ],
+        "caption": "Ba năm — nằm im mà nghe hết."
+      },
+      {
+        "title": "Làng xóm bàn tán",
+        "art": "assets/art-gemini/thanh-giong-p04.png",
+        "artAlt": "Bà con hàng xóm ngồi trước nhà tranh nhìn vào cậu bé nằm im, kẻ thì thương kẻ thì lắc đầu, khói bếp chiều",
+        "caption": "Thương thì thương — mà lạ thì thật lạ.",
+        "paragraphs": [
+          "Làng xóm bàn tán đủ kiểu. Kẻ bảo cậu bé bị bệnh, kẻ bảo cậu lười từ trong trứng.",
+          "Bà mẹ không buồn. Bà tắm cho con, làm ruộng về vẫn thủ thỉ kể chuyện cho con nghe, như con đang nghe vậy."
+        ]
+      },
+      {
+        "title": "Tin dữ từ phương Bắc",
+        "art": "assets/art-gemini/thanh-giong-p05.png",
+        "artAlt": "Trời phương Bắc tối sầm như mực đổ, mây bão cuồn cuộn kéo về phía làng, cờ hiệu rung, dân làng ngước nhìn lo sợ",
+        "caption": "Gió bão phương Bắc kéo về.",
+        "paragraphs": [
+          "Một hôm, trời phương Bắc sẫm lại. Mây bão cuồn cuộn, ào ào kéo về phía làng như một đạo quân đen.",
+          "Người ta gọi đó là “gió bão phương Bắc” — thứ gió đến đâu, đồng ruộng rát rang, nhà cửa run rinh."
+        ]
+      },
+      {
+        "title": "Sứ giả đi tìm người tài",
+        "art": "assets/art-gemini/thanh-giong-p06.png",
+        "artAlt": "Người sứ giả cưỡi ngựa mang cờ vua chạy qua các làng đọc bảng hiệu, dân chúng vây nghe, mặt lo",
+        "caption": "“Ai tài — ra giúp nước!”",
+        "paragraphs": [
+          "Vua sai sứ giả đi khắp nơi, hiệu rằng: ai có tài, ra giúp nước đẩy lui cơn bão.",
+          "Sứ giả qua làng này, làng nọ, đọc bảng hiệu đến khô cả miệng. Chưa ai bước ra."
+        ]
+      },
+      {
+        "title": "Tiếng nói đầu đời",
+        "art": "assets/art-gemini/thanh-giong-p07.png",
+        "artAlt": "Cậu bé ba tuổi bỗng ngồi bật dậy trên giường nói rành rọt, bà mẹ giật mình quay lại, nắng cửa rót vào",
+        "caption": "“Mẹ ơi, mời sứ giả vào con nói chuyện.”",
+        "paragraphs": [
+          "Nghe tiếng rao ngoài ngõ, cậu bé ba tuổi bỗng bật dậy — lần đầu tiên — và nói. Rành rọt, tròn vành:",
+          "“Mẹ ơi, mời sứ giả vào đây. Con muốn nói chuyện.”",
+          "Bà mẹ giật mình đánh rơi cái nong. Ba năm im lặng, giờ mở lời là một câu như thế."
+        ]
+      },
+      {
+        "title": "Yêu cầu lạ",
+        "art": "assets/art-gemini/thanh-giong-p08.png",
+        "artAlt": "Sứ giả quỳ bên giường nghe cậu bé yêu cầu, bà mẹ đứng cạnh vỡ lẽ, ngoài ngõ ngựa sứ giả phun khói",
+        "caption": "Ngựa sắt, roi sắt, áo giáp sắt.",
+        "paragraphs": [
+          "Gióng nói với sứ giả: “Xin vua cho tôi một con ngựa sắt, một cây roi sắt, một tấm áo giáp sắt.”",
+          "“Còn mẹ con… xin cơm gạo thật nhiều. Cho tôi ăn đã.” Sứ giả gật lia lịa, tung tăng về tâu."
+        ]
+      },
+      {
+        "title": "Ăn như bão",
+        "art": "assets/art-gemini/thanh-giong-p09.png",
+        "artAlt": "Cậu bé ngồi ăn vù từ bảy nong cơm to xếp chồng cạnh, làng xóm xúm lại nấu thêm, nồi cơm khói nghi ngút, mặt cậu vui",
+        "caption": "Bảy nong cơm — ba nong cà!",
+        "paragraphs": [
+          "Từ hôm ấy, Gióng ăn. Bảy nong cơm một bữa, ba nong cà. Càng ăn, mắt càng sáng.",
+          "Làng xóm xúm nhau gạo, nấu cơm. Ai cũng cười: “Ăn đi con, ăn cho khỏe, làng còn chờ con!”"
+        ]
+      },
+      {
+        "title": "Vươn vai lần một",
+        "art": "assets/art-gemini/thanh-giong-p10.png",
+        "artAlt": "Cậu bé đứng dậy vươn vai, thân hình bật cao dần phá qua khung cửa, mái nhà tranh văng trong bụi vàng, dân làng ngước nhìn trầm trồ",
+        "caption": "Một cú vươn vai — cao tới mái nhà.",
+        "paragraphs": [
+          "Ngày bão tới nơi, Gióng đứng dậy vươn vai. Vươn vai!",
+          "Thân cậu bứt lên như tre trưởng giật. Trần nhà văng, mái tranh hất lên bầu trời. Dân làng ngửa cổ nhìn, đứng hình."
+        ]
+      },
+      {
+        "title": "Tráng sĩ",
+        "art": "assets/art-gemini/thanh-giong-p11.png",
+        "artAlt": "Tráng sĩ Gióng vạm vỡ đứng giữa sân, mặc áo giáp sắt loáng, tay cầm roi sắt, ngựa sắt đen bóng phun khói cạnh bên, nắng vàng rực",
+        "caption": "Ba năm nằm — một ngày vươn.",
+        "paragraphs": [
+          "Trước mặt mọi người: một tráng sĩ vạm vỡ, áo giáp sắt loáng gió, cây roi sắt nặng trịch.",
+          "Con ngựa sắt đen bóng đứng cạnh, mũi phun khói hồng. Vươn vai — ba năm nằm, một ngày vươn."
+        ]
+      },
+      {
+        "title": "Phi ra chân núi",
+        "art": "assets/art-gemini/thanh-giong-p12.png",
+        "artAlt": "Gióng cưỡi ngựa sắt phi như chớp qua cánh đồng, móng ngựa lửa đỏ để vệt sáng, cờ lau phía sau bay như cánh",
+        "caption": "Móng ngựa tóe lửa trên đồng.",
+        "paragraphs": [
+          "Nghe tin gió bão tới chân núi Trâu, Gióng phóng ngựa ra.",
+          "Ngựa sắt phi như chớp. Móng làm sao tóe lửa, để lại vệt sáng suốt cánh đồng. Cỏ hai bên cúi chào rào rào."
+        ]
+      },
+      {
+        "title": "Gặp bão",
+        "art": "assets/art-gemini/thanh-giong-p13.png",
+        "artAlt": "Chân núi Trâu, đám mây bão đen đặc ùn ùn cuộn, cờ đen rung lên, ngựa sắt Gióng dựng đứng trước đám mây, chưa vung roi",
+        "caption": "Bão ùn ùn — ngựa đứng ngay ngắn.",
+        "paragraphs": [
+          "Chân núi Trâu, đám bão đen đặc ùn ùn, muốn nuốt cả góc trời.",
+          "Ngựa sắt dựng đứng, khói mũi phụt ra từng cụm. Gióng ngồi trên yên, im như đá. Ai gan hơn — lần này cũng thế."
+        ]
+      },
+      {
+        "title": "Roi sắt vung",
+        "art": "assets/art-gemini/thanh-giong-p14.png",
+        "artAlt": "Gióng vung roi sắt toá đốm sáng, ngựa sắt phun lửa vàng dài quét ngang đám mây bão, mây đen rùng rùng tả tía",
+        "caption": "Vung một roi — lửa quét ngang trời.",
+        "paragraphs": [
+          "Gióng vung roi. Ngựa sắt há miệng phun lửa vàng, dài như một dải nắng cháy, quét ngang đám mây.",
+          "Mây bão rùng rùng, tả tía từng mảng. Tiếng gió gào biến thành tiếng gió... chạy."
+        ]
+      },
+      {
+        "title": "Bão tan",
+        "art": "assets/art-gemini/thanh-giong-p15.png",
+        "artAlt": "Đám mây bão đen lùi dần về phương Bắc nhỏ lại thành vệt, trời quang xanh trở lại, đồng lúa xanh tươi, dân làng reo từ xa",
+        "caption": "Gió bào trở thành gió bò về Bắc!",
+        "paragraphs": [
+          "Đám bão lùi dần, lùi dần, cuộn về phương Bắc nhỏ như vệt mực nhòe.",
+          "Trời quang xanh trở lại. Lúa dưới đồng ngẩng lên. Gió bào trở thành gió bò về Bắc."
+        ]
+      },
+      {
+        "title": "Roi cắm thành rừng tre",
+        "art": "assets/art-gemini/thanh-giong-p16.png",
+        "artAlt": "Cây roi sắt gãy rơi cắm xuống đất bãi, chỗ cắm mọc lên cụm tre non xanh rì, lá tre vàng óng như lụa",
+        "caption": "Roi sắt gãy — mọc thành tre.",
+        "paragraphs": [
+          "Đuổi bão tới nơi, roi sắt gãy đôi, rơi cắm xuống bãi đất.",
+          "Ngay chỗ roi cắm, mọc lên một rừng tre non. Lá tre vàng óng như lụa — người bảo đó là lửa roi còn ám lại."
+        ]
+      },
+      {
+        "title": "Bay về trời",
+        "art": "assets/art-gemini/thanh-giong-p17.png",
+        "artAlt": "Gióng cởi giáp sắt đặt trên tảng đá, cưỡi ngựa sắt từ từ bay lên bầu trời xanh, dân làng dưới đất quỳ lạy vẫy theo",
+        "caption": "Việc đã xong — về trời.",
+        "paragraphs": [
+          "Việc đã xong. Gióng cởi giáp sắt lại trên tảng đá, khoan thai lên ngựa.",
+          "Ngựa sắt từng bước... bay lên. Cao dần, cao dần, vào mãi trong mây trắng. Dân làng dưới đất quỳ lạy, nước mắt ngân ngấn."
+        ]
+      },
+      {
+        "title": "Dấu chân ngựa",
+        "art": "assets/art-gemini/thanh-giong-p18.png",
+        "artAlt": "Các hố lớn hình móng ngựa đầy nước trong thành hồ loáng nước mây trời, tre đen mọc quanh bờ, trẻ chăn trâu chơi bờ hồ",
+        "caption": "Nơi ngựa hụp chân — thành hồ.",
+        "paragraphs": [
+          "Nơi ngựa sắt hụp chân, đất sập thành hố lớn. Mưa xuống, nước đầy — thành những cái hồ loáng nước mây trời.",
+          "Nơi Gióng đóng quân, nước chảy thành suối. Người đời sau đi qua, kể lại cho nhau nghe."
+        ]
+      },
+      {
+        "title": "Đền Phù Đổng",
+        "art": "assets/art-gemini/thanh-giong-p19.png",
+        "artAlt": "Ngôi đền gỗ cổ kính mái cong giữa rặng tre vàng, khói hương, dân làng đội lễ tiến vào trong ngày hội, cờ lau rợp trời",
+        "caption": "Làng lập đền — nhớ ơn người vươn vai.",
+        "paragraphs": [
+          "Vua phong Gióng là Phù Đổng Thiên Vương. Làng lập đền ngay chính giữa quê nhà.",
+          "Mùa nào cũng vậy, khói hương nghi ngút. Trẻ con trong làng thuộc làu chuyện cậu bé ba năm nằm im."
+        ]
+      },
+      {
+        "title": "Măng tre năm sau",
+        "art": "assets/art-gemini/thanh-giong-p20.png",
+        "artAlt": "Sáng xuân rừng tre Đống Đa măng non vươn mạnh mẽ, vỏ măng vàng óng như giáp sắt, trẻ em chạy chơi dưới tre, nắng mới",
+        "caption": "Vươn vai — như măng tre vươn mình.",
+        "paragraphs": [
+          "Mỗi xuân về, rừng tre lại ra măng. Măng non vươn mình nhanh thế — như một cú vươn vai.",
+          "Trẻ trong làng chạy dưới tre, ai cũng thử vươn vai cho cao lên chút xíu.",
+          "Vươn vai, để mai này lớn mà che cho làng — như thuở Gióng xưa."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "beat": "Nguồn gốc Gióng",
+      "kind": "giữ",
+      "orig": "Bà mẹ ướm chân vết chân lạ mà sinh Gióng",
+      "pt": "Giữ nguyên, vết chân làm vật mồi mở truyện",
+      "note": "Mở đầu kỳ ảo đúng chất truyền thuyết."
+    },
+    {
+      "beat": "Ba năm không nói",
+      "kind": "giữ",
+      "orig": "Gióng nằm một chỗ, không nói không cười",
+      "pt": "Giữ + chi tiết đôi mắt sáng nghe chuyện mẹ kể",
+      "note": "Làm nền cho câu nói đầu tiên gây sốc."
+    },
+    {
+      "beat": "Giặc Ân",
+      "kind": "đổi nhẹ",
+      "orig": "Quân Ân từ phương Bắc sang đánh",
+      "pt": "“Gió bão phương Bắc” — mây đen ùn ùn",
+      "note": "Không chiến trường máu me; đuổi bão cho làng yên."
+    },
+    {
+      "beat": "Yêu cầu vũ khí",
+      "kind": "giữ",
+      "orig": "Ngựa sắt, roi sắt, áo giáp sắt + cơm",
+      "pt": "Giữ nguyên từng món",
+      "note": "Chi tiết truyền thuyết đặc trưng, không đổi."
+    },
+    {
+      "beat": "Ăn và vươn vai",
+      "kind": "giữ",
+      "orig": "Bảy nong cơm ba nong cà, vươn vai thành tráng sĩ",
+      "pt": "Giữ + điệp khúc “vươn vai” xuyên suốt",
+      "note": "Nút hay nhất truyện — giữ nguyên nhịp."
+    },
+    {
+      "beat": "Phun lửa đuổi giặc",
+      "kind": "giữ",
+      "orig": "Ngựa sắt phun lửa, Gióng vung roi đánh tan giặc",
+      "pt": "Giữ hình ảnh lửa vàng quét mây bão",
+      "note": "Hành động bằng hình ảnh, không sát thương."
+    },
+    {
+      "beat": "Bay về trời",
+      "kind": "giữ",
+      "orig": "Gióng cởi giáp bay về trời",
+      "pt": "Giữ nguyên, thêm nước mắt ngân ngấn dân làng",
+      "note": "Kết mở của truyền thuyết — giữ nguyên chất."
+    },
+    {
+      "beat": "Dấu tích",
+      "kind": "giữ",
+      "orig": "Hồ, suối, rừng tre Đống Đa",
+      "pt": "Giữ + kết bằng măng non vươn mình",
+      "note": "Hạt giống: vươn vai để mai sau che làng."
+    }
+  ],
+  "seedSentence": "Vươn vai, để mai này lớn mà che cho làng.",
+  "glossary": [
+    {
+      "term": "nong",
+      "note": "khay đan bằng tre rộng và nông, để đựng lúa gạo"
+    },
+    {
+      "term": "tráng sĩ",
+      "note": "chàng trai khỏe mạnh, dũng cảm giúp dân giúp nước"
+    },
+    {
+      "term": "thiên vương",
+      "note": "danh hiệu cao quý vua phong cho người có công lớn"
+    }
+  ]
+}

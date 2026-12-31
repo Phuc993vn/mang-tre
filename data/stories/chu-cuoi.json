@@ -1,0 +1,247 @@
+{
+  "slug": "chu-cuoi",
+  "title": "Chú Cuội Gốc Cây Đa",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Chú Cuội ngồi gốc cây đa",
+    "detail": "Truyện cổ Trung Thu quen thuộc của dân gian Việt Nam. Bản Leoz-Studio giữ nút chính: cây thuốc quý, sự vô ý, và chuyến bay lên trăng.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/chu-cuoi-cover.jpg",
+  "coverAlt": "Trăng tròn vàng rực trên trời đêm, chú bé Cuội áo nâu ngồi trên gốc cây đa bay lơ lửng giữa những đám mây bạc, tay ôm chặt gốc, mặt ngạc nhiên vui",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Chú Cuội là cậu bé chăn trâu hiền lành. Một hôm Cuội cứu một chú cọp con khỏi cạm bẫy, cọp mẹ mang tặng Cuội một cây thuốc quý: nước ngâm rễ chữa được người gần chết, nhưng tuyệt đối không được đổ bẩn nước ở gốc cây.",
+      "Cuội trồng cây trước cửa, chữa được nhiều người trong làng, được mọi người thương.",
+      "Một hôm vợ Cuội đổ bẩn nước ngay gốc cây. Cây tự bật gốc, bay lên trời. Cuội vội ôm lấy gốc cây, bị kéo bay theo lên tận cung trăng, ngồi đó mãi mãi.",
+      "Hằng năm Tết Trung Thu trăng tròn, nhìn kỹ sẽ thấy bóng cây đa và chú Cuội ngồi dưới gốc."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Trăng tròn lại",
+    "sections": [
+      {
+        "title": "Trăng tròn tháng Tám",
+        "art": "assets/art-gemini/chu-cuoi-p01.png",
+        "artAlt": "Trăng tròn vàng rực to giữa trời đêm trong, vài đám mây mảnh bay qua, dưới là nóc làng nhỏ tối, trẻ em bắt chấu ven sân ngước nhìn",
+        "caption": "Trăng tròn thế, soi cả sân nhà.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một đêm trăng. Trăng tháng Tám, tròn và vàng như chiếc nón úp ngược.",
+          "Trẻ trong làng ngước nhìn mãi. Có bạn bỗng chỉ tay: “Kìa! Trong trăng có bóng cây với người ngồi!”",
+          "Trăng tròn lại hiện ra — chuyện xưa kể thế."
+        ]
+      },
+      {
+        "title": "Chú bé chăn trâu",
+        "art": "assets/art-gemini/chu-cuoi-p02.png",
+        "artAlt": "Chú bé Cuội tóc để chỏm áo nâu ngồi trên lưng trâu bên bờ sông xanh, sáo tre cắm bên hông, mặt tròn hiền cười toe",
+        "caption": "Cuội tên Cuội, hiền nhất bọn chăn trâu.",
+        "paragraphs": [
+          "Ngày xưa, có cậu bé tên Cuội. Tóc để chỏm, mặt tròn như bánh dày.",
+          "Cuội chăn trâu ven sông. Bạn nào bị ho cụt, ai ngã xước chân — Cuội đều chạy tới đỡ trước tiên."
+        ]
+      },
+      {
+        "title": "Tiếng kêu trong bụi",
+        "art": "assets/art-gemini/chu-cuoi-p03.png",
+        "artAlt": "Bụi tre ven đồi rung mạnh, chú cọp con vàng vằn bị kẹt trong bẫy dây, mắt tròn sợ, Cuội đang chăn trâu nghe tiếng chạy lại",
+        "caption": "Rụt rịt… có ai kêu cứu!",
+        "paragraphs": [
+          "Một hôm chăn trâu, Cuội nghe tiếng rụt rịt trong bụi tre.",
+          "Gần lại xem: một chú cọp con bị kẹt bẫy dây, chân giãy giụa, mắt sợ tái."
+        ]
+      },
+      {
+        "title": "Gỡ bẫy",
+        "art": "assets/art-gemini/chu-cuoi-p04.png",
+        "artAlt": "Cuội cẩn thận thả lỏng dây bẫy bằng hai bàn tay bé, chú cọp con đứng cạnh run run, trâu đứng xa nhìn",
+        "caption": "Tay bé mà bạo gan ghê.",
+        "paragraphs": [
+          "Cuội không sợ. Cậu ngồi xuống, cởi dây bẫy từng vòng một, nhẹ như gỡ tóc rối.",
+          "Chú cọp con được thả, lùi hai bước, nhìn Cuội rất lâu rồi chạy vào rừng."
+        ]
+      },
+      {
+        "title": "Mẹ cọp trở lại",
+        "art": "assets/art-gemini/chu-cuoi-p05.png",
+        "artAlt": "Cọp mẹ to lông vàng vằn hiện từ rừng ra, miệng ngậm chậu cây nhỏ có hoa đỏ, đặt xuống trước mặt Cuội, mắt hiền",
+        "caption": "Cọp mẹ mang tặng một cây lạ.",
+        "paragraphs": [
+          "Chiều hôm ấy, cọp mẹ từ rừng bước ra. Cuội đứng hình. Nhưng cọp chỉ đặt xuống một cây nhỏ có hoa đỏ.",
+          "Cọp không nói gì, cúi đầu chào, rồi dẫn cọp con đi. Vầng nắng chiếu lông cọp vàng rực."
+        ]
+      },
+      {
+        "title": "Cây thuốc quý",
+        "art": "assets/art-gemini/chu-cuoi-p06.png",
+        "artAlt": "Đêm đó trong mơ, một bà tiên tóc bạc hiện lên chỉ vào chậu cây hoa đỏ, xung quanh tỏa ánh sáng dịu",
+        "caption": "“Rễ ngâm nước — cứu người gần chết.”",
+        "paragraphs": [
+          "Đêm ấy Cuội nằm mơ. Trong mơ, bà cụ tóc bạc chỉ cây hoa đỏ: “Đây là cây thuốc quý. Rễ ngâm nước, cứu được người gần kề chết.”",
+          "“Nhớ một điều: đừng bao giờ đổ nước bẩn xuống gốc. Cây giận là bay đi đó.”",
+          "Nói xong bà cụ tan vào sương. Sáng ra, Cuội thấy cây hoa đỏ trên bàn vẫn còn thơm."
+        ]
+      },
+      {
+        "title": "Trồng cây trước cửa",
+        "art": "assets/art-gemini/chu-cuoi-p07.png",
+        "artAlt": "Cuội đào hố trồng cây hoa đỏ trước cửa nhà tranh, tưới nước sạch từ gáo dừa, hàng xóm trẻ con vây xem",
+        "caption": "Trồng trước cửa, ai cũng thấy.",
+        "paragraphs": [
+          "Cuội trồng cây trước cửa, nơi sáng nhất. Tưới nước sạch mỗi sớm.",
+          "Cây lớn nhanh, hoa đỏ nở rực như đốm lửa nhỏ giữa sân."
+        ]
+      },
+      {
+        "title": "Lần cứu người đầu tiên",
+        "art": "assets/art-gemini/chu-cuoi-p08.png",
+        "artAlt": "Cuội múc chén nước ngâm rễ cây cho ông lão hàng xóm đang yếu nằm trên giường, bà con đứng quanh lo lắng, hơi thuốc thơm bay nhẹ",
+        "caption": "Một chén nước — ông cụ ngồi dậy.",
+        "paragraphs": [
+          "Tháng sau, ông lão hàng xóm bệnh nặng, người ta đã xin dọn nhà.",
+          "Cuội múc chén nước ngâm rễ cho ông uống. Chưa hết tuần hương, ông ngồi dậy đòi ăn cháo."
+        ]
+      },
+      {
+        "title": "Tin lan khắp làng",
+        "art": "assets/art-gemini/chu-cuoi-p09.png",
+        "artAlt": "Dòng người từ các xóm kéo đến nhà Cuội, người ốm được cáng tới, Cuội bận rộn múc nước thuốc tận tình, cây hoa đỏ sáng rực",
+        "caption": "Cửa nhà Cuội đông như hội.",
+        "paragraphs": [
+          "Tin lan nhanh. Người gần xóm, xóm xa, ai bệnh nặng cũng nhờ Cuội.",
+          "Cuội ai tới cũng giúp, chén nước nào cũng đầy ắp lòng tốt. Cây hoa đỏ càng ngày càng đỏ."
+        ]
+      },
+      {
+        "title": "Người bạn đời",
+        "art": "assets/art-gemini/chu-cuoi-p10.png",
+        "artAlt": "Cô gái làng áo yếm hồng gánh nước giúp Cuội tưới cây, hai người cười với nhau dưới tán cây hoa đỏ, gà chạy quanh sân",
+        "caption": "Cùng nhau giữ cây — cùng nhau giữ làng.",
+        "paragraphs": [
+          "Cô gái làng thấy Cuội tử tế, về ở cùng Cuội, cùng giữ cây thuốc.",
+          "Chồng tưới, vợ gánh nước. Cái sân nhỏ lúc nào cũng thơm mùi rễ ngâm."
+        ]
+      },
+      {
+        "title": "Buổi chiều vội vàng",
+        "art": "assets/art-gemini/chu-cuoi-p11.png",
+        "artAlt": "Cô vợ hấp tấp xách thùng nước bẩn vừa giặt quần áo đi ngang gốc cây, vài giọt bắn xuống gốc, mắt cô không để ý vì đang vội nhìn bếp lửa",
+        "caption": "Vội quá — ai mà hay đâu.",
+        "paragraphs": [
+          "Một buổi chiều, vợ Cuội giặt quần áo xong, xách thùng nước bẩn đi đổ.",
+          "Vừa vội canh nồi cơm, cô chẳng để ý, mấy giọt bẩn vãi ngay xuống gốc cây thuốc."
+        ]
+      },
+      {
+        "title": "Cây rung lên",
+        "art": "assets/art-gemini/chu-cuoi-p12.png",
+        "artAlt": "Cây hoa đỏ rung mạnh từng đợt, hoa lá rung rinh, đất quanh gốc nứt nhẹ nhô lên, cô vợ thảng thốt buông thùng nước",
+        "caption": "Sân đất nứt nhẹ — cây đang giận.",
+        "paragraphs": [
+          "Bỗng cây rung lên từng đợt. Hoa rụng lác đác. Mặt đất quanh gốc nứt nhẹ.",
+          "Vợ Cuội đứng thảng thốt. Lần đầu tiên cô thấy cây... giận."
+        ]
+      },
+      {
+        "title": "Cây bật gốc",
+        "art": "assets/art-gemini/chu-cuoi-p13.png",
+        "artAlt": "Cây hoa đỏ lún bật cả cội gốc khỏi mặt đất, lơ lửng lên không trung, đất đá rơi lả tả, gió mạnh thổi tung mái tóc cô vợ",
+        "caption": "Bụp! Cả cội cây nhổ khỏi sân.",
+        "paragraphs": [
+          "Chưa kịp chạy gọi Cuội — bụp! Cả cội cây nhổ bật khỏi mặt đất.",
+          "Cây lơ lửng, rễ còn dính đất rơi lả tả. Rồi nó từ từ... nhích lên trời."
+        ]
+      },
+      {
+        "title": "Cuội ôm gốc",
+        "art": "assets/art-gemini/chu-cuoi-p14.png",
+        "artAlt": "Cuội từ ruộng chạy vụt về, nhảy lên ôm chặt gốc cây đang bay lên, chân đung đưa khỏi mặt đất, cô vợ níu tay áo hụt dưới",
+        "caption": "“Khoan đã! Cây của làng mà!”",
+        "paragraphs": [
+          "Cuội từ ruộng chạy về thấy thế, nhảy vọt lên ôm lấy gốc cây.",
+          "“Khoan đã! Cây cứu người ta mà!” — Nhưng cây không nghe. Nó cứ bay lên, kéo cả Cuội theo."
+        ]
+      },
+      {
+        "title": "Bay qua nóc làng",
+        "art": "assets/art-gemini/chu-cuoi-p15.png",
+        "artAlt": "Cây đa mang Cuội bay qua nóc nhà làng, trẻ con vẫy tay, chó sủa, Cuội nhìn xuống vẫy lại, gió cuốn khăn",
+        "caption": "Cả làng ngước nhìn — vẫy bạn.",
+        "paragraphs": [
+          "Cây bay qua nóc làng. Trẻ con dưới sân ngước lên vẫy tay. Chó chạy theo sủa vang.",
+          "Cuội nhìn xuống, cũng vẫy lại thật to. Gió cuốn tiếng cười của cậu đi thật xa."
+        ]
+      },
+      {
+        "title": "Đến nơi trăng sáng",
+        "art": "assets/art-gemini/chu-cuoi-p16.png",
+        "artAlt": "Cây đa hạ xuống mặt trăng như cát bạc, Cuội ngồi thất thần trên gốc cây, xung quanh là bầu trời đầy sao, Trái Đất xanh nhỏ xa xôi",
+        "caption": "Chân mây trắng — đất là một chấm xanh.",
+        "paragraphs": [
+          "Cây bay mãi, bay mãi, rồi hạ xuống một chốn sáng ngời. Mặt trăng như cát bạc mát.",
+          "Cuội ngoảnh xuống: đất là một chấm xanh bé xíu. Nhà, làng, sân — tất cả ở tít dưới đó."
+        ]
+      },
+      {
+        "title": "Bạn mới trên trăng",
+        "art": "assets/art-gemini/chu-cuoi-p17.png",
+        "artAlt": "Trên trăng, chú thỏ ngọc trắng như bông đang giã thuốc trong cối đá cạnh khóm hoa quỳnh, Cuội ngồi gốc đa nhìn lạ lẫm, thỏ ngó lên chào",
+        "caption": "Chỗ này có cả chú thỏ giã thuốc!",
+        "paragraphs": [
+          "Hoá ra chỗ trăng không vắng. Có chú thỏ trắng như bông đang giã thuốc bên cối đá.",
+          "Thỏ ngước lên chào: “Cháu mới tới à? Ngồi gốc đa đi, mát lắm.”"
+        ]
+      },
+      {
+        "title": "Chiều trên mặt trăng",
+        "art": "assets/art-gemini/chu-cuoi-p18.png",
+        "artAlt": "Cuội nằm ngửa trên gốc cây đa giữa cánh đồng trăng bạc, tay gối đầu, nhìn Trái Đất xanh chậm chậm xoay, mắt nhớ nhà",
+        "caption": "Từ trăng nhìn xuống — nhớ cái sân nhỏ.",
+        "paragraphs": [
+          "Ngày tháng trên trăng chảy thật chậm. Cuội nằm gốc đa, nhìn chấm xanh xa xăm.",
+          "Cậu nhớ tiếng gà sân nhà, nhớ mùi rễ thuốc thơm. Nhất là những buổi trăng tròn — vì tròn quá, lại thấy rõ nhà."
+        ]
+      },
+      {
+        "title": "Đêm trăng ở làng",
+        "art": "assets/art-gemini/chu-cuoi-p19.png",
+        "artAlt": "Đêm Trung Thu ở làng, trẻ em rước đèn ông sao ngoài sân, một bé chỉ tay lên trăng tròn nơi có bóng cây đa và người ngồi nhỏ xíu",
+        "caption": "“Mẹ ơi, bạn Cuội ngồi đó!”",
+        "paragraphs": [
+          "Dưới làng, cứ Tết Trung Thu là trẻ rước đèn ra sân.",
+          "Bé nào tinh mắt chỉ lên: “Mẹ ơi! Bạn Cuội còn ngồi đó, cạnh gốc đa!”"
+        ]
+      },
+      {
+        "title": "Trăng tròn lại",
+        "art": "assets/art-gemini/chu-cuoi-p20.png",
+        "artAlt": "Trăng tròn sáng vằng vặc, bóng cây đa và chú Cuội ngồi gốc hiện rõ trong trăng, dưới là làng với đèn ông sao nhỏ sáng, nối nhau như cùng nhìn",
+        "caption": "Trăng tròn lại — bạn Cuội vẫn chờ.",
+        "paragraphs": [
+          "Từ đó, cứ trăng tròn lại, bóng Cuội bên gốc đa lại hiện rõ trong trăng.",
+          "Trẻ em ngước lên vẫy chào. Và nghe đâu, trên trăng, Cuội cũng vẫy lại.",
+          "Trăng tròn lại, chuyện hiền lành không bao giờ cũ — như cây đa trên trăng, cứ xanh mãi."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Cứu cọp con", "kind": "giữ", "orig": "Cuội cứu cọp con khỏi bẫy", "pt": "Giữ nguyên, thêm chi tiết gỡ dây như gỡ tóc rối", "note": "Thiện duyên mở đầu đúng bản cổ." },
+    { "beat": "Cây thuốc", "kind": "giữ", "orig": "Cọp mẹ tặng cây thuốc, ngâm rễ cứu người", "pt": "Giữ + giấc mơ bà cụ dặn lời", "note": "Lời dặn “đừng đổ nước bẩn” cần nói rõ để nút sau hợp lý." },
+    { "beat": "Người vợ", "kind": "đổi nhẹ", "orig": "Vợ Cuội đổ nước bẩn vì lười/vô ý", "pt": "Vợ hiền, chỉ vô ý vì vội canh cơm", "note": "Không ai xấu — chỉ một phút bất cẩn." },
+    { "beat": "Cây bay", "kind": "giữ", "orig": "Cây bật gốc bay lên trời, Cuội ôm theo", "pt": "Giữ nguyên + Cuội hô “cây của làng mà!”", "note": "Cuội ôm cây vì trách nhiệm, không vì tham." },
+    { "beat": "Thỏ ngọc", "kind": "thêm", "orig": "Không có trong bản Cuội", "pt": "Thêm chú thỏ ngọc giã thuốc làm bạn", "note": "Ghép hình tượng Trung Thu thân thiện với bé." },
+    { "beat": "Kết", "kind": "giữ", "orig": "Trông trăng thấy bóng Cuội gốc đa", "pt": "Giữ nguyên thành điệp khúc trăng tròn", "note": "Hạt giống: chuyện hiền lành không bao giờ cũ." }
+  ],
+  "seedSentence": "Trăng tròn lại — chuyện hiền lành không bao giờ cũ.",
+  "glossary": [
+    { "term": "chỏm", "note": "tóc trẻ con xưa để gọn một chùm trên đỉnh đầu" },
+    { "term": "cội cây", "note": "phần gốc và rễ cây, chỗ cây mọc lên" },
+    { "term": "Tết Trung Thu", "note": "tết trăng rằm tháng tám, trẻ rước đèn, phá cỗ" }
+  ]
+}
