@@ -1,3 +1,14 @@
 {
-  "stories": ["cay-tre-tram-dot", "chu-vit-xau-xi", "banh-chung-banh-giay", "nang-tien-oc", "rua-va-tho", "sua-tich-dua-hau", "coc-kien-troi", "con-rong-chau-tien", "gio-va-mat-troi"]
+  "stories": [
+    "cay-tre-tram-dot",
+    "chu-vit-xau-xi",
+    "banh-chung-banh-giay",
+    "nang-tien-oc",
+    "rua-va-tho",
+    "sua-tich-dua-hau",
+    "coc-kien-troi",
+    "con-rong-chau-tien",
+    "gio-va-mat-troi",
+    "kien-va-bo-cau"
+  ]
 }
