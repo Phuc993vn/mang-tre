@@ -34,7 +34,15 @@
           "Ngày xưa có chú Mai An Tiêm. Chú mồ côi từ bé, được vua Hùng mang về nuôi trong thành. Tóc đen buộc thấp, áo nâu vá nhẹ, học gì cũng thuộc.",
           "Giữa bãi cát trắng có một vệt xanh. Một quả tròn, sọc vằn hai màu.",
           "Quả nằm im như chiếc gối nhỏ của đảo. Đâu ra mà có nhỉ?"
-        ]
+        ],
+        "en": {
+          "caption": "A green streak in the white sand.",
+          "paragraphs": [
+            "Long ago there was a young man named Mai An Tiem. He was orphaned as a child and raised in King Hung's palace. Black hair tied low, a patched brown robe, and whatever he studied, he remembered.",
+            "In the middle of the white sand lay a streak of green. One round fruit, striped in two shades.",
+            "The fruit lay still, like a little pillow of the island. Where could it have come from?"
+          ]
+        }
       },
       {
         "title": "Chàng trai trong thành",
@@ -44,7 +52,14 @@
         "paragraphs": [
           "Chuyện bắt đầu từ Mai An Tiêm. Chàng trai ấy lớn lên trong thành của vua Hùng.",
           "Sách vở, kiếm cung, An Tiêm học gì cũng thuộc. Vua thương như con."
-        ]
+        ],
+        "en": {
+          "caption": "An Tiem studied well, in the city.",
+          "paragraphs": [
+            "The story begins with Mai An Tiem. He grew up in King Hung's citadel.",
+            "Books, sword and bow — anything An Tiem studied, he mastered. The king loved him like a son."
+          ]
+        }
       },
       {
         "title": "Câu trả lời thẳng",
@@ -54,7 +69,14 @@
         "paragraphs": [
           "Một hôm vua hỏi: “Con có của gì tự tay mình làm ra?”",
           "An Tiêm thưa: “Của người cho, chẳng bằng của mình làm.” Vua trầm ngâm. Mặt vua nghiêm dần."
-        ]
+        ],
+        "en": {
+          "caption": "“A gift... is never equal to what you make.”",
+          "paragraphs": [
+            "One day the king asked: “What have you made with your own hands?”",
+            "An Tiem answered: “What others give is never equal to what one makes oneself.” The king fell silent. His face grew stern."
+          ]
+        }
       },
       {
         "title": "Con thuyền ra đảo",
@@ -64,7 +86,14 @@
         "paragraphs": [
           "Vua bảo: “Vậy con ra đảo, tự làm lấy của mình.”",
           "Thuyền rời bến. Bờ biển thành nhỏ dần. Chỉ còn nước, và một hòn đảo xa."
-        ]
+        ],
+        "en": {
+          "caption": "The boat carried him far away.",
+          "paragraphs": [
+            "The king said: “Then go to the island, and make your own fortune.”",
+            "The boat left the shore. The city's coastline shrank away. Only water remained — and one far island."
+          ]
+        }
       },
       {
         "title": "Ngày đầu đảo hoang",
@@ -74,7 +103,14 @@
         "paragraphs": [
           "Đảo chỉ có cát, gió, và tiếng sóng. An Tiêm đào cát tìm nước ngọt.",
           "Ban đêm chàng nằm lều lá, nghe sóng dạo mãi ngoài xa. Mỏi thật đấy. Nhưng tay vẫn tiếp."
-        ]
+        ],
+        "en": {
+          "caption": "Digging sand, catching fish, building a hut.",
+          "paragraphs": [
+            "The island had only sand, wind, and the sound of waves. An Tiem dug the sand for fresh water.",
+            "At night he lay in a leaf hut, hearing the waves play far away. Tired, yes. But his hands kept going."
+          ]
+        }
       },
       {
         "title": "Chim trời cho hạt",
@@ -85,7 +121,15 @@
           "Sáng hôm ấy, một chú chim xanh đậu xuống. Cạch! Hạt đen rơi vào lòng bàn tay chàng.",
           "An Tiêm nhìn hạt. Hạt nhỏ bằng hạt đỗ, đen bóng. “Mình gieo em nhé.”",
           "Hạt đen, mầm xanh, đâu cũng thành vườn."
-        ]
+        ],
+        "en": {
+          "caption": "Click! A black seed dropped into his hand.",
+          "paragraphs": [
+            "That morning, a little bird landed nearby. Click! A black seed dropped into his palm.",
+            "An Tiem looked at the seed. Small as a bean, black and glossy. “I'll plant you, little one.”",
+            "Black seed, green sprout — anywhere can become a garden."
+          ]
+        }
       },
       {
         "title": "Gieo hạt xuống cát",
@@ -96,7 +140,15 @@
           "Chàng vạch cát thành luống. Hạt được đặt xuống, hôn hôn lớp cát mát.",
           "Hạt đen, mầm xanh, cát cũng thành vườn.",
           "Biết đâu nhỉ? Cát mà. Chàng cười một mình, tưới gáo nước cuối."
-        ]
+        ],
+        "en": {
+          "caption": "The sand turned into rows.",
+          "paragraphs": [
+            "He drew the sand into neat rows. The seed was laid down, kissed by cool sand.",
+            "Black seed, green sprout — even sand becomes a garden.",
+            "Who would think it? It's only sand. He smiled to himself and poured the last gourd of water."
+          ]
+        }
       },
       {
         "title": "Tưới gáo, chờ mầm",
@@ -106,7 +158,14 @@
         "paragraphs": [
           "Mỗi sáng một gáo nước. Rột rột, cát uống xong lại khô.",
           "An Tiêm làm hàng rào bằng cành cây. Gió tới, rào kêu lệch bốp. Vườn nhỏ nằm im sau rào."
-        ]
+        ],
+        "en": {
+          "caption": "The gourd tipped. Drip, drip.",
+          "paragraphs": [
+            "One gourd of water every morning. Drip, drip — the sand drank and dried again.",
+            "An Tiem built a fence of branches. When wind came, the fence creaked and knocked. The little garden slept safely behind it."
+          ]
+        }
       },
       {
         "title": "Mầm nhô, hoa vàng",
@@ -116,7 +175,14 @@
         "paragraphs": [
           "Rồi một sớm, mầm nhô lên. Xanh mướt, còn dính vỏ hạt.",
           "Dây bò dài thêm mỗi ngày. Hoa vàng nở rộ. Ong bay tới vo vo."
-        ]
+        ],
+        "en": {
+          "caption": "Every morning brought new sprouts.",
+          "paragraphs": [
+            "Then one morning, a sprout poked through. Glossy green, still wearing its seed shell.",
+            "The vines stretched a little more each day. Yellow flowers opened. Bees came buzzing."
+          ]
+        }
       },
       {
         "title": "Quả tròn lớn dần",
@@ -126,7 +192,14 @@
         "paragraphs": [
           "Sau hoa là quả. Quả nhỏ bằng nắm tay, rồi bằng cái nồi.",
           "Đêm nào An Tiêm cũng nằm cạnh vườn. Quả tròn soi bóng trăng."
-        ]
+        ],
+        "en": {
+          "caption": "The fruits grew round as little moons.",
+          "paragraphs": [
+            "After the flowers came fruit. Small as a fist at first, then as big as a pot.",
+            "Every night An Tiem lay beside the garden. The round fruit caught the moonlight."
+          ]
+        }
       },
       {
         "title": "Bộp bộp! Quả chín",
@@ -137,7 +210,15 @@
           "An Tiêm gõ thử. Bộp bộp! Tiếng đặc quá.",
           "Chàng bổ đôi. Ồ! Ruột đỏ như lụa, hạt đen li ti.",
           "Thử một miếng. Ngọt, mát, thấm vào cổ họng khô."
-        ]
+        ],
+        "en": {
+          "caption": "Knock knock — the fruit is ripe!",
+          "paragraphs": [
+            "An Tiem tapped it. Knock knock! A solid sound.",
+            "He split it in two. Oh! Flesh red as silk, with tiny black seeds.",
+            "He tried a bite. Sweet, cool, soaking into his dry throat."
+          ]
+        }
       },
       {
         "title": "Thuyền buôn ghé đảo",
@@ -148,7 +229,15 @@
           "Một thuyền buôn ghé xin nước ngọt. An Tiêm biếu thêm quả đỏ.",
           "Thương nhân cắn thử, mắt sáng cả lên. “Quả gì mà ngọt thế này?”",
           "“Dưa hấu. Dưa trồng bằng mồ hôi và nước mưa.”"
-        ]
+        ],
+        "en": {
+          "caption": "“Try this red fruit, sir.”",
+          "paragraphs": [
+            "A trading boat stopped to ask for fresh water. An Tiem added a red fruit as a gift.",
+            "The merchant took a bite and his eyes lit up. “What fruit is this, so sweet?”",
+            "“Watermelon. Grown with sweat and rainwater.”"
+          ]
+        }
       },
       {
         "title": "Quả dưa về kinh thành",
@@ -159,7 +248,15 @@
           "Thương nhân mang dưa về dâng vua. Vua nếm một miếng.",
           "Vua bỏ đũa xuống. “Vị này… quen quá.”",
           "Người ta thưa: quả dưa từ đảo của An Tiêm."
-        ]
+        ],
+        "en": {
+          "caption": "The king tasted one bite... and went still.",
+          "paragraphs": [
+            "The merchant brought watermelons back to the king. The king tasted one bite.",
+            "He set down his chopsticks. “This flavor... is so familiar.”",
+            "They told him: the fruit comes from An Tiem's island."
+          ]
+        }
       },
       {
         "title": "Vua đón An Tiêm",
@@ -169,7 +266,14 @@
         "paragraphs": [
           "Vua cho thuyền ra đảo ngay. “Nay con đã có của tự tay mình làm.”",
           "An Tiêm cúi đầu cảm ơn. Chàng xin phép mang theo… một túi hạt."
-        ]
+        ],
+        "en": {
+          "caption": "A great boat came to fetch him.",
+          "paragraphs": [
+            "The king sent a boat to the island at once. “Now you have treasure made by your own hands.”",
+            "An Tiem bowed in thanks. He asked to bring along... a small bag of seeds."
+          ]
+        }
       },
       {
         "title": "Gieo hạt khắp làng",
@@ -180,7 +284,15 @@
           "Về làng, An Tiêm mở túi hạt ra chia. Trẻ con xòe tay xếp hàng.",
           "Hạt đen, mầm xanh, lòng hóa thành vườn.",
           "Sớm nào cũng có giỏ gieo hạt rời cổng làng."
-        ]
+        ],
+        "en": {
+          "caption": "Seeds were shared with every house.",
+          "paragraphs": [
+            "Back in the village, An Tiem opened his bag of seeds and gave them away. Children lined up with open hands.",
+            "Black seed, green sprout — hearts turned into gardens.",
+            "Every morning, a seed basket left the village gate."
+          ]
+        }
       },
       {
         "title": "Đêm hè chia dưa",
@@ -191,24 +303,89 @@
           "Tối hè, chiếu trải giữa sân. Quả dưa bổ ra, đỏ rực.",
           "Trẻ con chờ từng miếng mát. Ngoài vườn, dây dưa đang leo tiếp hàng rào.",
           "Ai tự gieo hạt, người ấy có miếng ngọt."
-        ]
+        ],
+        "en": {
+          "caption": "The sweetest bite is the one you planted.",
+          "paragraphs": [
+            "On a summer evening, a mat was spread in the yard. A watermelon was cut open, glowing red.",
+            "Children waited for each cool, sweet slice. In the garden, the vines were already climbing the fence.",
+            "Whoever plants the seed gets the sweetest bite."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Lời An Tiêm đáp vua", "kind": "giữ", "orig": "“Được người cho chẳng bằng làm ra”", "pt": "“Của người cho, chẳng bằng của mình làm.”", "note": "Giữ nguyên nút cốt — câu nói định mệnh của nhân vật." },
-    { "beat": "Vua đày ra đảo", "kind": "đổi giọng kể", "orig": "Vua giận, đày An Tiêm ra đảo hoang như hình phạt", "pt": "Vua bảo “ra đảo tự làm lấy của mình” — nghe như một bài tập lớn", "note": "Bớt nặng nề cho phù hợp lứa tuổi; vẫn giữ hệ quả." },
-    { "beat": "Nguồn hạt giống", "kind": "giữ", "orig": "Chim bay đến nhả ra hột đen", "pt": "Chú chim xanh nhả hạt đen vào lòng bàn tay", "note": "Chim được mô tả cụ thể (xanh coban, ngực vàng) để tranh vẽ nhất quán." },
-    { "beat": "Chăm bón", "kind": "thêm", "orig": "Kể ngắn “chăm bón ngày đêm”", "pt": "Thêm cảnh tưới gáo, làm hàng rào, nằm cạnh vườn", "note": "Leoz-Studio cần nhịp cố gắng nhỏ lặp lại trước khi gặt." },
-    { "beat": "Tên quả dưa", "kind": "giữ", "orig": "Gọi là dưa hấu (tây qua)", "pt": "“Dưa hấu. Dưa trồng bằng mồ hôi và nước mưa.”", "note": "Bỏ tên gọi cũ “tây qua” để từ ngữ gần gũi với bé." },
-    { "beat": "Thuyền buôn", "kind": "giữ", "orig": "Thuyền buôn lấy nước, được biếu dưa, đem dâng vua", "pt": "Giữ nguyên vai trò cầu nối", "note": "Nhân vật vẽ vui tươi, mập mạp, đội nón lá cho dễ thương." },
-    { "beat": "Kết với vua", "kind": "giữ", "orig": "Vua đón về, khen, ban thưởng", "pt": "Vua đón về; An Tiêm xin mang theo túi hạt", "note": "Thưởng vật chất đổi thành thưởng hạt giống — khớp hạt giống kết." },
-    { "beat": "Cái kết", "kind": "thêm", "orig": "Dưa truyền khắp nơi", "pt": "Thêm cảnh chia hạt cho trẻ + đêm hè chia dưa", "note": "Khép bằng hình ảnh chia sẻ thay vì danh tiếng." }
+    {
+      "beat": "Lời An Tiêm đáp vua",
+      "kind": "giữ",
+      "orig": "“Được người cho chẳng bằng làm ra”",
+      "pt": "“Của người cho, chẳng bằng của mình làm.”",
+      "note": "Giữ nguyên nút cốt — câu nói định mệnh của nhân vật."
+    },
+    {
+      "beat": "Vua đày ra đảo",
+      "kind": "đổi giọng kể",
+      "orig": "Vua giận, đày An Tiêm ra đảo hoang như hình phạt",
+      "pt": "Vua bảo “ra đảo tự làm lấy của mình” — nghe như một bài tập lớn",
+      "note": "Bớt nặng nề cho phù hợp lứa tuổi; vẫn giữ hệ quả."
+    },
+    {
+      "beat": "Nguồn hạt giống",
+      "kind": "giữ",
+      "orig": "Chim bay đến nhả ra hột đen",
+      "pt": "Chú chim xanh nhả hạt đen vào lòng bàn tay",
+      "note": "Chim được mô tả cụ thể (xanh coban, ngực vàng) để tranh vẽ nhất quán."
+    },
+    {
+      "beat": "Chăm bón",
+      "kind": "thêm",
+      "orig": "Kể ngắn “chăm bón ngày đêm”",
+      "pt": "Thêm cảnh tưới gáo, làm hàng rào, nằm cạnh vườn",
+      "note": "Leoz-Studio cần nhịp cố gắng nhỏ lặp lại trước khi gặt."
+    },
+    {
+      "beat": "Tên quả dưa",
+      "kind": "giữ",
+      "orig": "Gọi là dưa hấu (tây qua)",
+      "pt": "“Dưa hấu. Dưa trồng bằng mồ hôi và nước mưa.”",
+      "note": "Bỏ tên gọi cũ “tây qua” để từ ngữ gần gũi với bé."
+    },
+    {
+      "beat": "Thuyền buôn",
+      "kind": "giữ",
+      "orig": "Thuyền buôn lấy nước, được biếu dưa, đem dâng vua",
+      "pt": "Giữ nguyên vai trò cầu nối",
+      "note": "Nhân vật vẽ vui tươi, mập mạp, đội nón lá cho dễ thương."
+    },
+    {
+      "beat": "Kết với vua",
+      "kind": "giữ",
+      "orig": "Vua đón về, khen, ban thưởng",
+      "pt": "Vua đón về; An Tiêm xin mang theo túi hạt",
+      "note": "Thưởng vật chất đổi thành thưởng hạt giống — khớp hạt giống kết."
+    },
+    {
+      "beat": "Cái kết",
+      "kind": "thêm",
+      "orig": "Dưa truyền khắp nơi",
+      "pt": "Thêm cảnh chia hạt cho trẻ + đêm hè chia dưa",
+      "note": "Khép bằng hình ảnh chia sẻ thay vì danh tiếng."
+    }
   ],
   "seedSentence": "Ai tự gieo hạt, người ấy có miếng ngọt.",
   "glossary": [
-    { "term": "đảo hoang", "note": "hòn đất giữa biển, chưa có người ở" },
-    { "term": "luống", "note": "rãnh đất thẳng để gieo hạt" },
-    { "term": "buồm", "note": "cánh vải lớn bắt gió đẩy thuyền đi" }
+    {
+      "term": "đảo hoang",
+      "note": "hòn đất giữa biển, chưa có người ở"
+    },
+    {
+      "term": "luống",
+      "note": "rãnh đất thẳng để gieo hạt"
+    },
+    {
+      "term": "buồm",
+      "note": "cánh vải lớn bắt gió đẩy thuyền đi"
+    }
   ]
 }

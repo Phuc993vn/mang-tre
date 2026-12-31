@@ -33,7 +33,15 @@
           "Bờ suối có chú Kiến Út. Chú nâu đỏ bóng loáng, nhỏ bằng hạt đỗ, râu cong vút. Chú tuy bé mà chăm nhất đàn.",
           "Dòng suối có một chiếc thuyền đỏ. Thuyền làm bằng… một chiếc lá bàng.",
           "Lá trôi chầm chậm. Không ai lái. Không ai chèo."
-        ]
+        ],
+        "en": {
+          "caption": "A little red boat, sailing all alone.",
+          "paragraphs": [
+            "By this stream lived Little Ant. Glossy red-brown, small as a bean, with curved feelers. Small as he was, he was the hardest worker in the colony.",
+            "The stream carried a little red boat. A boat made of... one autumn leaf.",
+            "The leaf drifted slowly. No one steering. No one rowing."
+          ]
+        }
       },
       {
         "title": "Đàn kiến đi làm",
@@ -43,7 +51,14 @@
         "paragraphs": [
           "Bờ suối là đường đi quen của đàn kiến. Sớm nào cũng rần rật.",
           "Kiến Út đi cuối hàng, gánh hạt bé hơn mình."
-        ]
+        ],
+        "en": {
+          "caption": "Every morning, the colony set out.",
+          "paragraphs": [
+            "The stream bank was the ants' familiar road. Every morning it bustled.",
+            "Little Ant walked at the end of the line, carrying a seed bigger than himself."
+          ]
+        }
       },
       {
         "title": "Út ngước nhìn mây",
@@ -53,7 +68,14 @@
         "paragraphs": [
           "Kiến Út hay ngước mây. Hôm nay mây như bông gòn trắng.",
           "Đang ngẩn ngơ, chân khẽ trượt. Ôi thôi!"
-        ]
+        ],
+        "en": {
+          "caption": "The clouds were too pretty... he forgot the road.",
+          "paragraphs": [
+            "Little Ant loved looking up at clouds. Today they were white as cotton.",
+            "While he gazed, his foot slipped. Oh no!"
+          ]
+        }
       },
       {
         "title": "Tõm!",
@@ -63,7 +85,14 @@
         "paragraphs": [
           "Tõm! Út rơi xuống nước. Lạnh toát.",
           "Chân bé quẹt mãi mà không chạm đáy. Sóng nhỏ đẩy Út xa bờ."
-        ]
+        ],
+        "en": {
+          "caption": "Splash!",
+          "paragraphs": [
+            "Splash! Ant fell into the water. Cold all over.",
+            "His little legs kicked and kicked but found no bottom. Small ripples pushed him away from shore."
+          ]
+        }
       },
       {
         "title": "Cọng rơm trôi",
@@ -73,7 +102,14 @@
         "paragraphs": [
           "May có cọng rơm trôi tới. Út bám chặt lấy.",
           "Rơm chở Út trôi đi. Dòng nước dài quá."
-        ]
+        ],
+        "en": {
+          "caption": "Holding tight to a drifting straw.",
+          "paragraphs": [
+            "Luckily a straw drifted by. Ant gripped it tightly.",
+            "The straw carried him along. The stream was so very long."
+          ]
+        }
       },
       {
         "title": "Chim bồ câu uống nước",
@@ -83,7 +119,14 @@
         "paragraphs": [
           "Bờ kia, chim bồ câu đang cúi uống nước. Bộ lông ánh xanh tím.",
           "Chim nghe tiếng khẽ: “Í ơi… í ơi…”"
-        ]
+        ],
+        "en": {
+          "caption": "A dove was drinking nearby.",
+          "paragraphs": [
+            "On the other bank, a dove bent down to drink. Feathers shimmering blue-grey.",
+            "The bird heard a tiny voice: “Help... help...”"
+          ]
+        }
       },
       {
         "title": "Chiếc lá thả xuống",
@@ -94,7 +137,15 @@
           "Bồ câu nhìn xuống, hiểu ngay. Chim ngắt một chiếc lá bàng đỏ.",
           "Lá rơi xoay tròn. Rồi… lộp! Lá đáp xuống sát cọng rơm.",
           "Giúp nhau một tí, sóng cũng dừng chân."
-        ]
+        ],
+        "en": {
+          "caption": "Spinning down... the leaf touched the water.",
+          "paragraphs": [
+            "The dove looked down and understood at once. She plucked a red maple leaf from the branch.",
+            "The leaf fell, spinning round and round. Then... plip! It landed beside the straw.",
+            "Helping each other a little — even the waves stand still."
+          ]
+        }
       },
       {
         "title": "Leo lên thuyền lá",
@@ -104,7 +155,14 @@
         "paragraphs": [
           "Út bò sang lá. Lá nghiêng nhẹ, lại cân bằng.",
           "Sáu chân bé chèo chèo. Thuyền đỏ tiến vào bờ."
-        ]
+        ],
+        "en": {
+          "caption": "Rowing with six tiny legs.",
+          "paragraphs": [
+            "Ant climbed onto the leaf. It tilted, then balanced again.",
+            "Six tiny legs paddled and paddled. The red boat reached the shore."
+          ]
+        }
       },
       {
         "title": "Lên bờ an toàn",
@@ -115,7 +173,15 @@
           "Chân Út chạm đáy. Đất thơm, cát ấm. Thoát thật rồi!",
           "Út vẫy râu: “Cảm ơn chị chim!”",
           "Bồ câu gật đầu, cánh phe phẩy bay đi."
-        ]
+        ],
+        "en": {
+          "caption": "“Thank you, sister bird!”",
+          "paragraphs": [
+            "Ant's feet touched ground. Earth smelled sweet, sand felt warm. Safe at last!",
+            "Ant waved his feelers: “Thank you, sister bird!”",
+            "The dove nodded, fluttered her wings, and flew away."
+          ]
+        }
       },
       {
         "title": "Ngày hôm sau",
@@ -125,7 +191,14 @@
         "paragraphs": [
           "Hôm sau, bồ câu lại ghé bờ suối tìm hạt.",
           "Chim hát khẽ. Út cũng ra làm như thường lệ."
-        ]
+        ],
+        "en": {
+          "caption": "A day like any other day.",
+          "paragraphs": [
+            "The next day, the dove came back to the stream bank looking for seeds.",
+            "She sang softly. Ant went out to work as usual."
+          ]
+        }
       },
       {
         "title": "Người đặt lưới",
@@ -135,7 +208,14 @@
         "paragraphs": [
           "Bất ngờ, có người ra chỗ gốc cây. Người ấy căng một tấm lưới.",
           "Lưới mỏng như khói. Mắt người nhìn lên cành… nơi bồ câu đậu."
-        ]
+        ],
+        "en": {
+          "caption": "Someone set a net below the tree.",
+          "paragraphs": [
+            "Suddenly, someone came to the tree. A person stretched out a net.",
+            "The net was thin as smoke. The eyes looked up the branch... where the dove sat."
+          ]
+        }
       },
       {
         "title": "Út trông thấy",
@@ -145,7 +225,14 @@
         "paragraphs": [
           "Út đang làm gần đó. Trông thấy hết.",
           "Chị chim vẫn mải nhặt hạt. Nguy quá!"
-        ]
+        ],
+        "en": {
+          "caption": "Sister bird doesn't know yet!",
+          "paragraphs": [
+            "Ant was working nearby. He saw everything.",
+            "The bird was busy pecking seeds. Danger, so much danger!"
+          ]
+        }
       },
       {
         "title": "Chạy nhanh nhất đời",
@@ -155,7 +242,14 @@
         "paragraphs": [
           "Út bỏ cả hạt đang gánh. Chạy!",
           "Chạy nhanh nhất đời. Cọng cỏ cũng phải nghiêng."
-        ]
+        ],
+        "en": {
+          "caption": "The fastest run of his life.",
+          "paragraphs": [
+            "Ant dropped the seed he was carrying. Run!",
+            "The fastest run of his whole life. Even the blades of grass had to lean aside."
+          ]
+        }
       },
       {
         "title": "Cạp một cái nhẹ",
@@ -167,7 +261,16 @@
           "“Ái cha!” Người giật nảy, đánh rơi tấm lưới.",
           "Giúp nhau một tí, lưới rơi đúng lúc.",
           "Tiếng lưới rơi làm chim giật mình."
-        ]
+        ],
+        "en": {
+          "caption": "Nibble! The person dropped the net.",
+          "paragraphs": [
+            "When he arrived, Ant gave one tiny nibble. Right on the ankle.",
+            "“Ouch!” The person jumped and dropped the net.",
+            "Helping each other a little — the net fell at just the right moment.",
+            "The sound of the falling net startled the bird."
+          ]
+        }
       },
       {
         "title": "Cánh chim vụt bay",
@@ -178,7 +281,15 @@
           "Bồ câu giật cánh, vụt lên cao. Trời xanh lại tinh sạch.",
           "Người thu lưới, xoa chân, lủi thủi về.",
           "Giúp nhau một tí, rừng cứ xanh mãi."
-        ]
+        ],
+        "en": {
+          "caption": "Wings burst into the open sky.",
+          "paragraphs": [
+            "The dove's wings flashed upward, high into the clean blue sky.",
+            "The person gathered the net, rubbed his ankle, and shuffled home.",
+            "Helping each other a little — the forest stays green forever."
+          ]
+        }
       },
       {
         "title": "Hai bạn trên cành nắng",
@@ -189,24 +300,89 @@
           "Chiều về, bồ câu tìm ra kẻ đã cứu mình. Một chấm bé trên cành.",
           "Chim nghiêng đầu. Út vẫy râu. Hai bạn ngồi nắng rất lâu.",
           "Chuyện nhỏ xíu, làm đúng lúc, cũng thành chuyện lớn."
-        ]
+        ],
+        "en": {
+          "caption": "A small leaf, a small bite — but a friend is the whole sky.",
+          "paragraphs": [
+            "In the evening, the dove found the one who had saved her. A tiny speck on the branch.",
+            "The bird tilted her head. Ant waved his feelers. The two friends sat in the sunshine a long, long while.",
+            "A tiny little deed, done at the right time, can become something very big."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Nguyên nhân rơi nước", "kind": "giữ", "orig": "Kiến xuống suối uống, trượt chân rơi xuống nước", "pt": "Út ngước mây đẹp, quên đường, chân trượt", "note": "Cho nhân vật thói quen dễ thương dẫn tới tai nạn." },
-    { "beat": "Cứu trợ", "kind": "giữ", "orig": "Bồ câu thả lá xuống, kiến leo lên lá trôi vào bờ", "pt": "Giữ nguyên: lá bàng đỏ rơi xoay tròn, chèo bằng sáu chân", "note": "Bổ sung chi tiết vận động cho bé hình dung được." },
-    { "beat": "Người thợ săn", "kind": "đổi nhẹ", "orig": "Thợ săn giương bẫy định bắt chim", "pt": "Người đặt lưới dây dưới gốc cây", "note": "Bỏ hình ảnh săn bắn; vẫn giữ mối nguy để bé căng mình." },
-    { "beat": "Cách cứu lại", "kind": "giữ", "orig": "Kiến cắn chân thợ săn, bẫy rơi, chim bay kịp", "pt": "Út cạp nhẹ mắt cá chân, lưới đổ nhào", "note": "Kết cục y nguyên, chỉ làm dịu độ cắn." },
-    { "beat": "Kết cục người", "kind": "đổi nhẹ", "orig": "Thợ săn bỏ đi", "pt": "Người thu lưới xoa chân lủi thủi về", "note": "Không ai bị hại — đúng tinh thần không rùng rợm." },
-    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "“Giúp nhau một tí” — lá nhỏ cứu bạn, cắn nhỏ cứu chim", "note": "Điệp khúc Leoz gói hai nhịp truyện đối xứng." },
-    { "beat": "Bài học cuối", "kind": "bỏ", "orig": "“Việc nhỏ làm đúng lúc cũng cứu được bạn”", "pt": "Hai bạn ngồi nắng trên cành, không ai giảng", "note": "Chuyển bài học thành khoảnh khắc." },
-    { "beat": "Vật mồi", "kind": "thêm", "orig": "Không có", "pt": "Mở bằng chiếc thuyền lá đỏ không ai lái", "note": "Câu tò mò kéo bé vào truyện." }
+    {
+      "beat": "Nguyên nhân rơi nước",
+      "kind": "giữ",
+      "orig": "Kiến xuống suối uống, trượt chân rơi xuống nước",
+      "pt": "Út ngước mây đẹp, quên đường, chân trượt",
+      "note": "Cho nhân vật thói quen dễ thương dẫn tới tai nạn."
+    },
+    {
+      "beat": "Cứu trợ",
+      "kind": "giữ",
+      "orig": "Bồ câu thả lá xuống, kiến leo lên lá trôi vào bờ",
+      "pt": "Giữ nguyên: lá bàng đỏ rơi xoay tròn, chèo bằng sáu chân",
+      "note": "Bổ sung chi tiết vận động cho bé hình dung được."
+    },
+    {
+      "beat": "Người thợ săn",
+      "kind": "đổi nhẹ",
+      "orig": "Thợ săn giương bẫy định bắt chim",
+      "pt": "Người đặt lưới dây dưới gốc cây",
+      "note": "Bỏ hình ảnh săn bắn; vẫn giữ mối nguy để bé căng mình."
+    },
+    {
+      "beat": "Cách cứu lại",
+      "kind": "giữ",
+      "orig": "Kiến cắn chân thợ săn, bẫy rơi, chim bay kịp",
+      "pt": "Út cạp nhẹ mắt cá chân, lưới đổ nhào",
+      "note": "Kết cục y nguyên, chỉ làm dịu độ cắn."
+    },
+    {
+      "beat": "Kết cục người",
+      "kind": "đổi nhẹ",
+      "orig": "Thợ săn bỏ đi",
+      "pt": "Người thu lưới xoa chân lủi thủi về",
+      "note": "Không ai bị hại — đúng tinh thần không rùng rợm."
+    },
+    {
+      "beat": "Điệp khúc",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "“Giúp nhau một tí” — lá nhỏ cứu bạn, cắn nhỏ cứu chim",
+      "note": "Điệp khúc Leoz gói hai nhịp truyện đối xứng."
+    },
+    {
+      "beat": "Bài học cuối",
+      "kind": "bỏ",
+      "orig": "“Việc nhỏ làm đúng lúc cũng cứu được bạn”",
+      "pt": "Hai bạn ngồi nắng trên cành, không ai giảng",
+      "note": "Chuyển bài học thành khoảnh khắc."
+    },
+    {
+      "beat": "Vật mồi",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Mở bằng chiếc thuyền lá đỏ không ai lái",
+      "note": "Câu tò mò kéo bé vào truyện."
+    }
   ],
   "seedSentence": "Chuyện nhỏ xíu, làm đúng lúc, cũng thành chuyện lớn.",
   "glossary": [
-    { "term": "bờ suối", "note": "mép đất cạnh dòng suối" },
-    { "term": "lưới", "note": "tấm dây mắt nhỏ để vây bắt chim" },
-    { "term": "mắt cá chân", "note": "chỗ lõm nhỏ phía trên bàn chân" }
+    {
+      "term": "bờ suối",
+      "note": "mép đất cạnh dòng suối"
+    },
+    {
+      "term": "lưới",
+      "note": "tấm dây mắt nhỏ để vây bắt chim"
+    },
+    {
+      "term": "mắt cá chân",
+      "note": "chỗ lõm nhỏ phía trên bàn chân"
+    }
   ]
 }

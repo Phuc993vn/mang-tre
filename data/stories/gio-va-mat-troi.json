@@ -34,7 +34,15 @@
           "Trên đỉnh đèo có hai vị. Gió khoác dải lụa xanh xám, hay thổi phù phù. Mặt Trời tròn và vàng, lúc nào cũng tỏa ấm.",
           "Câu chuyện này còn có một chiếc áo. Áo nâu, vai vá một miếng.",
           "Áo treo trên móc, chờ một chuyến đi xa."
-        ]
+        ],
+        "en": {
+          "caption": "An old coat on a bamboo hook.",
+          "paragraphs": [
+            "On top of the pass lived two mighty ones. Wind wore a ribbon of grey-blue silk and loved to puff and blow. Sun was round and golden, always shining warm.",
+            "This story also has a coat. A brown coat, patched once at the shoulder.",
+            "The coat hung on its hook, waiting for a long journey."
+          ]
+        }
       },
       {
         "title": "Bác khách qua đèo",
@@ -44,7 +52,14 @@
         "paragraphs": [
           "Sáng ấy, bác lữ khách khoác áo lên đường. Đèo trước mặt dài tím mờ sương.",
           "Gậy gỗ điểm từng bước. Từng bước một."
-        ]
+        ],
+        "en": {
+          "caption": "A traveler crossed the pass.",
+          "paragraphs": [
+            "That morning, the traveler put on his coat and set out. The pass ahead stretched purple in the mist.",
+            "His wooden staff marked each step. One step at a time."
+          ]
+        }
       },
       {
         "title": "Hai vị trên đỉnh đèo",
@@ -54,7 +69,14 @@
         "paragraphs": [
           "Trên đỉnh đèo có hai vị. Gió và Mặt Trời.",
           "“Mình khỏe hơn ông!” Gió nói. Mặt Trời chỉ cười, tròn và vàng."
-        ]
+        ],
+        "en": {
+          "caption": "Wind met Sun upon the clouds.",
+          "paragraphs": [
+            "At the top of the pass stood two figures. Wind and Sun.",
+            "“I'm the stronger one!” said Wind. Sun only smiled, round and gold."
+          ]
+        }
       },
       {
         "title": "Cuộc thi nhỏ",
@@ -64,7 +86,14 @@
         "paragraphs": [
           "Mặt Trời chỉ xuống: “Kìa, bác khách mặc áo. Ai làm bác cởi áo trước?”",
           "Gió gật ngay: “Chơi thế cũng được!”"
-        ]
+        ],
+        "en": {
+          "caption": "“Whoever makes the traveler take off his coat?”",
+          "paragraphs": [
+            "Sun pointed down: “See that traveler in a coat? Whoever makes him take it off first?”",
+            "Wind agreed at once: “Now that's a game worth playing!”"
+          ]
+        }
       },
       {
         "title": "Gió thổi phù phù",
@@ -75,7 +104,15 @@
           "Gió hít một hơi sâu. Phù phù phù!",
           "Lá bay tứ tán. Mũ bác suýt mất. Bác vội một tay giữ mũ.",
           "Người cứ bước đi, gió nổi sau lưng."
-        ]
+        ],
+        "en": {
+          "caption": "Puff puff! The hat nearly flew.",
+          "paragraphs": [
+            "Wind drew a deep breath. Puff puff puff!",
+            "Leaves scattered in all directions. The traveler's hat nearly flew off. He grabbed it with one hand.",
+            "The traveler kept walking, wind rising behind his back."
+          ]
+        }
       },
       {
         "title": "Gió càng mạnh",
@@ -87,7 +124,16 @@
           "Bác cúc áo thêm một hàng. Quấn kín khăn.",
           "Người cứ bước đi, ôm chặt áo thôi.",
           "Gió nhìn mà bồn chồn."
-        ]
+        ],
+        "en": {
+          "caption": "The coat grew... tighter still.",
+          "paragraphs": [
+            "Wind lost his temper and blew twice as hard. Dust fogged the whole pass.",
+            "The traveler buttoned another row. Wrapped his scarf tight.",
+            "The traveler kept walking, hugging his coat close.",
+            "Wind watched, growing nervous."
+          ]
+        }
       },
       {
         "title": "Gió thổi mệt",
@@ -97,7 +143,14 @@
         "paragraphs": [
           "Thổi mãi, thổi mãi. Gió mệt thật rồi.",
           "Gió ngồi sụp xuống mây, thở phù phù. Bác khách vẫn bước đều dưới đèo."
-        ]
+        ],
+        "en": {
+          "caption": "Puff... Wind ran out of breath.",
+          "paragraphs": [
+            "He blew and blew and blew. At last Wind truly tired out.",
+            "He flopped down on a cloud, puffing hard. Below, the traveler still stepped steadily on."
+          ]
+        }
       },
       {
         "title": "Mặt Trời nhích lên",
@@ -107,7 +160,14 @@
         "paragraphs": [
           "Đến lượt Mặt Trời. Ngài chỉ nhích lên một chút.",
           "Nắng đổ xuống vàng như mật. Đá đèo cũng thơm ra ngái."
-        ]
+        ],
+        "en": {
+          "caption": "Sun edged upward.",
+          "paragraphs": [
+            "Then came Sun's turn. He only moved up a little.",
+            "Sunshine poured down golden as honey. Even the pass's stones smelled warm."
+          ]
+        }
       },
       {
         "title": "Bác tháo khăn",
@@ -117,7 +177,14 @@
         "paragraphs": [
           "Ấm dần lên. Trán bác lấm tấm mồ hôi.",
           "Bác đứng lại, tháo khăn quấn cổ. Thở một hơi dài, dễ chịu."
-        ]
+        ],
+        "en": {
+          "caption": "The traveler unwound his scarf.",
+          "paragraphs": [
+            "It grew warmer. The traveler's forehead beaded with sweat.",
+            "He stopped, unwound his scarf, and took one long, comfortable breath."
+          ]
+        }
       },
       {
         "title": "Áo được cởi ra",
@@ -128,7 +195,15 @@
           "Rồi bác cởi luôn áo choàng. Áo được vắt lên vai, bay nhẹ.",
           "Người cứ bước đi, cởi áo mỉm cười.",
           "Mặt Trời không nói gì. Chỉ sáng thêm một chút."
-        ]
+        ],
+        "en": {
+          "caption": "The coat came off... over his shoulder.",
+          "paragraphs": [
+            "Then the traveler took off his coat. He hung it over his shoulder, and it fluttered.",
+            "The traveler kept walking, coat off, smiling.",
+            "Sun said nothing. Only shone a little brighter."
+          ]
+        }
       },
       {
         "title": "Nghỉ chân dưới tán cây",
@@ -138,7 +213,14 @@
         "paragraphs": [
           "Bác ngồi nghỉ dưới tán cây. Bánh khô ra, chia chú chim sẻ miếng.",
           "Lá lay nhẹ. Là gió đấy — gió dịu hẳn lúc này."
-        ]
+        ],
+        "en": {
+          "caption": "Resting beneath a shady tree.",
+          "paragraphs": [
+            "The traveler rested under a shady tree. Out came dry bread, shared with a little sparrow.",
+            "The leaves swayed gently. That was Wind — ever so soft now."
+          ]
+        }
       },
       {
         "title": "Gió hiểu ra",
@@ -149,7 +231,15 @@
           "Gió tròn mắt: “Ông làm gì thế?”",
           "Mặt Trời cười: “Mình chỉ tỏa ấm thôi. Bác ấy tự cởi.”",
           "Gió gãi đầu, hiểu ra một điều gì đó."
-        ]
+        ],
+        "en": {
+          "caption": "“You only... shine?”",
+          "paragraphs": [
+            "Wind's eyes went round: “What did you do?”",
+            "Sun smiled: “I only kept things warm. He took it off himself.”",
+            "Wind scratched his head, understanding something new."
+          ]
+        }
       },
       {
         "title": "Gió tập thổi dịu",
@@ -159,7 +249,14 @@
         "paragraphs": [
           "Từ hôm đó, Gió tập thổi nhẹ.",
           "Gió đẩy thuyền đi. Sấy áo trên dây. Hạ lúa nghiêng nghiêng chào."
-        ]
+        ],
+        "en": {
+          "caption": "Soft blowing has good work too.",
+          "paragraphs": [
+            "From that day on, Wind practiced blowing gently.",
+            "Wind pushed boats along. Dried clothes on the line. Made the rice bow hello."
+          ]
+        }
       },
       {
         "title": "Hai vị cùng giúp",
@@ -169,7 +266,14 @@
         "paragraphs": [
           "Bác bước hết đèo khi trời chiều. Gió lành đưa lưng áo.",
           "Nắng nhuộm cam con đường. Bác huýt sáo một câu."
-        ]
+        ],
+        "en": {
+          "caption": "Wind led the way; Sun kept him warm.",
+          "paragraphs": [
+            "The traveler reached the end of the pass as evening fell. A soft wind lifted the tails of his coat.",
+            "Sunset dyed the road orange. The traveler whistled a little tune."
+          ]
+        }
       },
       {
         "title": "Áo về lại móc tre",
@@ -179,7 +283,14 @@
         "paragraphs": [
           "Tối đến nơi, bác treo áo lại móc tre quen thuộc.",
           "Áo còn giữ mùi nắng của đường đèo."
-        ]
+        ],
+        "en": {
+          "caption": "The coat back on its hook, cozy and warm.",
+          "paragraphs": [
+            "When night came, the traveler hung the coat back on its familiar hook.",
+            "The coat still held the sunny smell of the mountain road."
+          ]
+        }
       },
       {
         "title": "Câu chuyện bé kể",
@@ -190,24 +301,89 @@
           "Quán trọ đêm đó, bác kể cho mấy đứa trẻ nghe.",
           "“Gió khỏe lắm. Nhưng mặt trời chỉ cần ấm thôi.”",
           "Nghe xong, đứa nhỏ nhất buông tay khỏi cái áo đang níu."
-        ]
+        ],
+        "en": {
+          "caption": "Whoever shines warmly, hands open on their own.",
+          "paragraphs": [
+            "At the inn that night, he told the story to the children.",
+            "“Wind is very strong. But the sun only needs to be warm.”",
+            "Hearing this, the littlest one let go of the coat she had been clutching."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Cuộc tranh tài", "kind": "giữ", "orig": "Gió và Mặt Trời tranh nhau xem ai mạnh hơn", "pt": "Hai vị trên mây thỏa thuận chơi một ván", "note": "Đổi tranh cãi thành chơi cho vui, không đối đầu gay gắt." },
-    { "beat": "Điều kiện thắng", "kind": "giữ", "orig": "Ai làm khách cởi áo choàng trước", "pt": "Giữ nguyên", "note": "Nút cốt trung tâm giữ y." },
-    { "beat": "Gió thổi", "kind": "giữ", "orig": "Thổi càng mạnh, khách càng ôm chặt áo", "pt": "Thêm mũ suýt bay, cúc thêm hàng, quấn kín khăn", "note": "Bóc tách từng bước cho bé nhìn thấy mỗi lần gió thất bại." },
-    { "beat": "Mặt Trời tỏa nắng", "kind": "giữ", "orig": "Nắng ấm dịu, khách cởi áo ngay", "pt": "Chia hai nhịp: tháo khăn trước, cởi áo sau", "note": "Kéo dài khoảnh khắc để bé nếm được nhịp ấm." },
-    { "beat": "Lời Mặt Trời", "kind": "thêm", "orig": "Không có lời", "pt": "“Mình chỉ tỏa ấm thôi. Bác ấy tự cởi.”", "note": "Thay cho câu chúc đạo lý cuối ngụ ngôn." },
-    { "beat": "Gió bỏ cuộc", "kind": "đổi giọng kể", "orig": "Gió đành nhận thua", "pt": "Gió gãi đầu hiểu ra, rồi tập thổi dịu làm việc tốt", "note": "Cho Gió một lối đi đẹp thay vì chỉ thua cuộc." },
-    { "beat": "Bài học cuối", "kind": "bỏ", "orig": "“Thuyết phục dịu dàng hơn ép buộc”", "pt": "Câu chuyện khép bằng cảnh đứa nhỏ buông tay khỏi áo đang níu", "note": "Leoz không giảng đạo — để hình ảnh tự nói." },
-    { "beat": "Nhân vật chiếc áo", "kind": "thêm", "orig": "Không có", "pt": "Áo mở đầu trên móc tre, khép lại trên móc tre", "note": "Vật mồi mở truyện theo đúng văn phong Leoz." }
+    {
+      "beat": "Cuộc tranh tài",
+      "kind": "giữ",
+      "orig": "Gió và Mặt Trời tranh nhau xem ai mạnh hơn",
+      "pt": "Hai vị trên mây thỏa thuận chơi một ván",
+      "note": "Đổi tranh cãi thành chơi cho vui, không đối đầu gay gắt."
+    },
+    {
+      "beat": "Điều kiện thắng",
+      "kind": "giữ",
+      "orig": "Ai làm khách cởi áo choàng trước",
+      "pt": "Giữ nguyên",
+      "note": "Nút cốt trung tâm giữ y."
+    },
+    {
+      "beat": "Gió thổi",
+      "kind": "giữ",
+      "orig": "Thổi càng mạnh, khách càng ôm chặt áo",
+      "pt": "Thêm mũ suýt bay, cúc thêm hàng, quấn kín khăn",
+      "note": "Bóc tách từng bước cho bé nhìn thấy mỗi lần gió thất bại."
+    },
+    {
+      "beat": "Mặt Trời tỏa nắng",
+      "kind": "giữ",
+      "orig": "Nắng ấm dịu, khách cởi áo ngay",
+      "pt": "Chia hai nhịp: tháo khăn trước, cởi áo sau",
+      "note": "Kéo dài khoảnh khắc để bé nếm được nhịp ấm."
+    },
+    {
+      "beat": "Lời Mặt Trời",
+      "kind": "thêm",
+      "orig": "Không có lời",
+      "pt": "“Mình chỉ tỏa ấm thôi. Bác ấy tự cởi.”",
+      "note": "Thay cho câu chúc đạo lý cuối ngụ ngôn."
+    },
+    {
+      "beat": "Gió bỏ cuộc",
+      "kind": "đổi giọng kể",
+      "orig": "Gió đành nhận thua",
+      "pt": "Gió gãi đầu hiểu ra, rồi tập thổi dịu làm việc tốt",
+      "note": "Cho Gió một lối đi đẹp thay vì chỉ thua cuộc."
+    },
+    {
+      "beat": "Bài học cuối",
+      "kind": "bỏ",
+      "orig": "“Thuyết phục dịu dàng hơn ép buộc”",
+      "pt": "Câu chuyện khép bằng cảnh đứa nhỏ buông tay khỏi áo đang níu",
+      "note": "Leoz không giảng đạo — để hình ảnh tự nói."
+    },
+    {
+      "beat": "Nhân vật chiếc áo",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Áo mở đầu trên móc tre, khép lại trên móc tre",
+      "note": "Vật mồi mở truyện theo đúng văn phong Leoz."
+    }
   ],
   "seedSentence": "Ai tỏa ấm, người quanh tự buông tay.",
   "glossary": [
-    { "term": "lữ khách", "note": "người đi đường xa, nghỉ dần từng trọ" },
-    { "term": "đèo", "note": "chỗ thấp của núi để đường đi xuyên qua" },
-    { "term": "phong trần", "note": "chịu nắng gió đường dài, tóc áo bụi bặm" }
+    {
+      "term": "lữ khách",
+      "note": "người đi đường xa, nghỉ dần từng trọ"
+    },
+    {
+      "term": "đèo",
+      "note": "chỗ thấp của núi để đường đi xuyên qua"
+    },
+    {
+      "term": "phong trần",
+      "note": "chịu nắng gió đường dài, tóc áo bụi bặm"
+    }
   ]
 }

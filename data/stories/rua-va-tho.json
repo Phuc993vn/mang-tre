@@ -34,7 +34,15 @@
           "Rừng sáng có chú Rùa. Chú mai xanh đốm vàng, cổ nhăn nheo, mắt tròn hiền. Chú đi chậm mà vững, chưa bao giờ vội.",
           "Một chiếc lá rơi. Chạm nhẹ vào mũi Rùa. Rùa ngước lên. Trời xanh trong như vừa rửa.",
           "Rừng buổi sáng còn dính sương. Chỗ nào cũng thơm mùi đất ẩm."
-        ]
+        ],
+        "en": {
+          "caption": "Morning forest; one leaf came down.",
+          "paragraphs": [
+            "In the morning forest lived Tortoise. His shell was green with gold spots, his neck a little wrinkly, his round eyes kind. He walked slowly but surely, never in a hurry.",
+            "A leaf fell. It touched Tortoise's nose, ever so lightly. He looked up. The sky was blue, washed clean.",
+            "The morning forest was still damp with dew. Everywhere smelled of fresh, moist earth."
+          ]
+        }
       },
       {
         "title": "Thỏ chạy vun vút",
@@ -45,7 +53,15 @@
           "Rừng này còn có chú Thỏ. Lông trắng như bông, tai dài phơn phớt hồng. Chú chạy nhanh nhất rừng, và cũng hay khoe nhất rừng.",
           "Từ đầu đường, Thỏ phóng tới. Vút! Chỉ còn vệt gió và bụi hoa.",
           "“Nhanh nhất rừng là mình đây!” Thỏ reo, răng cửa nhấp nháy. Sóc vỗ tay. Chim hót líu lo."
-        ]
+        ],
+        "en": {
+          "caption": "One lap of the forest... takes a cup of tea.",
+          "paragraphs": [
+            "The forest also had Hare. Fur white as cotton, long ears tinged pink. He was the fastest runner in the forest — and the biggest boaster, too.",
+            "From the end of the path, Hare came zooming. Whoosh! Only a streak of wind and flower dust was left.",
+            "“I'm the fastest in the forest!” Hare sang, front teeth gleaming. Squirrel clapped. Birds chirped and trilled."
+          ]
+        }
       },
       {
         "title": "Lời thách đố",
@@ -55,7 +71,14 @@
         "paragraphs": [
           "Rùa từ tốn nói: “Nhanh thật đấy. Nhưng… mình đua một vòng nhé?”",
           "Thỏ cười nghiêng ngả. “Đua với bạn? Được thôi! Mình ngủ dậy cũng thắng.”"
-        ]
+        ],
+        "en": {
+          "caption": "“Then shall we race one lap?”",
+          "paragraphs": [
+            "Tortoise said calmly: “You are fast indeed. But... shall we race one lap?”",
+            "Hare laughed himself sideways. “Race you? Fine! I could sleep and still win.”"
+          ]
+        }
       },
       {
         "title": "Gốc đa làm mốc",
@@ -65,7 +88,14 @@
         "paragraphs": [
           "Cả bọn rủ nhau ra mắt. Mốc đích: gốc đa đầu đường. Sóc cầm một ngọn cỏ làm cờ.",
           "Một, hai, ba… Chuột chù huýt gió. Cuộc đua bắt đầu!"
-        ]
+        ],
+        "en": {
+          "caption": "The finish line: the old banyan tree.",
+          "paragraphs": [
+            "Everyone came to watch. The finish mark: the banyan tree at the end of the road. Squirrel held up a grass blade as the flag.",
+            "One, two, three... Shrew whistled. The race began!"
+          ]
+        }
       },
       {
         "title": "Vút!",
@@ -75,7 +105,14 @@
         "paragraphs": [
           "Vút! Thỏ biến mất sau khúc quành. Lá bay tứ tung như trăng mưa.",
           "Rùa… bước. Bước một. Rồi bước hai. Chân ngắn, nhưng không nghỉ."
-        ]
+        ],
+        "en": {
+          "caption": "Hare vanished around the bend.",
+          "paragraphs": [
+            "Whoosh! Hare vanished around the bend. Leaves flew everywhere like green rain.",
+            "Tortoise... stepped. One step. Then another. Short legs — but never resting."
+          ]
+        }
       },
       {
         "title": "Chỗ cỏ mềm",
@@ -86,7 +123,15 @@
           "Chạy được nửa đường, Thỏ ngoái lại. Xa phía sau, Rùa chỉ nhỏ bằng hạt đậu.",
           "“Ối chà, còn sớm lắm.” Thỏ chọn chỗ cỏ mềm. Gió thổi dễ chịu. Bướm bay quanh. Mắt Thỏ lim dim…",
           "“Một giấc thôi…” — rồi Thỏ ngủ."
-        ]
+        ],
+        "en": {
+          "caption": "“Just a little nap...”",
+          "paragraphs": [
+            "Halfway through, Hare looked back. Far behind, Tortoise was as small as a bean.",
+            "“Oh, plenty of time.” Hare picked a soft grass spot. The breeze was pleasant. Butterflies floated around. His eyes grew heavy...",
+            "“Just a little nap...” — and Hare fell asleep."
+          ]
+        }
       },
       {
         "title": "Bước đều",
@@ -97,7 +142,15 @@
           "Rùa đi ngang chỗ Thỏ ngủ. Nhẹ nhàng. Không cười, không buồn. Chỉ bước.",
           "Chậm mà chắc, có sao đâu.",
           "Qua suối. Lội bãi sỏi. Nắng lên tận đỉnh đầu. Rùa vẫn bước."
-        ]
+        ],
+        "en": {
+          "caption": "One step... then another.",
+          "paragraphs": [
+            "Tortoise passed the place where Hare slept. Quietly. No laughing, no gloating. Just stepping.",
+            "Slow and steady, what does it matter.",
+            "Across the stream. Over the pebbles. The sun climbed to the very top of his head. Tortoise kept stepping."
+          ]
+        }
       },
       {
         "title": "Con suối mát",
@@ -107,7 +160,14 @@
         "paragraphs": [
           "Con suối chắn đường. Nước mát chảy vòng quanh chân Rùa. Cá bé bơi lượn chào.",
           "Rùa chống chân, lội từng bước. Bốn chân ngắn… mà chưa từng bỏ cuộc."
-        ]
+        ],
+        "en": {
+          "caption": "Cool water swirled around his feet.",
+          "paragraphs": [
+            "A stream blocked the way. Cool water swirled around Tortoise's feet. Little fish swam by to greet him.",
+            "Tortoise braced his legs and waded, step by step. Four short legs... that had never once given up."
+          ]
+        }
       },
       {
         "title": "Mưa nhỏ",
@@ -117,7 +177,14 @@
         "paragraphs": [
           "Trời đổ mưa lất phất. Cây rung leaves rung. Rùa rút cổ vào mai — nhà mang theo, ấm ngon.",
           "Mưa nhỏ thôi. Lát lại tạnh. Rùa bước tiếp."
-        ]
+        ],
+        "en": {
+          "caption": "It rained... Tortoise had his house with him.",
+          "paragraphs": [
+            "A light rain began to fall. The trees shook their leaves. Tortoise pulled his neck into his shell — a house he carried, warm and cozy.",
+            "It was only a small rain. Soon it stopped. Tortoise walked on."
+          ]
+        }
       },
       {
         "title": "Giấc mơ của Thỏ",
@@ -127,7 +194,14 @@
         "paragraphs": [
           "Trong giấc ngủ, Thỏ mơ. Mơ mình về đích trước. Mơ bạn bè vỗ tay. Mơ cả cờ hoa gió.",
           "Nghiêng đầu. Nghiêng tai. Thỏ cười khe khẽ, ngủ say hơn."
-        ]
+        ],
+        "en": {
+          "caption": "Hare dreamed he won... again.",
+          "paragraphs": [
+            "In his sleep, Hare dreamed. He dreamed of crossing the line first. Of friends cheering. Of flower flags in the wind.",
+            "His head tilted. His ears tilted. Hare smiled in his sleep, and slept even deeper."
+          ]
+        }
       },
       {
         "title": "Gần gốc đa",
@@ -138,7 +212,15 @@
           "Bóng đa xanh mát đổ dài trên đường. Rùa đã thấy bạn bù ở đích vẫy tay.",
           "Chậm mà chắc, có sao đâu.",
           "Bước cuối. Chân trước chống lên vạch cỏ."
-        ]
+        ],
+        "en": {
+          "caption": "The banyan's shade... so close now!",
+          "paragraphs": [
+            "The banyan's cool green shade stretched long across the road. Tortoise could already see his friends waving at the finish.",
+            "Slow and steady, what does it matter.",
+            "The last step. His front foot pressed onto the grass line."
+          ]
+        }
       },
       {
         "title": "Chạm vạch!",
@@ -148,7 +230,14 @@
         "paragraphs": [
           "Chạm! Chân Rùa đặt lên vạch cỏ. Cả rừng ồ lên. Sóc giơ ngọn cờ cao chót vót.",
           "“Rùa về nhất! Rùa về nhất!” — reo đến lá rung."
-        ]
+        ],
+        "en": {
+          "caption": "Tortoise... came in first!",
+          "paragraphs": [
+            "Touch! Tortoise's foot landed on the grass line. The whole forest roared. Squirrel raised the flag high, high.",
+            "“Tortoise wins! Tortoise wins!” — they cheered until the leaves shook."
+          ]
+        }
       },
       {
         "title": "Thỏ tỉnh giấc",
@@ -158,7 +247,14 @@
         "paragraphs": [
           "Tiếng reo bay tới tai Thỏ. Thỏ bật dậy, tai dựng ngược. “Hả? Gốc đa? Reo gì thế?”",
           "Vút! Thỏ phóng nhanh nhất đời. Cỏ né sang hai bên. Nhưng ở vạch đích… bạn bè đã vây kín."
-        ]
+        ],
+        "en": {
+          "caption": "Whoosh! But too late.",
+          "paragraphs": [
+            "The cheering reached Hare's ears. He bolted upright, ears straight up. “What? The banyan? What are they cheering?”",
+            "Whoosh! Hare ran the fastest race of his life. Grass parted left and right. But at the line... friends were already crowded around."
+          ]
+        }
       },
       {
         "title": "Bạn về nhì",
@@ -169,7 +265,15 @@
           "Thỏ đến, thở hồng hộc. Rùa đang đội vòng hoa cỏ trên cổ. Bạn forest đặt vòng lên đầu Rùa tròn ủ.",
           "Thỏ cúi xuống, nói thật lòng: “Bạn giỏi thật đấy. Mình khinh địch rồi.”",
           "Rùa cười: “Mình chỉ đi… đều một nhịp thôi.”"
-        ]
+        ],
+        "en": {
+          "caption": "“You were truly good!”",
+          "paragraphs": [
+            "Hare arrived, panting hard. Tortoise was wearing a grass-flower wreath. Forest friends had set it gently on his head.",
+            "Hare bowed down and said honestly: “You were truly good. I was over-proud.”",
+            "Tortoise smiled: “I only walked... to one even beat.”"
+          ]
+        }
       },
       {
         "title": "Món quà của Rùa",
@@ -179,7 +283,14 @@
         "paragraphs": [
           "Rùa nói: “Hay là… mình chở bạn về?” Thỏ tròn mắt. Ngồi lên mai xanh, ênh như thuyền nhỏ.",
           "Chậm rãi. Ấm áp. Cả rừng đi sau, hát nghêu ngao về nhà."
-        ]
+        ],
+        "en": {
+          "caption": "Ride on the shell, home together.",
+          "paragraphs": [
+            "Tortoise said: “How about... I carry you home?” Hare's eyes went round. He sat on the green shell, snug as a little boat.",
+            "Slowly. Warmly. The whole forest walked behind, singing all the way home."
+          ]
+        }
       },
       {
         "title": "Đi đều một nhịp",
@@ -190,48 +301,89 @@
           "Chậm mà chắc, về đích đầu.",
           "Đi đều một nhịp, cũng về tới trời.",
           "Ngày mai, Rùa lại bước. Bạn nhỏ cũng vậy nhé — cứ đi đều, đừng ngại chậm."
-        ]
+        ],
+        "en": {
+          "caption": "Slow and steady... arrives first.",
+          "paragraphs": [
+            "Slow and steady, first to the line.",
+            "Walk to one even beat, and you'll touch the sky too.",
+            "Tomorrow, Tortoise will walk again. Same for you, little friend — keep your beat, and never mind being slow."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Mở truyện", "kind": "thêm mới",
+    {
+      "beat": "Mở truyện",
+      "kind": "thêm mới",
       "orig": "Ngụ ngôn mở bằng “Thỏ khoe mình chạy nhanh nhất rừng”.",
       "pt": "Vào bằng chiếc lá rơi chạm mũi Rùa — khung rừng sớm, rồi mới tới Thỏ.",
-      "note": "Quy tắc 1: vật mồi nhỏ mở đầu, cho bé vào không khí trước khi vào chuyện." },
-    { "beat": "Lời thách đố", "kind": "giữ nút cốt",
+      "note": "Quy tắc 1: vật mồi nhỏ mở đầu, cho bé vào không khí trước khi vào chuyện."
+    },
+    {
+      "beat": "Lời thách đố",
+      "kind": "giữ nút cốt",
       "orig": "Rùa đề nghị đua; Thỏ cười khinh địch.",
       "pt": "Giữ nguyên lời thách và câu “ngủ dậy cũng thắng”.",
-      "note": "Nút gây toàn bộ câu chuyện — giữ đúng, chỉ thêm “Rùa từ tốn nói” cho đúng chất nhân vật." },
-    { "beat": "Mốc đích", "kind": "thêm mới",
+      "note": "Nút gây toàn bộ câu chuyện — giữ đúng, chỉ thêm “Rùa từ tốn nói” cho đúng chất nhân vật."
+    },
+    {
+      "beat": "Mốc đích",
+      "kind": "thêm mới",
       "orig": "Chỉ nói “đến một mốc nào đó”.",
       "pt": "Chọn cụ thể: gốc đa đầu đường, sóc cầm ngọn cỏ làm cờ.",
-      "note": "Bé cần thấy đích bằng mắt; chi tiết cờ cỏ cho cảnh kết reo mừng." },
-    { "beat": "Thỏ ngủ", "kind": "giữ nút cốt",
+      "note": "Bé cần thấy đích bằng mắt; chi tiết cờ cỏ cho cảnh kết reo mừng."
+    },
+    {
+      "beat": "Thỏ ngủ",
+      "kind": "giữ nút cốt",
       "orig": "Thỏ vượt xa, nằm xuống cỏ ngủ ngon.",
       "pt": "Giữ nguyên; thêm bướm bay, gió thổi cho “buồn ngủ” thành hình.",
-      "note": "Nguyên nhân thua giữ trọn — chủ quan vì vượt xa." },
-    { "beat": "Hành trình của Rùa", "kind": "thêm mới",
+      "note": "Nguyên nhân thua giữ trọn — chủ quan vì vượt xa."
+    },
+    {
+      "beat": "Hành trình của Rùa",
+      "kind": "thêm mới",
       "orig": "Chỉ một câu: “Rùa cứ bước đều suốt buổi trưa.”",
       "pt": "Bốn trang: qua suối, mưa nhỏ rút cổ vào mai, mơ của Thỏ, bóng đa tới gần — kèm điệp khúc.",
-      "note": "Trái tim Leoz-Studio ở đây: mở rộng phần “đi đều” thành những trang bé đọc được nhịp." },
-    { "beat": "Điệp khúc biến tấu", "kind": "thêm mới",
+      "note": "Trái tim Leoz-Studio ở đây: mở rộng phần “đi đều” thành những trang bé đọc được nhịp."
+    },
+    {
+      "beat": "Điệp khúc biến tấu",
+      "kind": "thêm mới",
       "orig": "Không có.",
       "pt": "“Chậm mà chắc, có sao đâu” (×2) → kết: “Chậm mà chắc, về đích đầu.”",
-      "note": "Quy tắc 3: hai lần lặp, lần ba đổi đuôi — đúng mẫu." },
-    { "beat": "Kết bạn thay vì thắng-thua", "kind": "đổi giọng kể",
+      "note": "Quy tắc 3: hai lần lặp, lần ba đổi đuôi — đúng mẫu."
+    },
+    {
+      "beat": "Kết bạn thay vì thắng-thua",
+      "kind": "đổi giọng kể",
       "orig": "Kết bằng câu chúc miệng “chậm mà chắc thắng nhanh mà chủ quan”.",
       "pt": "Thỏ xin lỗi thật lòng, Rùa chở Thỏ về trên mai — cùng về trong hoàng hôn.",
-      "note": "Quy tắc 10: không giảng đạo — moral nằm trong cảnh Rùa chở Thỏ; thêm cho kết ấm trước giờ ngủ." },
-    { "beat": "Hạt giống", "kind": "thêm mới",
+      "note": "Quy tắc 10: không giảng đạo — moral nằm trong cảnh Rùa chở Thỏ; thêm cho kết ấm trước giờ ngủ."
+    },
+    {
+      "beat": "Hạt giống",
+      "kind": "thêm mới",
       "orig": "Không có.",
       "pt": "“Đi đều một nhịp, cũng về tới trời.”",
-      "note": "Quy tắc 7: câu bé mang theo, áp được cho việc học chữ, tập đánh răng, mọi thứ." }
+      "note": "Quy tắc 7: câu bé mang theo, áp được cho việc học chữ, tập đánh răng, mọi thứ."
+    }
   ],
   "seedSentence": "Đi đều một nhịp, cũng về tới trời.",
   "glossary": [
-    { "term": "mốc đích", "note": "dấu cuối đường chạy về tới" },
-    { "term": "khinh địch", "note": "coi thường bạn thi cùng" },
-    { "term": "ngụ ngôn", "note": "chuyện ngắn dạy bài học nhẹ nhàng" }
+    {
+      "term": "mốc đích",
+      "note": "dấu cuối đường chạy về tới"
+    },
+    {
+      "term": "khinh địch",
+      "note": "coi thường bạn thi cùng"
+    },
+    {
+      "term": "ngụ ngôn",
+      "note": "chuyện ngắn dạy bài học nhẹ nhàng"
+    }
   ]
 }

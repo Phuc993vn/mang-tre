@@ -38,13 +38,72 @@ async function renderHome() {
     );
     const ctaRead = el('a', 'card-cta', 'Đọc truyện');
     ctaRead.href = `story.html?slug=${st.slug}`;
+    const ctaReader = el('a', 'card-cta card-cta-read', 'Đọc to 🎧');
+    ctaReader.href = `reader.html?slug=${st.slug}`;
     const ctaBook = el('a', 'card-cta card-cta-alt', 'Truyện tranh 📖');
     ctaBook.href = `truyen-tranh.html?slug=${st.slug}`;
     const ctaRow = el('div', 'card-cta-row');
-    ctaRow.append(ctaRead, ctaBook);
+    ctaRow.append(ctaRead, ctaReader, ctaBook);
+    card.dataset.slug = st.slug;
+    card.dataset.feel = stickers()[st.slug]?.feel || '';
     card.append(cover, title, el('p', 'card-sub', st.subtitle), meta, ctaRow);
     wrap.append(card);
   });
+  applyFeelFilter(currentFeel);
+}
+
+/* ---------- Dấu cảm xúc (localStorage) ---------- */
+function stickers() {
+  try { return JSON.parse(localStorage.getItem('mt.stickers') || '{}'); } catch (e) { return {}; }
+}
+let currentFeel = '';
+function applyFeelFilter(feel) {
+  currentFeel = feel;
+  document.querySelectorAll('#cards .card:not(.card--skeleton)').forEach((c) => {
+    c.hidden = !!feel && c.dataset.feel !== feel;
+  });
+}
+const ff = document.getElementById('feel-filter');
+if (ff) {
+  ff.addEventListener('click', (e) => {
+    const b = e.target.closest('.feel-chip');
+    if (!b) return;
+    ff.querySelectorAll('.feel-chip').forEach((x) => x.classList.toggle('is-on', x === b));
+    applyFeelFilter(b.dataset.feel);
+  });
+}
+
+/* ---------- D1: dãy đèn lồng 7 ngày ---------- */
+function renderLanterns() {
+  const row = document.getElementById('lantern-row');
+  if (!row) return;
+  let days = {};
+  try { days = JSON.parse(localStorage.getItem('mt.days') || '{}'); } catch (e) {}
+  const today = new Date();
+  const lit = new Set();
+  // đi lùi từ hôm nay, đếm các ngày có đọc liên tiếp (bỏ qua ngày nghỉ? giữ tinh thần nhẹ: tính 7 ngày gần nhất có hoạt động)
+  const keys = Object.keys(days).sort().reverse();
+  for (const k of keys) { if (lit.size < 7) lit.add(k); }
+  for (let i = 6; i >= 0; i--) {
+    const d = new Date(today); d.setDate(d.getDate() - i);
+    const key = d.toISOString().slice(0, 10);
+    const on = lit.has(key);
+    const l = document.createElement('div');
+    l.className = 'lantern' + (on ? ' is-on' : '');
+    l.innerHTML = `<svg viewBox="0 0 44 64" aria-hidden="true">
+      <line x1="22" y1="0" x2="22" y2="7" stroke="#3E3128" stroke-width="2.4"/>
+      <rect x="12" y="7" width="20" height="5" rx="2" fill="#3E3128"/>
+      <path d="M10 14 Q22 10 34 14 L36 46 Q22 52 8 46 Z" fill="${on ? '#F2B950' : '#D8C9AE'}" stroke="#3E3128" stroke-width="2"/>
+      <path d="M22 20 v18 M15 26 h14 M14 34 h16" stroke="${on ? '#E07856' : '#B9AA8C'}" stroke-width="2" stroke-linecap="round"/>
+      <rect x="13" y="46" width="18" height="4.4" rx="2" fill="#3E3128"/>
+      <line x1="22" y1="50" x2="22" y2="58" stroke="#3E3128" stroke-width="2"/>
+    </svg><span>${['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'][d.getDay()]}</span>`;
+    row.append(l);
+  }
+  let stars = 0;
+  try { stars = (JSON.parse(localStorage.getItem('mt.stars') || '{"n":0}') || { n: 0 }).n; } catch (e) {}
+  const starEl = document.getElementById('lantern-stars');
+  if (starEl) starEl.textContent = stars ? `Sao tập đọc của bé: ${'⭐'.repeat(Math.min(stars, 15))} (${stars})` : 'Bé đọc cùng AI ở mục Tập đọc để nhận sao nhé!';
 }
 
 /* ---------- Trang truyện ---------- */
@@ -244,6 +303,7 @@ async function renderStory() {
 /* ---------- chạy ---------- */
 const page = document.body.dataset.page;
 if (page === 'home') {
+  renderLanterns();
   renderHome().catch((e) => { $('#cards').innerHTML = `<p class="story-loading">Không tải được kệ truyện (${e.message}). Chắc сервер chưa chạy? Mở start.bat xem sao nhé.</p>`; });
 } else if (page === 'story') {
   renderStory().catch((e) => { $('#story-root').innerHTML = `<p class="story-loading">Không tải được truyện (${e.message}).</p>`; });

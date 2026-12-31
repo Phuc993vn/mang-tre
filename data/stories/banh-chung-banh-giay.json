@@ -36,7 +36,15 @@
           "Ngày xưa, vua Hùng có một người con tên Lang Liêu. Chàng cao gầy, mặc áo nâu sòng, mặt hiền và chân chất. Mẹ chàng mất sớm, chàng ở cùng ruộng lúa và chiếc cuốc.",
           "Nắm gạo cuối mùa nằm gọn trong lòng bàn tay. Ấm ấm. Lang Liêu cầm lên, ngửi. Hương lúa non như cỏ mới cắt.",
           "Nhà chàng không có ngọc. Không có hươu đen. Chỉ có ruộng lúa, chiếc cuốc, và mẹ đã đi xa."
-        ]
+        ],
+        "en": {
+          "caption": "Lang Lieu's whole fortune... one handful of rice.",
+          "paragraphs": [
+            "Long ago, King Hung had a son named Lang Lieu. He was tall and thin, wore a plain brown robe, gentle and honest of face. His mother passed away early; he lived with a rice field and a hoe.",
+            "The last handful of the season's rice fit snugly in his palm. Warm. Lang Lieu held it up and smelled it. Young rice, fragrant as freshly cut grass.",
+            "His house had no gems. No rare deer. Only a rice field, a hoe, and a mother who was far away."
+          ]
+        }
       },
       {
         "title": "Lời vua hỏi",
@@ -46,7 +54,14 @@
         "paragraphs": [
           "Trong điện, vua Hùng ngả lưng trên chiếu. Râu bạc dài tới ngực. Vua nói, giọng khẽ như gió:",
           "“Ta già rồi. Lễ Tết này, các con hãy tìm một món ăn. Món nào tế Trời Đất đẹp ý nhất… ta truyền ngôi cho người ấy.”"
-        ]
+        ],
+        "en": {
+          "caption": "“Whoever offers the finest dish shall inherit the throne.”",
+          "paragraphs": [
+            "In the palace, King Hung lay back on a mat. His silver beard reached his chest. The king spoke, voice soft as wind:",
+            "“I am old. This New Year festival, my children, each find one dish. Whose dish honors Heaven and Earth with the finest meaning... to them I shall pass the throne.”"
+          ]
+        }
       },
       {
         "title": "Anh em săn của lạ",
@@ -56,7 +71,14 @@
         "paragraphs": [
           "Các hoàng tử nháo nhào lên. Người săn chim lạ. Người lặn bắt cá quý. Người đào hạt dẻ núi. Ngựa chạy rầm rập, bụi bay tận mây.",
           "Lang Liêu đứng nhìn, tay vẫn nắm hạt gạo. Của nhà mình… có mỗi thế thôi."
-        ]
+        ],
+        "en": {
+          "caption": "Hunting strange birds, diving for pearls...",
+          "paragraphs": [
+            "The princes were in an uproar. Some hunted rare birds. Some dived for precious fish. Some dug mountain chestnuts. Horses thundered, dust rose to the clouds.",
+            "Lang Lieu stood watching, a grain of rice still in his hand. His family had... only this."
+          ]
+        }
       },
       {
         "title": "Ngồi bờ ruộng",
@@ -66,7 +88,14 @@
         "paragraphs": [
           "Chiều xuống, Lang Liêu ra bờ ruộng ngồi. Lúa chín vàng tới chân. Đàn cò trắng bay về núi.",
           "“Mình có gì để dâng vua nhỉ?” Chàng hỏi con cò. Con cò vụt bay. Câu hỏi ở lại, thăm thẳm."
-        ]
+        ],
+        "en": {
+          "caption": "The rice field was quiet; egrets flew home.",
+          "paragraphs": [
+            "Evening came, and Lang Lieu sat by the field's edge. The ripe rice turned gold to his feet. White egrets flew back to the mountain.",
+            "“What can I offer the king?” he asked an egret. The egret flew off. The question stayed, deep as the sky."
+          ]
+        }
       },
       {
         "title": "Ông già trong mơ",
@@ -77,7 +106,15 @@
           "Đêm ấy, Lang Liêu ngủ quên ở góc nhà. Trong mơ có ông già. Râu trắng, áo trắng, mắt sáng như đóm.",
           "Ông chỉ vào hạt gạo: “Này con, hạt gạo tuy nhỏ. Nhưng trong hạt gạo… có Trời, có Đất đấy.”",
           "Rồi ông cười khà khà, tan vào khói. Lang Liêu giật mình tỉnh. Ngoài trời còn sao."
-        ]
+        ],
+        "en": {
+          "caption": "“A rice grain is small, yet Heaven and Earth live inside it.”",
+          "paragraphs": [
+            "That night, Lang Lieu fell asleep in the corner of the house. In his dream there was an old man. White beard, white robe, eyes bright as fireflies.",
+            "The old man pointed at the rice grain: “Little one, a grain of rice is small. But inside a grain of rice... there is Heaven, and there is Earth.”",
+            "Then he chuckled and melted into smoke. Lang Lieu woke with a start. Stars still hung outside."
+          ]
+        }
       },
       {
         "title": "À, ra thế!",
@@ -88,7 +125,15 @@
           "Sáng ra, Lang Liêu nhìn trời. Trời… tròn. Chàng nhìn ruộng. Ruộng… vuông.",
           "Tim đập thình thịch. “À, ra thế! Bánh vuông như Đất. Bánh tròn như Trời!”",
           "Chàng vốc nắm gạo, chạy về nhà. Gió theo sau, ào ào."
-        ]
+        ],
+        "en": {
+          "caption": "Square like Earth. Round like Heaven.",
+          "paragraphs": [
+            "In the morning, Lang Lieu looked at the sky. The sky... was round. He looked at his field. The field... was square.",
+            "His heart thumped hard. “Ah, that's it! A square cake like Earth. A round cake like Heaven!”",
+            "He scooped up the rice and ran home. The wind rushed along behind him."
+          ]
+        }
       },
       {
         "title": "Đong gạo, vo nước suối",
@@ -98,7 +143,14 @@
         "paragraphs": [
           "Chàng đong gạo. Hạt nào hạt nấy tròn mẩy. Vo bằng nước suối đầu nguồn. Xoạt! Xoạt! Nước trong veo trôi qua ngón tay.",
           "Gạo chàng chọn là gạo nhà mẹ để lại. Chàng vo chậm. Chậm lắm. Như đang nói chuyện với mẹ."
-        ]
+        ],
+        "en": {
+          "caption": "The finest rice, the clearest water.",
+          "paragraphs": [
+            "He measured the rice. Every grain plump and whole. He washed it in spring water from the source. Swish! Swish! The water ran crystal-clear between his fingers.",
+            "The rice he chose was the rice his mother had left. He washed it slowly. Very slowly. As if talking with his mother."
+          ]
+        }
       },
       {
         "title": "Đậu, thịt, lá dong",
@@ -108,7 +160,14 @@
         "paragraphs": [
           "Đậu vàng, giã dập. Thịt ba rọi, ướp tiêu. Lá dong rửa hai nước, để ráo.",
           "Lang Liêu xếp từng chiếc lá. Thẳng thớm. Gọn gàng. Như xếp lời chào lên mâm."
-        ]
+        ],
+        "en": {
+          "caption": "Everything prepared just so.",
+          "paragraphs": [
+            "Mung beans, crushed. Pork belly, spiced with pepper. Dong leaves washed twice and drained.",
+            "Lang Lieu laid out each leaf. Straight. Tidy. Like laying words of greeting on a tray."
+          ]
+        }
       },
       {
         "title": "Gói bánh vuông",
@@ -118,7 +177,14 @@
         "paragraphs": [
           "Lá dong trải xuống. Gạo trải trước. Đậu, thịt, rồi gạo phủ sau cùng. Bốn góc lá gập vào. Vuông vức!",
           "Lạt giang buộc chữ thập. Rút! Rút! Dây căng tròn. Bánh nằm im như viên gạch non xanh."
-        ]
+        ],
+        "en": {
+          "caption": "Four corners folded neat.",
+          "paragraphs": [
+            "A dong leaf spread flat. Rice first. Beans and meat, then rice to cover. Four corners folded in. Perfectly square!",
+            "Bamboo strips tied in a cross. Pull! Pull! The strings drew tight. The cake lay still as a fresh green brick."
+          ]
+        }
       },
       {
         "title": "Giã bánh tròn",
@@ -128,7 +194,14 @@
         "paragraphs": [
           "Xôi chín, đổ ra cối đá. Thịch! Thịch! Chày nặng nhịp nhàng. Cô bé hàng xóm chạy sang giúp. Hai người giã, miệng cười không ngớt.",
           "Xôi dẻo quánh lại, trắng như mây. Nặn tròn. Vo mượt. Bánh giầy tròn ơi là tròn!"
-        ]
+        ],
+        "en": {
+          "caption": "Thump! Thump! The sticky rice kneaded together.",
+          "paragraphs": [
+            "The sticky rice cooked, poured into a stone mortar. Thump! Thump! The pestle fell in rhythm. The little girl next door ran over to help. Two of them pounded, laughing without stop.",
+            "The rice kneaded sticky and smooth, white as cloud. Shaped round. Rolled glossy. The round cake was round as round can be!"
+          ]
+        }
       },
       {
         "title": "Canh nồi bánh",
@@ -139,7 +212,15 @@
           "Nồi đồng to sôi lục bục. Từng tiếng. Thong thả. Lang Liêu nhóm thêm tí nháng, ngồi canh.",
           "Bánh tròn, bánh vuông, đều từ gạo.",
           "Ngoài trời sao rắc đầy sân. Đom đóm bay vào, tưởng là sao rơi xuống thăm."
-        ]
+        ],
+        "en": {
+          "caption": "Fire glowed on his hands; stars filled the sky.",
+          "paragraphs": [
+            "The great bronze pot bubbled and gurgled. One bubble at a time. Unhurried. Lang Lieu fed the fire a little more and sat to watch.",
+            "Round cake, square cake, both born of rice.",
+            "Outside, stars scattered across the yard. Fireflies drifted in, as if fallen stars had come visiting."
+          ]
+        }
       },
       {
         "title": "Dâng vua",
@@ -149,7 +230,14 @@
         "paragraphs": [
           "Ngày lễ, điện vua rực rỡ. Mâm cao, cỗ đầy, sơn son thếp vàng. Chim lạ, cá quý, ngọc sáng lấp lánh.",
           "Lang Liêu vào sau cùng. Chàng dâng một khay lam gỗ. Trên đó: một bánh vuông, một bánh tròn. Im ỉm."
-        ]
+        ],
+        "en": {
+          "caption": "High trays, full feasts... and one wooden tray.",
+          "paragraphs": [
+            "On festival day the palace blazed. High trays, full feasts, red lacquer and gold. Rare birds, precious fish, sparkling gems.",
+            "Lang Lieu entered last. He offered a plain wooden tray. On it: one square cake, one round cake. Quiet and humble."
+          ]
+        }
       },
       {
         "title": "Vua cắt bánh",
@@ -159,7 +247,14 @@
         "paragraphs": [
           "Vua cầm chiếc bánh vuông lên. Bóc lớp lá. Xì! Hơi nóng thoát ra. Cơm nếp xanh, đậu vàng, thịt nâu.",
           "Vua nếm. Quan nhìn. Cả điện lặng đi… rồi thơm thoáng khắp nơi. Vua gật đầu: “Ngon. Ngon lắm!”"
-        ]
+        ],
+        "en": {
+          "caption": "Fragrance filled the whole hall.",
+          "paragraphs": [
+            "The king picked up the square cake. Peeled back the leaves. Sss! Warm steam escaped. Green sticky rice, yellow beans, brown pork.",
+            "The king tasted. The mandarins watched. The whole hall went still... then fragrance drifted everywhere. The king nodded: “Delicious. Truly delicious!”"
+          ]
+        }
       },
       {
         "title": "Ý trong bánh",
@@ -171,7 +266,16 @@
           "Lang Liêu tâu: “Bánh vuông như Đất — có gạo, có đậu, có thịt, như Đất nuôi mình. Bánh tròn như Trời — xôi trắng, tròn đầy, như Trời che mình.”",
           "Bánh tròn, bánh vuông, đều từ gạo.",
           "Vua nghe, mắt ngân ngấn. Các hoàng tử cúi đầu. Lần đầu tiên, ai cũng thấy hạt gạo… to lạ."
-        ]
+        ],
+        "en": {
+          "caption": "“The square cake is Earth. The round cake is Heaven.”",
+          "paragraphs": [
+            "The king asked: “Child, what meaning is in these cakes?”",
+            "Lang Lieu answered: “The square cake is Earth — rice, beans and meat inside, as Earth feeds us. The round cake is Heaven — white sticky rice, round and full, as Heaven shelters us.”",
+            "Round cake, square cake, both born of rice.",
+            "The king listened, his eyes brimming. The princes bowed their heads. For the first time, everyone saw how... enormous a grain of rice could be."
+          ]
+        }
       },
       {
         "title": "Ngôi báu trao đi",
@@ -182,7 +286,15 @@
           "Vua đứng dậy. Chậm rãi. Ngài nói: “Hiểu hạt gạo, tức hiểu dân. Hiểu dân, tức xứng ngồi đây.”",
           "Ấn vàng trao qua tay Lang Liêu. Ấm. Nặng. Như nắm gạo hôm nào… mà to hơn thôi.",
           "Cả sân vỗ tay như mưa."
-        ]
+        ],
+        "en": {
+          "caption": "The throne went to the one who understood the rice grain.",
+          "paragraphs": [
+            "The king rose. Slowly. He said: “To understand the rice grain is to understand the people. To understand the people is to deserve this seat.”",
+            "The golden seal passed into Lang Lieu's hands. Warm. Heavy. Like that handful of rice... only bigger.",
+            "The whole courtyard clapped like rain."
+          ]
+        }
       },
       {
         "title": "Mỗi độ Tết về",
@@ -194,52 +306,97 @@
           "Bánh tròn, bánh vuông, đều từ lòng.",
           "Điều ngọt nhất trong hạt gạo, là đôi tay mình tự nấu lên.",
           "Hạt gạo nhà mình… cũng chạm được tới trời."
-        ]
+        ],
+        "en": {
+          "caption": "Every house wraps cakes, remembering Lang Lieu.",
+          "paragraphs": [
+            "From then on, every New Year, every house wraps cakes. Children wash the leaves, grandmother wraps, grandfather keeps the fire. The cake pot bubbles all night long.",
+            "Round cake, square cake, both born of the heart.",
+            "The sweetest thing inside a rice grain is the one your own two hands cook.",
+            "The rice from our own field... can reach all the way to the sky."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Mở truyện", "kind": "lược bớt",
+    {
+      "beat": "Mở truyện",
+      "kind": "lược bớt",
       "orig": "Bản dân gian giới thiệu vua Hùng thứ sáu có 18 hoàng tử, hoàn cảnh triều đình, lý do tìm người nối ngôi.",
       "pt": "Vào thẳng nắm gạo cuối mùa trong tay Lang Liêu — “Ấm ấm. Hương lúa non như cỏ mới cắt.”",
-      "note": "Quy tắc 1 (vật mồi mở đầu): bé cầm được món nhỏ trước khi nghe chuyện lớn. Bối cảnh 18 hoàng tử dồn vào một câu." },
-    { "beat": "Lời thách của vua", "kind": "giữ nút cốt",
+      "note": "Quy tắc 1 (vật mồi mở đầu): bé cầm được món nhỏ trước khi nghe chuyện lớn. Bối cảnh 18 hoàng tử dồn vào một câu."
+    },
+    {
+      "beat": "Lời thách của vua",
+      "kind": "giữ nút cốt",
       "orig": "“Lễ tế Trời Đất sắp đến, mỗi hoàng tử hãy tìm một món ăn thật ngon để dâng lên.”",
       "pt": "Giữ nguyên ý, tách câu ngắn, thêm hình ảnh “giọng khẽ như gió”.",
-      "note": "Giữ đúng đề bài trung tâm của truyện; chỉ đổi nhịp nói cho dễ nghe." },
-    { "beat": "Các anh săn của quý", "kind": "làm dịu",
+      "note": "Giữ đúng đề bài trung tâm của truyện; chỉ đổi nhịp nói cho dễ nghe."
+    },
+    {
+      "beat": "Các anh săn của quý",
+      "kind": "làm dịu",
       "orig": "Các hoàng tử lùng sơn hào hải vị, tranh dành của lạ, có tiếng ganh ghét nhau.",
       "pt": "Chỉ còn hình ảnh vui: “Ngựa chạy rầm rập, bụi bay tận mây.” — không ai xấu, chỉ vội.",
-      "note": "Quy tắc 6: không dựng anh em thù ghét; bé nghe xong vẫn thương cả nhà." },
-    { "beat": "Ngồi bờ ruộng", "kind": "thêm mới",
+      "note": "Quy tắc 6: không dựng anh em thù ghét; bé nghe xong vẫn thương cả nhà."
+    },
+    {
+      "beat": "Ngồi bờ ruộng",
+      "kind": "thêm mới",
       "orig": "Không có cảnh này — Lang Liêu buồn vì nghèo, được kể bằng lời người kể.",
       "pt": "Thêm cảnh chiều tà ngồi bờ ruộng, hỏi con cò: “Mình có gì để dâng vua nhỉ?”",
-      "note": "Câu hỏi thở (quy tắc 5) + cho cảnh vật làm bạn lắng nghe." },
-    { "beat": "Giấc mơ thần dạy", "kind": "giữ nút cốt",
+      "note": "Câu hỏi thở (quy tắc 5) + cho cảnh vật làm bạn lắng nghe."
+    },
+    {
+      "beat": "Giấc mơ thần dạy",
+      "kind": "giữ nút cốt",
       "orig": "Thần hiện lên bảo: “Hạt gạo tuy nhỏ mà quý, trong hạt gạo có Trời có Đất.”",
       "pt": "Giữ nguyên câu cửa miệng của thần; thêm “râu trắng, áo trắng, mắt sáng như đóm” và tiếng cười “khà khà”.",
-      "note": "Nút cốt quan trọng nhất giữ nguyên văn; chi tiết hình giúp bé nhớ." },
-    { "beat": "Cách làm bánh", "kind": "thêm mới",
+      "note": "Nút cốt quan trọng nhất giữ nguyên văn; chi tiết hình giúp bé nhớ."
+    },
+    {
+      "beat": "Cách làm bánh",
+      "kind": "thêm mới",
       "orig": "Bản dân gian chỉ nói “chàng lấy gạo làm bánh”.",
       "pt": "Ba trang minh bạch: đong gạo vo suối — đậu thịt lá dong — gói vuông, giã tròn, với tượng thanh “Rược! Thịch! Rút!”. ",
-      "note": "Quy tắc 4 (tượng thanh) + cho bé thấy món ăn làm từ đôi tay, không phải phép màu." },
-    { "beat": "Điệp khúc biến tấu", "kind": "thêm mới",
+      "note": "Quy tắc 4 (tượng thanh) + cho bé thấy món ăn làm từ đôi tay, không phải phép màu."
+    },
+    {
+      "beat": "Điệp khúc biến tấu",
+      "kind": "thêm mới",
       "orig": "Không có.",
       "pt": "“Bánh tròn, bánh vuông, đều từ gạo” (×2) → kết: “Bánh tròn, bánh vuông, đều từ lòng.”",
-      "note": "Nhịp ru xuyên truyện; chữ “gạo” hóa thành “lòng” ở câu kết — đúng quy tắc 3." },
-    { "beat": "Vua nếm và truyền ngôi", "kind": "giữ nút cốt",
+      "note": "Nhịp ru xuyên truyện; chữ “gạo” hóa thành “lòng” ở câu kết — đúng quy tắc 3."
+    },
+    {
+      "beat": "Vua nếm và truyền ngôi",
+      "kind": "giữ nút cốt",
       "orig": "Vua nếm bánh, khen ngon, hỏi ý nghĩa, Lang Liêu giảng Đất–Trời, vua truyền ngôi.",
       "pt": "Giữ đủ từng bước; thêm “ai cũng thấy hạt gạo… to lạ” và câu của vua “Hiểu hạt gạo, tức hiểu dân.”",
-      "note": "Câu vua nói là lời Leoz-Studio thêm để chốt moral bằng hình ảnh, không giảng đạo (quy tắc 10)." },
-    { "beat": "Kết — tục lệ Tết", "kind": "giữ nút cốt",
+      "note": "Câu vua nói là lời Leoz-Studio thêm để chốt moral bằng hình ảnh, không giảng đạo (quy tắc 10)."
+    },
+    {
+      "beat": "Kết — tục lệ Tết",
+      "kind": "giữ nút cốt",
       "orig": "“Từ đó dân gian nhớ ơn Lang Liêu, nhà nhà gói bánh chưng bánh giầy.”",
       "pt": "Thêm cảnh gia đình ba thế hệ gói bánh và hạt giống kết: “Hạt gạo nhà mình… cũng chạm được tới trời.”",
-      "note": "Quy tắc 7: câu mang theo đi ngủ, gắn với chính bếp nhà bé." }
+      "note": "Quy tắc 7: câu mang theo đi ngủ, gắn với chính bếp nhà bé."
+    }
   ],
   "seedSentence": "Hạt gạo nhà mình cũng chạm được tới trời.",
   "glossary": [
-    { "term": "lá dong", "note": "lá to xanh, dùng gói bánh chưng" },
-    { "term": "lạt giang", "note": "dây tre mềm, buộc bánh" },
-    { "term": "khay lam", "note": "mâm gỗ nông dân, quanh năm" }
+    {
+      "term": "lá dong",
+      "note": "lá to xanh, dùng gói bánh chưng"
+    },
+    {
+      "term": "lạt giang",
+      "note": "dây tre mềm, buộc bánh"
+    },
+    {
+      "term": "khay lam",
+      "note": "mâm gỗ nông dân, quanh năm"
+    }
   ]
 }

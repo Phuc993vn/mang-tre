@@ -39,7 +39,15 @@
           "Ngày xưa, có cậu bé tên Khoai. Cậu gầy mà khỏe, mắt sáng, bàn tay chai vì cầm cuốc. Cậu hiền và chăm, ở thuê cho bác phú ông đã ba năm.",
           "Một hạt cơm rơi xuống sân đá, lăn hai vòng, nằm im. Cậu Khoai nhặt lên, thổi phù phù, để dành cho bữa sáng. Đó là bữa cơm cuối cùng của ba năm làm công.",
           "Ba năm ấy, gà chưa kịp gáy thì cậu đã gánh nước. Trưa nắng đổ lửa, cậu vẫn cày. Tối trâu ngủ trước, cậu ngủ sau. Còn bác phú ông ngồi trong nhà, đếm những đồng tiền tròn vo, tròn vo."
-        ]
+        ],
+        "en": {
+          "caption": "Three years of work — sun above, rain below.",
+          "paragraphs": [
+            "Once upon a time there was a boy named Khoai. He was thin but strong, with bright eyes and calloused hands from holding a hoe. Kind and hard-working, he had worked for the rich farmer for three years.",
+            "A grain of rice fell on the stone yard, rolled twice, and lay still. Khoai picked it up, blew on it, and saved it for breakfast. That was the last meal of three years of work.",
+            "In those three years, he carried water before the rooster crowed. He ploughed under the burning noon sun. He went to sleep after the buffalo. And the rich farmer sat inside, counting his round, round coins."
+          ]
+        }
       },
       {
         "title": "Ba đồng xu",
@@ -50,7 +58,15 @@
           "Cuối năm, cậu đến xin công. Bác phú ông vuốt râu: “Ba năm cậu ăn no, ngủ ấm. Tôi cho cậu thêm ba bữa cơm chiều nay, và ba đồng xu. Về đi.”",
           "Ba đồng xu nằm trong lòng bàn tay, còn ấm. Cậu chào bác, vác chiếc gậy tre, về thăm mẹ. Gió qua bờ tre, xào xạc.",
           "Tre ơi, tre đợi ai? — Tre đợi cậu Khoai về."
-        ]
+        ],
+        "en": {
+          "caption": "Three coins lay warm in his palm.",
+          "paragraphs": [
+            "At year's end, he came to ask for his pay. The rich farmer stroked his beard: “For three years you ate well and slept warm. I'll give you three more dinners tonight — and three coins. Now go home.”",
+            "Three coins lay warm in his palm. Khoai bowed, shouldered his bamboo staff, and set off to visit his mother. The wind rustled through the bamboo grove.",
+            "Bamboo, bamboo, waiting for whom? — Waiting for Khoai to come home."
+          ]
+        }
       },
       {
         "title": "Gõ cửa lần một",
@@ -59,7 +75,13 @@
         "caption": "Cậu chia ngay nửa nải cơm.",
         "paragraphs": [
           "Cổng làng vừa khép sau lưng, một ông lão tóc bạc đứng dưới nắng. “Cho tôi miếng cơm, con ơi.” Cậu chia ngay nửa nải cơm."
-        ]
+        ],
+        "en": {
+          "caption": "He shared half his rice at once.",
+          "paragraphs": [
+            "Just past the village gate, an old man with silver hair stood in the sun. “May I have a bite of rice, child?” Khoai shared half his rice at once."
+          ]
+        }
       },
       {
         "title": "Hai bàn tay nhẹ hềnh",
@@ -69,7 +91,14 @@
         "paragraphs": [
           "Đầu cầu, ông lão ấy lại đứng đó, áo vàng cam phất phơ. “Cho tôi miếng cơm nhé.” Cậu đưa nốt nửa nải, cộng thêm một đồng xu.",
           "Tới bến sông, trời sẫm như đổ mực. Ông lão ấy vẫn đứng đó, cười hiền. “Còn gì nữa không, con?” Cậu đặt vào tay ông hai đồng xu cuối. Hai bàn tay cậu nhẹ hềnh."
-        ]
+        ],
+        "en": {
+          "caption": "He gave three times, and gave away all three coins.",
+          "paragraphs": [
+            "At the bridge, the same old man stood again, his orange robe fluttering. “May I have a bite of rice, please?” Khoai gave the last half of the rice, plus one coin.",
+            "At the river bank, the sky turned ink-dark. The old man was still there, smiling gently. “Do you have anything left, child?” Khoai placed the last two coins in his hand. His own hands felt light as air."
+          ]
+        }
       },
       {
         "title": "Một hình bóng",
@@ -79,7 +108,14 @@
         "paragraphs": [
           "Bạn nhỏ nhìn kỹ đi: ba lần gặp, một hình bóng. Ông lão này đâu phải người thường đâu.",
           "Cậu về tay không mà bước chân thật nhẹ. Đói một bữa thì sao, mình còn đôi tay."
-        ]
+        ],
+        "en": {
+          "caption": "Three meetings, one same figure.",
+          "paragraphs": [
+            "Look closely, little friend: three meetings, one same figure. That old man was no ordinary man.",
+            "Khoai walked home empty-handed, but his steps were light. So what if he missed a meal — he still had two hands."
+          ]
+        }
       },
       {
         "title": "Cây tre trăm đốt",
@@ -89,7 +125,14 @@
         "paragraphs": [
           "Ông lão cười khà khà, dẫn cậu ra bờ tre. Trăng lên rồi. Một cây tre cao vót, thân vàng ánh, đốt nổi lên đều tăm tắp — đếm đi bạn: một, hai, ba... trăm đốt tròn đều.",
           "“Cây này con chặt về,” ông nói. “Cần gì, con chỉ cần hô: khắc nhập, khắc xuất.” Nói xong, ông bước vào vầng trăng, mất tăm."
-        ]
+        ],
+        "en": {
+          "caption": "One, two, three... a hundred even rounds.",
+          "paragraphs": [
+            "The old man chuckled and led him to the bamboo grove. The moon had risen. One bamboo tree towered high, its golden trunk marked with perfectly even rings — count them, friend: one, two, three... a hundred round rings.",
+            "“Cut this one down and take it home,” the old man said. “Whenever you need something, just call: khac nhap, khac xuat.” Then he stepped into the moonlight and vanished."
+          ]
+        }
       },
       {
         "title": "Cọt!",
@@ -99,7 +142,14 @@
         "paragraphs": [
           "Đêm đó, trong nhà tranh, cái bụng đói đánh trống. Cậu đặt cây tre xuống, run run hô: “Khắc nhập... khắc xuất!”",
           "Cọt! Một đốt tre hé mở như nắp rương. Bên trong: gạo mới trắng ngần, và một nén vàng bé xíu. Cậu múc đúng một bát gạo, khép đốt tre lại, nói lời cảm ơn."
-        ]
+        ],
+        "en": {
+          "caption": "Click! A bamboo ring opened like a chest lid.",
+          "paragraphs": [
+            "That night, in the little thatched house, his hungry stomach drummed. Khoai set the bamboo down and, trembling, called: “Khac nhap... khac xuat!”",
+            "Click! A bamboo ring opened like a chest lid. Inside: fresh white rice, and one tiny gold bar. He took just one bowl of rice, closed the ring, and said thank you."
+          ]
+        }
       },
       {
         "title": "Đúng một bát gạo",
@@ -108,7 +158,13 @@
         "caption": "Múc đúng một bát, nói lời cảm ơn.",
         "paragraphs": [
           "Tre ơi, tre nhớ ai? — Tre nhớ cậu vừa cho đi cả cơm lẫn xu."
-        ]
+        ],
+        "en": {
+          "caption": "Take one bowl, say thank you.",
+          "paragraphs": [
+            "Bamboo, bamboo, remembering whom? — Remembering the boy who gave away both rice and coins."
+          ]
+        }
       },
       {
         "title": "Tin lan như gió",
@@ -118,7 +174,14 @@
         "paragraphs": [
           "Tin cây tre biết hát lan nhanh như gió. Bác phú ông đem theo chìa khóa nhà, tờ giấy ruộng, rương tiền, và cả con trâu cày, đến gõ cửa cậu Khoai.",
           "“Cậu cho tôi cây tre, tôi cho cậu tất cả những thứ này!” Bác ôm chặt rương tiền, mắt sáng như hai đồng xu mới."
-        ]
+        ],
+        "en": {
+          "caption": "A whole house, a whole field — traded for one bamboo.",
+          "paragraphs": [
+            "News of the singing bamboo spread like wind. The rich farmer brought his house keys, his land papers, his money chest, even his ploughing buffalo, and knocked on Khoai's door.",
+            "“Give me that bamboo, and I'll give you all of this!” He hugged his money chest, eyes shining like two brand-new coins."
+          ]
+        }
       },
       {
         "title": "Đón mẹ về",
@@ -128,7 +191,14 @@
         "paragraphs": [
           "Cậu Khoai nhìn đống của cải, nhìn lại cây tre, rồi gật đầu. “Bác giữ gìn nó cho kỹ nhé.”",
           "Thế là cậu có nhà, có ruộng, có trâu. Cậu đón mẹ về, quét nhà, nhóm bếp. Khói bếp lên thẳng tắp, ấm cả một góc trời."
-        ]
+        ],
+        "en": {
+          "caption": "Kitchen smoke rose, warming a corner of the sky.",
+          "paragraphs": [
+            "Khoai looked at the riches, then at the bamboo, and nodded. “Please take good care of it.”",
+            "And so he had a house, a field, a buffalo. He brought his mother home, swept the floor, lit the stove. The smoke rose straight up, warming a corner of the sky."
+          ]
+        }
       },
       {
         "title": "Tre im",
@@ -138,7 +208,14 @@
         "paragraphs": [
           "Bác phú ông vác tre về, xếp sẵn mười cái rương trống ở cạnh. “Khắc nhập! Khắc xuất!” Tre im.",
           "Hô to hơn: “KHẮC NHẬP! KHẮC XUẤT!” Tre chỉ xào xạc lá, như đang cười nhỏ."
-        ]
+        ],
+        "en": {
+          "caption": "He shouted himself hoarse; the bamboo only rustled.",
+          "paragraphs": [
+            "The rich farmer carried the bamboo home and lined up ten empty chests beside it. “Khac nhap! Khac xuat!” The bamboo stayed silent.",
+            "Louder: “KHAC NHAP! KHAC XUAT!” The bamboo only rustled its leaves, as if giggling."
+          ]
+        }
       },
       {
         "title": "Nửa bao gạo",
@@ -148,7 +225,14 @@
         "paragraphs": [
           "Hô tới khản giọng, bác ngồi phịch xuống đất, ôm chặt cây tre. Mặt bác đỏ như vỏ gấc. Trong các đốt tre, chỉ có tiếng gió thổi",
           "Cậu Khoai nghe tin, xách nửa bao gạo sang cho bác. Bác ôm nồi cháo ấm, lặng đi rất lâu."
-        ]
+        ],
+        "en": {
+          "caption": "Give again, when someone has just lost.",
+          "paragraphs": [
+            "He shouted until his voice gave out, then flopped down and hugged the bamboo. His face turned red as a gac fruit. Inside the rings, only wind.",
+            "When Khoai heard the news, he brought half a sack of rice over. The rich farmer held the warm pot of porridge and went quiet for a very long time."
+          ]
+        }
       },
       {
         "title": "Chồi non",
@@ -157,7 +241,13 @@
         "caption": "Tre cũ nảy chồi, vườn xanh rì.",
         "paragraphs": [
           "Mùa sau, cây tre cũ nảy chồi. Chồi nào cũng mập mạp, xanh mướt. Vườn nhà cậu Khoai xanh rì một màu."
-        ]
+        ],
+        "en": {
+          "caption": "The old bamboo sprouted; the garden turned green.",
+          "paragraphs": [
+            "The next season, the old bamboo sprouted. Every shoot was plump and glossy green. Khoai's garden turned one fresh shade of green."
+          ]
+        }
       },
       {
         "title": "Bếp nuôi mẹ",
@@ -166,7 +256,13 @@
         "caption": "Ai qua đói thì cho bát cơm.",
         "paragraphs": [
           "Cậu mở bếp nuôi mẹ, ai qua đói thì cho bát cơm. Trẻ con trong làng đuổi nhau dưới tán tre, cười giòn như bánh đa."
-        ]
+        ],
+        "en": {
+          "caption": "Whoever passes by hungry gets a bowl of rice.",
+          "paragraphs": [
+            "He kept the stove warm for his mother, and anyone passing by hungry got a bowl of rice. The village children chased each other under the bamboo canopy, laughing crisp as rice crackers."
+          ]
+        }
       },
       {
         "title": "Tre ơi, tre về với ai?",
@@ -175,7 +271,13 @@
         "caption": "Tre về với người biết cho đi.",
         "paragraphs": [
           "Tre ơi, tre về với ai? — Tre về với người biết cho đi."
-        ]
+        ],
+        "en": {
+          "caption": "The bamboo returns to the one who knows how to give.",
+          "paragraphs": [
+            "Bamboo, bamboo, going home with whom? — Going home with the one who knows how to give."
+          ]
+        }
       },
       {
         "title": "Hạt cơm mình bớt ra",
@@ -184,7 +286,13 @@
         "caption": "Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra.",
         "paragraphs": [
           "Điều ngọt nhất trong đốt tre là hạt cơm mình bớt ra."
-        ]
+        ],
+        "en": {
+          "caption": "The sweetest thing inside the bamboo is the rice you shared.",
+          "paragraphs": [
+            "The sweetest thing inside the bamboo is the grain of rice you gave away."
+          ]
+        }
       }
     ]
   },

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Măng Tre — Tủ truyện cổ tích &amp; thiếu nhi</title>
+<title>Măng Tre Cổ Tích — Tủ truyện thiếu nhi hay cho bé</title>
 <meta name="description" content="Truyện cổ tích và truyện thiếu nhi kể lại bằng văn phong Leoz-Studio, có bản gốc để so sánh và tranh vẽ tay cho từng cảnh.">
-<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,18 +13,20 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body data-page="home">
+<div id="intro" class="intro" hidden>
+  <video id="intro-video" class="intro-video" muted playsinline preload="auto"></video>
+  <div class="intro-actions">
+    <button id="intro-sound" class="intro-btn" type="button" aria-label="Bật tiếng video">🔊 Tiếng</button>
+    <button id="intro-skip" class="intro-btn intro-btn--skip" type="button">Bỏ qua ⏭</button>
+  </div>
+  <div class="intro-progress"><span id="intro-bar"></span></div>
+</div>
 <a class="skip" href="#ke-sach">Đến kệ truyện</a>
 
 <header class="topbar">
   <a class="brand" href="./">
-    <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
-      <path d="M22 42 C20 30 20 22 22 10" stroke="#7FA07C" stroke-width="3.4" fill="none" stroke-linecap="round"/>
-      <path d="M22 16 C14 14 10 8 9 3 C17 4 21 9 22 15 Z" fill="#7FA07C"/>
-      <path d="M23 20 C30 19 35 14 36 9 C29 10 24 14 23 19 Z" fill="#5E8A63"/>
-      <circle cx="34" cy="33" r="6.5" fill="#F2B950"/>
-      <path d="M6 36 q4 -3 8 0 t8 0 t8 0 t8 0" stroke="#E07856" stroke-width="3" fill="none" stroke-linecap="round"/>
-    </svg>
-    <span class="brand-text">Măng Tre<small>tủ truyện cổ tích &amp; thiếu nhi</small></span>
+    <img class="brand-logo" src="assets/icons/logo.png" alt="Logo Măng Tre Cổ Tích">
+    <span class="brand-text">Măng Tre Cổ Tích<small>truyện thiếu nhi hay cho bé</small></span>
   </a>
   <nav class="topnav">
     <a href="#ke-sach">Kệ truyện</a>
@@ -53,13 +55,40 @@
     </div>
   </section>
 
+  <section class="hub" id="bang-dieu-khien" aria-labelledby="hub-title">
+    <h2 class="shelf-title" id="hub-title">Bé muốn làm gì hôm nay? <svg class="title-wave" viewBox="0 0 120 12" aria-hidden="true"><path d="M4 8 C24 2 40 10 60 6 S100 2 116 7" fill="none" stroke="#7FA07C" stroke-width="3.4" stroke-linecap="round"/></svg></h2>
+    <div class="hub-cards">
+      <a class="hub-card" href="#ke-sach"><span class="hub-ico">📖</span><strong>Đọc truyện</strong><small>kể liền mạch, có tranh</small></a>
+      <a class="hub-card" href="night.html"><span class="hub-ico">🌙</span><strong>Đêm ngon giấc</strong><small>playlist ru ngủ + hẹn giờ</small></a>
+      <a class="hub-card" href="sky.html"><span class="hub-ico">🌌</span><strong>Bầu trời sự tích</strong><small>chạm chòm sao nghe chuyện</small></a>
+      <a class="hub-card" href="#den-long"><span class="hub-ico">🏮</span><strong>Đèn lồng của con</strong><small>dãy 7 ngày thắp sáng</small></a>
+      <a class="hub-card" href="#ke-sach" data-goto-reader="learn"><span class="hub-ico">🔤</span><strong>Tập đọc</strong><small>chữ to + thước đọc ấm</small></a>
+      <a class="hub-card" href="night.html"><span class="hub-ico">🎧</span><strong>Radio tắt đèn</strong><small>sóng âm + đồng hồ cát</small></a>
+    </div>
+  </section>
+
   <section class="shelf" id="ke-sach" aria-labelledby="shelf-title">
     <h2 class="shelf-title" id="shelf-title">Kệ truyện <svg class="title-wave" viewBox="0 0 120 12" aria-hidden="true"><path d="M4 8 C24 2 40 10 60 6 S100 2 116 7" fill="none" stroke="#C96B84" stroke-width="3.4" stroke-linecap="round"/></svg></h2>
     <p class="shelf-note">Bấm vào một cuốn để đọc — trong trang đọc có nút <em>so sánh gốc ↔ Leoz-Studio</em>.</p>
+    <div class="feel-filter" id="feel-filter" role="group" aria-label="Lọc theo dấu cảm xúc của bé">
+      <button class="feel-chip is-on" data-feel="">Tất cả</button>
+      <button class="feel-chip" data-feel="warm">🧣 Ấm áp</button>
+      <button class="feel-chip" data-feel="wow">😲 Bất ngờ</button>
+      <button class="feel-chip" data-feel="thrill">🫣 Hồi hộp</button>
+      <button class="feel-chip" data-feel="funny">😄 Buồn cười</button>
+      <button class="feel-chip" data-feel="again">🔁 Muốn nghe lại</button>
+    </div>
     <div class="cards" id="cards">
       <div class="card card--skeleton" aria-hidden="true"><div class="card-cover"></div><div class="card-lines"></div></div>
       <div class="card card--skeleton" aria-hidden="true"><div class="card-cover"></div><div class="card-lines"></div></div>
     </div>
+  </section>
+
+  <section class="lanterns" id="den-long" aria-labelledby="lantern-title">
+    <h2 class="shelf-title" id="lantern-title">🏮 Đèn lồng đọc sách của bé <svg class="title-wave" viewBox="0 0 120 12" aria-hidden="true"><path d="M4 8 C24 2 40 10 60 6 S100 2 116 7" fill="none" stroke="#F2B950" stroke-width="3.4" stroke-linecap="round"/></svg></h2>
+    <p class="shelf-note">Mỗi ngày nghe hoặc đọc một truyện sẽ thắp sáng thêm một đèn — đủ 7 đèn là cả tuần đầy ắp chuyện hay. Không phạt, không mất đèn, nghỉ ngày nào cũng vẫn vui vẻ thắp lại.</p>
+    <div class="lantern-row" id="lantern-row"></div>
+    <p class="lantern-stars" id="lantern-stars"></p>
   </section>
 
   <section class="Leoz-Studio-strip" id="Leoz-Studio-la-gi">
@@ -78,11 +107,12 @@
 
 <footer class="footer">
   <div class="footer-inner">
-    <p><strong>Măng Tre</strong> — truyện viết lại bằng văn phong Leoz-Studio · tranh minh họa vẽ tay dạng vec-tơ · chạy hoàn toàn tại máy bạn.</p>
+    <p><strong>Măng Tre Cổ Tích</strong> — truyện viết lại bằng văn phong Leoz-Studio · tranh minh họa vẽ tay dạng vec-tơ · chạy hoàn toàn tại máy bạn.</p>
     <p>Nguồn truyện: dân gian truyền miệng Việt Nam · H.C. Andersen bản 1888 (public domain). Không sao chép văn bản của nhà xuất bản nào.</p>
   </div>
 </footer>
 
+<script src="intro.js"></script>
 <script src="app.js" type="module"></script>
 </body>
 </html>

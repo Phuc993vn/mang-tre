@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đọc truyện — Măng Tre Cổ Tích</title>
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="reader" class="rd-body">
+
+<div id="rd-stage" class="rd-stage" aria-live="polite">
+  <div class="rd-panel" id="rd-panel-a" hidden></div>
+  <div class="rd-panel" id="rd-panel-b" hidden></div>
+  <div class="rd-ruler" id="rd-ruler" hidden></div>
+
+  <button class="rd-tap rd-tap--prev" id="rd-prev" aria-label="Khung trước">‹</button>
+  <button class="rd-tap rd-tap--next" id="rd-next" aria-label="Khung sau">›</button>
+</div>
+
+<header class="rd-bar">
+  <a class="rd-home" href="./" aria-label="Về tủ truyện">🏠</a>
+  <strong class="rd-title" id="rd-title">…</strong>
+  <span class="rd-count" id="rd-count"></span>
+  <div class="rd-bar-actions">
+    <button id="rd-play" class="rd-ico" title="Đọc to (AI kể chuyện)">🔊</button>
+    <button id="rd-auto" class="rd-ico rd-ico--off" title="Tự chuyển khung theo nhịp đọc">⏭️</button>
+    <button id="rd-lang" class="rd-chip">VI</button>
+    <button id="rd-learn" class="rd-chip" title="Chế độ tập đọc: chữ to, thước đọc màu ấm">🔤 Tập đọc</button>
+    <button id="rd-roles" class="rd-chip rd-chip--off" title="AI kể phân vai nhân vật">🎭 Phân vai</button>
+    <button id="rd-mixer" class="rd-chip" title="Âm thanh & nhạc nền">🎵 Âm thanh</button>
+    <button id="rd-along" class="rd-chip" title="Bé đọc cùng AI">🎤 Đọc cùng bé</button>
+    <a id="rd-open" class="rd-chip" href="#">Trang truyện ↗</a>
+  </div>
+</header>
+
+<div class="rd-progress"><span id="rd-bar-fill"></span></div>
+
+<!-- Bộ trộn âm thanh -->
+<div class="rd-mixer-pop" id="rd-mixer-pop" hidden>
+  <h3>🎵 Âm thanh & nhạc nền</h3>
+  <div class="rd-mixer-row"><span>🌧️ Mưa đêm</span><input type="range" min="0" max="1" step="0.05" data-amb="rain"><button class="rd-amb-tgl" data-tgl="rain">Bật</button></div>
+  <div class="rd-mixer-row"><span>🌲 Gió rừng</span><input type="range" min="0" max="1" step="0.05" data-amb="forest"><button class="rd-amb-tgl" data-tgl="forest">Bật</button></div>
+  <div class="rd-mixer-row"><span>🎼 Nhạc ru êm</span><input type="range" min="0" max="1" step="0.05" data-amb="lullaby"><button class="rd-amb-tgl" data-tgl="lullaby">Bật</button></div>
+  <label class="rd-mixer-sfx"><input type="checkbox" id="rd-sfx-on" checked> Hiệu ứng theo cảnh (gió, mưa, tiếng chim…)</label>
+</div>
+
+<!-- Đọc cùng bé -->
+<div class="rd-along-pop" id="rd-along-pop" hidden>
+  <h3>🎤 Bé đọc cùng AI</h3>
+  <p class="rd-along-tip">AI đọc mẫu một câu, rồi đến lượt bé đọc lại nhé!</p>
+  <p class="rd-along-sentence" id="rd-along-sentence">…</p>
+  <div class="rd-along-actions">
+    <button id="rd-along-model" class="rd-btn">Nghe AI đọc mẫu</button>
+    <button id="rd-along-mic" class="rd-btn rd-btn--main">🎙️ Đến lượt bé</button>
+    <button id="rd-along-done" class="rd-btn" hidden>Con đọc xong rồi!</button>
+  </div>
+  <p class="rd-along-cheer" id="rd-along-cheer" aria-live="polite"></p>
+  <div class="rd-along-stars" id="rd-along-stars" aria-label="Sao bé nhận được"></div>
+  <button class="rd-x" id="rd-along-x" aria-label="Đóng">✕</button>
+</div>
+
+<!-- Dấu cảm xúc cuối truyện -->
+<div class="rd-sticker-pop" id="rd-sticker-pop" hidden>
+  <h3>Con thấy truyện này thế nào ạ?</h3>
+  <div class="rd-stickers" id="rd-stickers">
+    <button data-feel="warm">🧣 <span>Ấm áp</span></button>
+    <button data-feel="wow">😲 <span>Bất ngờ</span></button>
+    <button data-feel="thrill">🫣 <span>Hồi hộp</span></button>
+    <button data-feel="funny">😄 <span>Buồn cười</span></button>
+    <button data-feel="again">🔁 <span>Muốn nghe lại</span></button>
+  </div>
+  <p class="rd-sticker-note" id="rd-sticker-note"></p>
+  <button class="rd-x" id="rd-sticker-x" aria-label="Đóng">✕</button>
+</div>
+
+<div class="rd-toast" id="rd-toast" hidden></div>
+
+<script type="module" src="reader.js"></script>
+</body>
+</html>

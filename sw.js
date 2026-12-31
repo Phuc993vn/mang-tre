@@ -1,8 +1,14 @@
 /* Măng Tre — service worker nhẹ: cache tài sản, mạng trước cho nội dung */
-const CACHE = 'mangtre-v4';
+const CACHE = 'mangtre-v5';
 const ASSETS = [
   './',
   'index.html',
+  'assets/icons/logo.png',
+  'assets/icons/logo-192.png',
+  'intro.js',
+  'reader.html', 'reader.js', 'sfx.js',
+  'night.html', 'night.js',
+  'sky.html', 'sky.js',
   'story.html',
   'styles.css',
   'app.js',

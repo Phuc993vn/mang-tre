@@ -34,7 +34,15 @@
           "Ngày xưa, dưới biển có chú Rồng tên Lạc Long Quân. Áo chú xanh màu nước, viền vảy bạc. Chú hiền, hay giúp dân chài. Trên núi có nàng Âu Cơ. Áo hồng như hoa đào, tóc đen dài. Nàng dịu dàng, dạy dân trồng dâu.",
           "Rừng thông có một cái nôi kỳ lạ. Nôi tròn, trắng, mỏng như tằm quấn.",
           "Nôi nằm giữa rừng thông, phơi nắng gió. Và… nôi phát sáng nhẹ."
-        ]
+        ],
+        "en": {
+          "caption": "A strange cradle made of silk.",
+          "paragraphs": [
+            "Long ago, beneath the sea, there was a Dragon named Lac Long Quan. His robe was the blue of water, hemmed with silver scales. He was kind and always helped the fishing folk. On the mountain lived Au Co. Her robe was pink as peach blossom, her black hair long. She was gentle, and taught the people to plant mulberries.",
+            "In the pine forest lay a strange cradle. Round, white, thin as wrapped silk.",
+            "The cradle rested among the pines, bathed in sun and wind. And... it glowed, ever so softly."
+          ]
+        }
       },
       {
         "title": "Người của biển",
@@ -44,7 +52,14 @@
         "paragraphs": [
           "Biển có Lạc Long Quân. Chàng rồng hiền, áo xanh màu nước.",
           "Sóng to, chàng dẹp. Dân chài thiếu cá, chàng chỉ chỗ thuyền ra."
-        ]
+        ],
+        "en": {
+          "caption": "The sea had a gentle dragon.",
+          "paragraphs": [
+            "The sea had Lac Long Quan. A kind dragon in water-blue robes.",
+            "When waves rose, he calmed them. When fishers came home empty, he showed them where to sail."
+          ]
+        }
       },
       {
         "title": "Người của núi",
@@ -54,7 +69,14 @@
         "paragraphs": [
           "Núi có Âu Cơ. Nàng tiên dịu dàng, áo hồng như hoa đào.",
           "Nàng dạy trồng dâu, nuôi tằm. Kén trắng như những vì sao nhỏ."
-        ]
+        ],
+        "en": {
+          "caption": "The mountain had a gentle fairy.",
+          "paragraphs": [
+            "The mountain had Au Co. A gentle fairy in a peach-blossom robe.",
+            "She taught planting mulberries and raising silkworms. The white cocoons glimmered like little stars."
+          ]
+        }
       },
       {
         "title": "Gặp nhau nơi bờ biển",
@@ -64,7 +86,14 @@
         "paragraphs": [
           "Một sớm, chàng rồng ghé bờ. Nàng tiên đang nhặt vỏ ốc.",
           "Hai người nói chuyện từ trưa tới tối. Sóng hát nền mãi. Mây cũng dừng nghe."
-        ]
+        ],
+        "en": {
+          "caption": "The waves sang. The clouds stood still.",
+          "paragraphs": [
+            "One morning, the dragon came ashore. The fairy was gathering shells.",
+            "They talked from noon till dusk. The waves sang on and on. The clouds stopped to listen."
+          ]
+        }
       },
       {
         "title": "Đám cưới bên sóng",
@@ -74,7 +103,14 @@
         "paragraphs": [
           "Rồi hai người thành một nhà. Dân làng đắp bếp, treo dây hoa.",
           "Nhà thì một. Mà quê thì hai: cha thuộc biển, mẹ thuộc non."
-        ]
+        ],
+        "en": {
+          "caption": "One home, two homelands: mountain and sea.",
+          "paragraphs": [
+            "Then the two became one family. The villagers built a hearth and hung flower strings.",
+            "One home indeed. But two homelands: his was the sea, hers the mountain."
+          ]
+        }
       },
       {
         "title": "Bọc trăm trứng",
@@ -85,7 +121,15 @@
           "Âu Cơ sinh ra một bọc tròn. Trong đó… một trăm chiếc trứng ngà.",
           "Hai người ủ bọc bằng hơi ấm. Ngày đếm, đêm cũng đếm.",
           "Lên non xuống biển, một nhà trăm anh."
-        ]
+        ],
+        "en": {
+          "caption": "A little cradle... too many to count.",
+          "paragraphs": [
+            "Au Co gave birth to a round bundle. Inside... one hundred ivory eggs.",
+            "The two of them kept the bundle warm with their breath. Counting by day, counting by night.",
+            "Up mountains, down seas — one family, one hundred little ones."
+          ]
+        }
       },
       {
         "title": "Trăm tiếng cười",
@@ -95,7 +139,14 @@
         "paragraphs": [
           "Bọc nở ra. Một trăm em bé khỏe re.",
           "Tiếng cười như gió mùa. Cỏ dưới chân cũng nhuận màu."
-        ]
+        ],
+        "en": {
+          "caption": "One, two... one hundred babies!",
+          "paragraphs": [
+            "The bundle opened. One hundred healthy babies.",
+            "Their laughter sounded like a passing breeze. Even the grass beneath them turned lush."
+          ]
+        }
       },
       {
         "title": "Trẻ lớn nhanh",
@@ -105,7 +156,14 @@
         "paragraphs": [
           "Trẻ lớn như tre lên. Nhà ở chật dần.",
           "Em thì mê sóng. Em thì mê mây. Ai cũng có một chút núi, một chút biển."
-        ]
+        ],
+        "en": {
+          "caption": "The children grew day by day.",
+          "paragraphs": [
+            "The children grew like bamboo shoots. The house grew crowded.",
+            "Some loved the waves. Some loved the clouds. Each carried a bit of mountain, a bit of sea."
+          ]
+        }
       },
       {
         "title": "Chuyện khó nói",
@@ -116,7 +174,15 @@
           "Một đêm, hai người ngồi nói chuyện khó.",
           "Chàng: “Mình thuộc biển.” Nàng: “Mình thuộc non.”",
           "Ở chung một chỗ, thì một người luôn nhớ quê."
-        ]
+        ],
+        "en": {
+          "caption": "“The sea calls me... the mountain calls me...”",
+          "paragraphs": [
+            "One night, the two of them sat down to a hard talk.",
+            "He said: “I belong to the sea.” She said: “I belong to the mountain.”",
+            "Living in just one place would leave one of them always missing home."
+          ]
+        }
       },
       {
         "title": "Chia hai ngả",
@@ -128,7 +194,16 @@
           "Năm mươi em theo cha về biển. Năm mươi em theo mẹ lên non.",
           "Lên non xuống biển, mỗi ngả một phương.",
           "Không phải xa lìa. Là cùng sống, mỗi người ở quê mình."
-        ]
+        ],
+        "en": {
+          "caption": "Fifty to the sea. Fifty to the mountains.",
+          "paragraphs": [
+            "The two agreed on a plan: they would split up and share.",
+            "Fifty children followed Father back to the sea. Fifty followed Mother up the mountains.",
+            "Up mountains, down seas — each to their own homeland.",
+            "Not a separation. A way of living — each in the land they loved."
+          ]
+        }
       },
       {
         "title": "Học sóng, học thuyền",
@@ -138,7 +213,14 @@
         "paragraphs": [
           "Ở biển, cha dạy buộc buồm, đọc mây.",
           "Gió chở thuyền đi xa. Cá đầy khoang. Vai em rắn như dây thừng."
-        ]
+        ],
+        "en": {
+          "caption": "The sea taught strength.",
+          "paragraphs": [
+            "By the sea, Father taught them to tie sails and read the clouds.",
+            "The wind carried boats far out. Fish filled the hulls. Their shoulders grew strong as rope."
+          ]
+        }
       },
       {
         "title": "Học lúa, học chim",
@@ -148,7 +230,14 @@
         "paragraphs": [
           "Ở non, mẹ dạy ướp giống, chờ mưa.",
           "Lúa lên chậm mà chắc. Chim rừng dạy tiếng hay cho trẻ."
-        ]
+        ],
+        "en": {
+          "caption": "The mountains taught patience.",
+          "paragraphs": [
+            "On the mountain, Mother taught them to soak seeds and wait for rain.",
+            "The rice rose slowly but surely. The forest birds taught the children lovely songs."
+          ]
+        }
       },
       {
         "title": "Nhìn nhau từ xa",
@@ -159,7 +248,15 @@
           "Chiều nào, em núi cũng chỉ tay ra xa.",
           "Mẹ nói: “Kia, nhà em con. Biển ấy.”",
           "Biển kia, em bò đang thả buồm qua sóng."
-        ]
+        ],
+        "en": {
+          "caption": "“Look — that's my siblings' home.”",
+          "paragraphs": [
+            "Every evening, a mountain child would point far away.",
+            "Mother would say: “There — that's your siblings' home. That's the sea.”",
+            "Out at that sea, a little brother was sailing through the waves."
+          ]
+        }
       },
       {
         "title": "Quà qua lại",
@@ -169,7 +266,14 @@
         "paragraphs": [
           "Cháu biển gửi muối lên núi. Cháu núi gửi măng xuống biển.",
           "Gặp nhau ở chân đèo, ai cũng gọi: “Em! Anh!”"
-        ]
+        ],
+        "en": {
+          "caption": "Salt went up; bamboo shoots went down.",
+          "paragraphs": [
+            "Two groups of people met at the foot of the pass — blue robes and pink robes — trading baskets of white salt and bamboo shoots, laughing, shaking hands, while a little one sat on a rock showing off chestnuts.",
+            "Sunlight through the trees dotted everything gold."
+          ]
+        }
       },
       {
         "title": "Ngày hẹn về bãi cũ",
@@ -180,7 +284,15 @@
           "Ngày hẹn, cả trăm về đúng bãi cát cũ.",
           "Lửa lớn lên. Vòng múa rộng mãi. Tiếng “em ơi, anh ơi” rộn rã.",
           "Lên non xuống biển, vẫn một mái nhà."
-        ]
+        ],
+        "en": {
+          "caption": "One hundred people kept their promise.",
+          "paragraphs": [
+            "On the appointed day, all one hundred returned to the same old beach.",
+            "A bonfire rose. The dance circle widened and widened. “Brother! Sister!” rang through the air.",
+            "Up mountains, down seas — still one home."
+          ]
+        }
       },
       {
         "title": "Người Việt mình",
@@ -191,24 +303,89 @@
           "Từ đó, người Việt mình ở khắp non và biển.",
           "Con diều đầu đê bay cao. Trên diều, bé vẽ rồng và chim tiên.",
           "Ở hai đầu non biển, vẫn nghe nhau thở."
-        ]
+        ],
+        "en": {
+          "caption": "Children of the Dragon, grandchildren of the Fairy — that's us.",
+          "paragraphs": [
+            "From then on, the people of Vietnam lived across mountains and seas.",
+            "A kite rose high over the dike. On the kite, a child had drawn a dragon and a fairy.",
+            "From the two ends of mountain and sea, we can still hear each other breathe."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Thân thế hai nhân vật", "kind": "giữ", "orig": "Lạc Long Quân thần rồng biển, Âu Cơ tiên núi", "pt": "Chàng rồng hiền áo xanh biển, nàng tiên áo hồng đào", "note": "Trang phục cố định màu để tranh nhất quán." },
-    { "beat": "Cách gặp gỡ", "kind": "đổi giọng kể", "orig": "Kể ngắn: gặp nhau, nên duyên", "pt": "Gặp nhau buổi sáng bờ biển, nói chuyện từ trưa tới tối", "note": "Cho trẻ cảm được tình cảm nảy nở tự nhiên." },
-    { "beat": "Bọc trăm trứng", "kind": "giữ", "orig": "Âu Cơ sinh bọc trăm trứng, ấp nở trăm con", "pt": "Bọc tròn trắng ngà, hai người ủ ấm, đếm ngày đêm", "note": "Giữ chi tiết kỳ ảo đặc trưng của truyền thuyết." },
-    { "beat": "Lý do chia con", "kind": "giữ", "orig": "Cha thuộc nước, mẹ thuộc núi, khó ở chung", "pt": "“Ở chung một chỗ, thì một người luôn nhớ quê”", "note": "Diễn đạt nhẹ, không ai có lỗi." },
-    { "beat": "Chia hai ngả", "kind": "giữ", "orig": "Năm mươi theo cha, năm mươi theo mẹ", "pt": "Như gốc, thêm câu “không phải xa lìa”", "note": "Gọt bớt nỗi buồn chia ly cho bé." },
-    { "beat": "Quà qua lại", "kind": "thêm", "orig": "Không có — hai bên hẹn giúp đỡ nhau", "pt": "Muối lên núi, măng xuống biển, gặp nhau chân đèo", "note": "Biến lời hẹn thành hình ảnh đời thường." },
-    { "beat": "Ngày sum họp", "kind": "thêm", "orig": "Không có", "pt": "Ngày hẹn trăm người về bãi cũ, đốt lửa múa vòng", "note": "Cho điệp khúc kết một khoảnh khắc ấm." },
-    { "beat": "Câu kết danh xưng", "kind": "giữ", "orig": "Người Việt tự hào là con Rồng cháu Tiên", "pt": "Con diều vẽ rồng và chim tiên bay trên đê", "note": "Đổi lời khẳng định thành hình ảnh bé tự nhận diện." }
+    {
+      "beat": "Thân thế hai nhân vật",
+      "kind": "giữ",
+      "orig": "Lạc Long Quân thần rồng biển, Âu Cơ tiên núi",
+      "pt": "Chàng rồng hiền áo xanh biển, nàng tiên áo hồng đào",
+      "note": "Trang phục cố định màu để tranh nhất quán."
+    },
+    {
+      "beat": "Cách gặp gỡ",
+      "kind": "đổi giọng kể",
+      "orig": "Kể ngắn: gặp nhau, nên duyên",
+      "pt": "Gặp nhau buổi sáng bờ biển, nói chuyện từ trưa tới tối",
+      "note": "Cho trẻ cảm được tình cảm nảy nở tự nhiên."
+    },
+    {
+      "beat": "Bọc trăm trứng",
+      "kind": "giữ",
+      "orig": "Âu Cơ sinh bọc trăm trứng, ấp nở trăm con",
+      "pt": "Bọc tròn trắng ngà, hai người ủ ấm, đếm ngày đêm",
+      "note": "Giữ chi tiết kỳ ảo đặc trưng của truyền thuyết."
+    },
+    {
+      "beat": "Lý do chia con",
+      "kind": "giữ",
+      "orig": "Cha thuộc nước, mẹ thuộc núi, khó ở chung",
+      "pt": "“Ở chung một chỗ, thì một người luôn nhớ quê”",
+      "note": "Diễn đạt nhẹ, không ai có lỗi."
+    },
+    {
+      "beat": "Chia hai ngả",
+      "kind": "giữ",
+      "orig": "Năm mươi theo cha, năm mươi theo mẹ",
+      "pt": "Như gốc, thêm câu “không phải xa lìa”",
+      "note": "Gọt bớt nỗi buồn chia ly cho bé."
+    },
+    {
+      "beat": "Quà qua lại",
+      "kind": "thêm",
+      "orig": "Không có — hai bên hẹn giúp đỡ nhau",
+      "pt": "Muối lên núi, măng xuống biển, gặp nhau chân đèo",
+      "note": "Biến lời hẹn thành hình ảnh đời thường."
+    },
+    {
+      "beat": "Ngày sum họp",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Ngày hẹn trăm người về bãi cũ, đốt lửa múa vòng",
+      "note": "Cho điệp khúc kết một khoảnh khắc ấm."
+    },
+    {
+      "beat": "Câu kết danh xưng",
+      "kind": "giữ",
+      "orig": "Người Việt tự hào là con Rồng cháu Tiên",
+      "pt": "Con diều vẽ rồng và chim tiên bay trên đê",
+      "note": "Đổi lời khẳng định thành hình ảnh bé tự nhận diện."
+    }
   ],
   "seedSentence": "Ở hai đầu non biển, vẫn nghe nhau thở.",
   "glossary": [
-    { "term": "bọc trứng", "note": "tổ trứng nằm chung trong một lớp màng mềm" },
-    { "term": "kén tằm", "note": "tổ tằm nhả tơ để hóa bướm, lấy tơ dệt lụa" },
-    { "term": "đèo", "note": "chỗ thấp của núi để đường đi xuyên qua" }
+    {
+      "term": "bọc trứng",
+      "note": "tổ trứng nằm chung trong một lớp màng mềm"
+    },
+    {
+      "term": "kén tằm",
+      "note": "tổ tằm nhả tơ để hóa bướm, lấy tơ dệt lụa"
+    },
+    {
+      "term": "đèo",
+      "note": "chỗ thấp của núi để đường đi xuyên qua"
+    }
   ]
 }

@@ -33,7 +33,15 @@
           "Làng này có ông Cóc. Lưng nâu vàng, bụng trắng kem, mắt tròn như hai hạt nhãn. Ông hay đội chiếc lá sen, và kêu oàm oàm rất to.",
           "Bờ ao có một chiếc lá sen. Ngày nào cũng xòe xanh.",
           "Nay lá cuốn lại như cái ô cũ. Vì sao nhỉ?"
-        ]
+        ],
+        "en": {
+          "caption": "The green umbrella... had curled up.",
+          "paragraphs": [
+            "This village had Mr. Toad. Brown-gold back, cream belly, round eyes like two longan seeds. He liked to wear a lotus leaf for a hat, and he croaked very, very loudly.",
+            "By the pond lived a lotus leaf. Every day it spread out green.",
+            "Today the leaf had curled up like an old umbrella. Why, I wonder?"
+          ]
+        }
       },
       {
         "title": "Ao cạn",
@@ -43,7 +51,14 @@
         "paragraphs": [
           "Ao cạn dần. Nước chỉ còn một vũng nhỏ giữa lòng.",
           "Cá chúi đầu chung một chỗ. Cóc nhìn mà thắt lòng."
-        ]
+        ],
+        "en": {
+          "caption": "The pond dried. One last tiny puddle.",
+          "paragraphs": [
+            "The pond dried little by little. Only one small puddle remained in the middle.",
+            "The fish all huddled in that one spot. Toad watched, heart tightening."
+          ]
+        }
       },
       {
         "title": "Cóc họp bạn",
@@ -53,7 +68,14 @@
         "paragraphs": [
           "Cóc gọi cả vào: ong, cua, gà ô, chó vàng.",
           "“Mưa không xuống thì bạn cá khó ở. Mình lên hỏi trời nhé?” Cả nhóm gật liền."
-        ]
+        ],
+        "en": {
+          "caption": "“We must go ask the Sky!”",
+          "paragraphs": [
+            "Toad called everyone: Bee, Crab, Black Rooster, Yellow Dog.",
+            "“If no rain comes, our fish friends will suffer. Shall we go ask the Sky?” The whole team nodded at once."
+          ]
+        }
       },
       {
         "title": "Mỗi bạn một việc",
@@ -64,7 +86,15 @@
           "Ong mang tiếng vù vù. Cua mang chiếc kìm bóc lá.",
           "Gà ô mang giọng gáy sáng. Chó vàng mang cái mũi thính.",
           "Đoàn nhỏ lên đường, bóng dài trên đường làng."
-        ]
+        ],
+        "en": {
+          "caption": "Every friend brought a talent.",
+          "paragraphs": [
+            "Bee brought a vvv of a buzz. Crab brought his leaf-cutting claws.",
+            "Black Rooster brought his morning crow. Yellow Dog brought his clever nose.",
+            "The little troop set out, shadows stretching long down the village road."
+          ]
+        }
       },
       {
         "title": "Qua đồi cỏ",
@@ -74,7 +104,14 @@
         "paragraphs": [
           "Đồi cỏ cao quá đầu. Cóc nhảy trước. Bạn theo sau.",
           "Nghỉ miếng cơm nắm. Uống hớp nước chua. Rồi đi tiếp."
-        ]
+        ],
+        "en": {
+          "caption": "A long road. But every foot kept walking.",
+          "paragraphs": [
+            "The grass hill rose higher than their heads. Toad hopped ahead. The friends followed.",
+            "They rested on rice balls. Sipped sour water. Then walked on."
+          ]
+        }
       },
       {
         "title": "Cổng mây trên đỉnh",
@@ -84,7 +121,14 @@
         "paragraphs": [
           "Đỉnh núi chạm mây. Ở đó có một cánh cổng trắng.",
           "Cổng im ỉm. Cóc bước tới, gõ thử. Cốc cốc!"
-        ]
+        ],
+        "en": {
+          "caption": "There it was — the cloud gate!",
+          "paragraphs": [
+            "The mountaintop touched the clouds. There stood a white gate.",
+            "The gate was silent. Toad stepped up and knocked. Knock knock!"
+          ]
+        }
       },
       {
         "title": "Cổng vẫn im",
@@ -94,7 +138,14 @@
         "paragraphs": [
           "Cốc cốc thêm lần nữa. Cổng vẫn im.",
           "Gió ù ù ngang tai, như tiếng ai ngáy."
-        ]
+        ],
+        "en": {
+          "caption": "No one opened. Wind slipped past.",
+          "paragraphs": [
+            "Knock knock, once more. The gate stayed still.",
+            "Wind whooshed past their ears, like someone snoring."
+          ]
+        }
       },
       {
         "title": "Tiếng vù vàng của ong",
@@ -105,7 +156,15 @@
           "Ong bay lên, kêu vù vù. Tiếng ong như chuông nhỏ.",
           "Oàm oàm kêu trời, mây nghe đứng lại.",
           "Mây thật sự khựng lại một nhịp. Ai nấy nín thở."
-        ]
+        ],
+        "en": {
+          "caption": "Vvv... golden ripples.",
+          "paragraphs": [
+            "Bee flew up, buzzing vvv. The bee's voice rang like a tiny bell.",
+            "Croak and croak to the Sky — even the clouds paused to listen.",
+            "The clouds truly stopped for one beat. Everyone held their breath."
+          ]
+        }
       },
       {
         "title": "Gà ô gáy thử",
@@ -115,7 +174,14 @@
         "paragraphs": [
           "Đến lượt gà ô. Chuẩn bị hít một hơi dài.",
           "“Ò… ó… o…!” Cổng mây rung nhẹ. Bụi sao rơi lấp lánh."
-        ]
+        ],
+        "en": {
+          "caption": "“Cock... a... doodle... doo!”",
+          "paragraphs": [
+            "Then came Black Rooster's turn. He readied one long, deep breath.",
+            "“Cock... a... doodle... doo!” The cloud gate trembled. Stardust fell, sparkling."
+          ]
+        }
       },
       {
         "title": "Cổng mở",
@@ -126,7 +192,15 @@
           "Cổng mở từ từ. Một cụ già tóc trắng như mây bước ra.",
           "Cụ nhìn xuống: “Các cháu gọi gì mà rộn rã thế?”",
           "Cóc chắp tay: “Chúng cháu xin nói chuyện ạ.”"
-        ]
+        ],
+        "en": {
+          "caption": "“Who is calling me so merrily?”",
+          "paragraphs": [
+            "The gate opened slowly. An old grandfather with hair white as cloud stepped out.",
+            "He looked down: “What merry business brings you, little ones?”",
+            "Toad folded his hands: “We would like a word, please.”"
+          ]
+        }
       },
       {
         "title": "Cóc kể chuyện khô",
@@ -137,7 +211,15 @@
           "Cóc kể: lá sen cuốn, ao nứt, bạn cá chung vũng.",
           "“Xin ông cho mưa về với ạ.”",
           "Ông Trời gật gù, vuốt râu: “Mưa thì có sẵn ấy.”"
-        ]
+        ],
+        "en": {
+          "caption": "Empty pond. Dry fields. Thirsty fish.",
+          "paragraphs": [
+            "Toad told everything: the curled lotus leaf, the cracked pond, the fish sharing one puddle.",
+            "“Please send the rain home to us.”",
+            "Grandfather Sky nodded and stroked his beard: “Rain I have plenty.”"
+          ]
+        }
       },
       {
         "title": "Trời hỏi một câu",
@@ -149,7 +231,16 @@
           "Cua giơ kìm: “Con đào mương!” Ong giơ chân: “Con giữ rừng!”",
           "Oàm oàm kêu trời, gió cũng dừng nghe.",
           "Gà ô dõng dạc: “Con canh gáy báo cho cả làng!”"
-        ]
+        ],
+        "en": {
+          "caption": "“But who will keep the water safe?”",
+          "paragraphs": [
+            "The Sky asked one thing more: “When the rain falls, who will look after the water?”",
+            "Crab raised his claws: “I'll dig the channels!” Bee raised a leg: “I'll keep the forest!”",
+            "Croak and croak to the Sky — even the wind stopped to listen.",
+            "Black Rooster declared: “I'll crow the news to the whole village!”"
+          ]
+        }
       },
       {
         "title": "Mưa về",
@@ -160,7 +251,15 @@
           "Ông Trời phe quạt. Rầm! Mây đổ mưa về.",
           "Oàm oàm kêu trời, mưa về ru đồng.",
           "Ao đầy trở lại. Lá sen xòe xanh. Cá bơi vòng tròn."
-        ]
+        ],
+        "en": {
+          "caption": "Rumble! Rain fell like festival drums.",
+          "paragraphs": [
+            "Grandfather Sky fanned his feather fan. Rumble! The clouds poured the rain home.",
+            "Croak and croak to the Sky — rain came singing to the fields.",
+            "The pond filled up again. The lotus leaf spread green. The fish swam in circles."
+          ]
+        }
       },
       {
         "title": "Đoàn về đào mương",
@@ -170,7 +269,14 @@
         "paragraphs": [
           "Về làng, cả đoàn băng mình vào việc.",
           "Mương mới đào ôm nước. Bờ ao được quét lại sạch."
-        ]
+        ],
+        "en": {
+          "caption": "A promise to the clouds must be kept.",
+          "paragraphs": [
+            "Back at the village, the whole team set to work.",
+            "The new channels cradled the water. The pond banks were swept clean."
+          ]
+        }
       },
       {
         "title": "Cóc báo mưa",
@@ -180,7 +286,14 @@
         "paragraphs": [
           "Từ đó, hễ trời sắp mưa, cóc lại kêu trước.",
           "“Oàm oàm…” Trẻ trong làng nghe thấy, vơ ô chạy ra."
-        ]
+        ],
+        "en": {
+          "caption": "Hear the toad croak... grab an umbrella.",
+          "paragraphs": [
+            "From then on, whenever rain was coming, Toad croaked first.",
+            "“Croak, croak...” The children of the village heard it and ran out with their umbrellas."
+          ]
+        }
       },
       {
         "title": "Chiều mưa trên bậc hiên",
@@ -191,24 +304,89 @@
           "Mưa chiều rơi lộp độp trên lá.",
           "Cóc ngồi bờ ao, hát khẽ. Mưa nghe mà rơi chậm hơn.",
           "Tiếng kêu bé xíu, mà đủ tới trời — khi kêu cho bạn khác."
-        ]
+        ],
+        "en": {
+          "caption": "A small voice can touch the sky.",
+          "paragraphs": [
+            "The evening rain went pitter-patter on the leaves.",
+            "Toad sat by the pond, singing softly. Even the rain fell slower to listen.",
+            "A tiny little voice can reach all the way to heaven — when it speaks up for a friend."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Nguyên nhân lên kiện", "kind": "giữ", "orig": "Hạn hán, ruộng khô, loài vật khổ", "pt": "Ao cạn, lá sen cuốn, bạn cá chung vũng", "note": "Thành hình ảnh cụ thể gần bé thay vì mô tả chung." },
-    { "beat": "Thành phần đoàn kiện", "kind": "đổi nhẹ", "orig": "Cóc, cua, ong, gà, chó, cọp… với vũ khí (nọc, càng, cựa, răng)", "pt": "Cóc, ong, cua, gà ô, chó vàng — mỗi bạn mang một cái hay giúp đoàn", "note": "Bỏ yếu tố đánh nhau cho êm với bé; giữ đủ dàn nhân vật quen." },
-    { "beat": "Cách vào cửa trời", "kind": "đổi giọng kể", "orig": "Bày mai phục, gà gáy inh ỏi dụ thiên thần ra", "pt": "Lần lượt thử: cóc gõ, ong vù, gà gáy — cổng tự mở", "note": "Xoá xung đột, thành chuỗi thử sức vui." },
-    { "beat": "Trời nhận kiện", "kind": "giữ", "orig": "Trời biết ý, cho mưa", "pt": "Ông Trời nghe chuyện, hỏi ai giữ nước, rồi cho mưa", "note": "Thêm câu hỏi giữ nước để gieo trách nhiệm nhỏ." },
-    { "beat": "Điều kiện được mưa", "kind": "thêm", "orig": "Không có — trời cho mưa ngay", "pt": "Đoàn hứa đào mương, giữ rừng, canh gáy", "note": "Hạt giống Leoz: được thì phải chăm." },
-    { "beat": "Kết trận mưa", "kind": "giữ", "orig": "Mưa xuống, loài vật mừng", "pt": "Rầm! Mây đổ mưa, ao đầy, lá sen xòe", "note": "Giữ khoảnh khắc đã đời của truyện cổ." },
-    { "beat": "Câu dân gian", "kind": "giữ", "orig": "“Con cóc là cậu ông trời”", "pt": "Cóc thành người báo mưa của trẻ", "note": "Đổi danh hiệu thành việc làm cụ thể." },
-    { "beat": "Cái kết", "kind": "thêm", "orig": "Hễ cóc sủa là trời mưa", "pt": "Thêm cảnh chiều mưa trẻ nghe cóc kêu mang ô", "note": "Khép bằng hình ảnh sinh hoạt ấm." }
+    {
+      "beat": "Nguyên nhân lên kiện",
+      "kind": "giữ",
+      "orig": "Hạn hán, ruộng khô, loài vật khổ",
+      "pt": "Ao cạn, lá sen cuốn, bạn cá chung vũng",
+      "note": "Thành hình ảnh cụ thể gần bé thay vì mô tả chung."
+    },
+    {
+      "beat": "Thành phần đoàn kiện",
+      "kind": "đổi nhẹ",
+      "orig": "Cóc, cua, ong, gà, chó, cọp… với vũ khí (nọc, càng, cựa, răng)",
+      "pt": "Cóc, ong, cua, gà ô, chó vàng — mỗi bạn mang một cái hay giúp đoàn",
+      "note": "Bỏ yếu tố đánh nhau cho êm với bé; giữ đủ dàn nhân vật quen."
+    },
+    {
+      "beat": "Cách vào cửa trời",
+      "kind": "đổi giọng kể",
+      "orig": "Bày mai phục, gà gáy inh ỏi dụ thiên thần ra",
+      "pt": "Lần lượt thử: cóc gõ, ong vù, gà gáy — cổng tự mở",
+      "note": "Xoá xung đột, thành chuỗi thử sức vui."
+    },
+    {
+      "beat": "Trời nhận kiện",
+      "kind": "giữ",
+      "orig": "Trời biết ý, cho mưa",
+      "pt": "Ông Trời nghe chuyện, hỏi ai giữ nước, rồi cho mưa",
+      "note": "Thêm câu hỏi giữ nước để gieo trách nhiệm nhỏ."
+    },
+    {
+      "beat": "Điều kiện được mưa",
+      "kind": "thêm",
+      "orig": "Không có — trời cho mưa ngay",
+      "pt": "Đoàn hứa đào mương, giữ rừng, canh gáy",
+      "note": "Hạt giống Leoz: được thì phải chăm."
+    },
+    {
+      "beat": "Kết trận mưa",
+      "kind": "giữ",
+      "orig": "Mưa xuống, loài vật mừng",
+      "pt": "Rầm! Mây đổ mưa, ao đầy, lá sen xòe",
+      "note": "Giữ khoảnh khắc đã đời của truyện cổ."
+    },
+    {
+      "beat": "Câu dân gian",
+      "kind": "giữ",
+      "orig": "“Con cóc là cậu ông trời”",
+      "pt": "Cóc thành người báo mưa của trẻ",
+      "note": "Đổi danh hiệu thành việc làm cụ thể."
+    },
+    {
+      "beat": "Cái kết",
+      "kind": "thêm",
+      "orig": "Hễ cóc sủa là trời mưa",
+      "pt": "Thêm cảnh chiều mưa trẻ nghe cóc kêu mang ô",
+      "note": "Khép bằng hình ảnh sinh hoạt ấm."
+    }
   ],
   "seedSentence": "Tiếng kêu bé xíu, mà đủ tới trời — khi kêu cho bạn khác.",
   "glossary": [
-    { "term": "hạn hán", "note": "lâu ngày không mưa, đất khô rang" },
-    { "term": "mương", "note": "rãnh đất dẫn nước về ruộng, ao" },
-    { "term": "hiên", "note": "mái nhô ra trước cửa nhà để ngồi tránh mưa nắng" }
+    {
+      "term": "hạn hán",
+      "note": "lâu ngày không mưa, đất khô rang"
+    },
+    {
+      "term": "mương",
+      "note": "rãnh đất dẫn nước về ruộng, ao"
+    },
+    {
+      "term": "hiên",
+      "note": "mái nhô ra trước cửa nhà để ngồi tránh mưa nắng"
+    }
   ]
 }

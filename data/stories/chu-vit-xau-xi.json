@@ -46,7 +46,15 @@
           "Bờ sông này có mẹ vịt. Lông nâu điểm trắng, mỏ vàng, đi đâu cũng cụp cụp từng bước hiền. Mẹ đang ủ một ổ trứng.",
           "Quả trứng nằm cuối ổ, to hơn những quả khác một chút — chút xíu thôi, bằng đúng một hột cơm. Mẹ vịt ủ thêm ba ngày nữa.",
           "Mùa hè thơm hết cả bờ sông. Lá ngải cứu che ổ mát rượi. Pích! Pích! Sáu đứa nhỏ chui ra, lông vàng như nắng mới."
-        ]
+        ],
+        "en": {
+          "caption": "Six ducklings were out. One egg left... a little bigger.",
+          "paragraphs": [
+            "By this river lived Mother Duck. Brown feathers dotted with white, a yellow beak, waddling gently wherever she went. She was sitting on a nest of eggs.",
+            "The egg at the edge of the nest was a little bigger than the rest — just a little, about one grain of rice bigger. Mother Duck sat three more days.",
+            "Summer made the whole riverbank sweet. Wormwood leaves shaded the nest, nice and cool. Peep! Peep! Six little ones popped out, yellow as fresh sunshine."
+          ]
+        }
       },
       {
         "title": "Con nào cũng có giờ của mình",
@@ -56,7 +64,14 @@
         "paragraphs": [
           "“Quả to kia bao giờ mới rời nhà trứng hả mẹ?” Mẹ vịt chỉ ủ im lìm. “Con nào cũng có giờ của mình,” mẹ nhủ.",
           "Bạn nhỏ đã thử đợi một quả trứng chưa? Đợi lâu lắm nhỉ. Mẹ vịt cũng vậy."
-        ]
+        ],
+        "en": {
+          "caption": "Mother sat three more days.",
+          "paragraphs": [
+            "“Mother, when will the big one hatch?” Mother Duck just sat quietly. “Every little one has its own hour,” she told herself.",
+            "Have you ever waited for an egg, little friend? It takes a long while, doesn't it? So it was for Mother Duck."
+          ]
+        }
       },
       {
         "title": "Rắc!",
@@ -65,7 +80,13 @@
         "caption": "Rắc! Một đứa nhỏ chui ra.",
         "paragraphs": [
           "Rồi quả trứng cũng nứt. Rắc! Chú nhỏ chui ra: to con, lông xám nâu, mỏ xám đậm, cổ dài hơn mấy anh chị một chút."
-        ]
+        ],
+        "en": {
+          "caption": "Crack! A little one climbed out.",
+          "paragraphs": [
+            "At last the egg cracked. Crack! Out climbed the little one: big-bodied, grey-brown feathers, a dark beak, and a neck a bit longer than his brothers and sisters."
+          ]
+        }
       },
       {
         "title": "Tõm! Tõm!",
@@ -74,7 +95,13 @@
         "caption": "Cả nhà xuống sông.",
         "paragraphs": [
           "Sáng hôm sau, cả nhà xuống sông. Tõm! Tõm! Cả bầy bơi ngon lành. Chú xấu xí bơi đẹp nhất đấy, nhưng chẳng ai buồn khen."
-        ]
+        ],
+        "en": {
+          "caption": "The whole family went down to the river.",
+          "paragraphs": [
+            "The next morning, the whole family went down to the river. Splash! Splash! The brood swam happily. The ugly one actually swam the best — but nobody bothered to say so."
+          ]
+        }
       },
       {
         "title": "Sân gà ồn ào",
@@ -83,7 +110,13 @@
         "caption": "Mẹ vịt bênh chú, mà đàn vẫn chọc.",
         "paragraphs": [
           "Trong sân gà vịt, ai cũng có ý kiến: gà mổ một cái, vịt cắn một cái, cô bé cho gà ăn còn hất cám vào người chú. “Trời ơi, nó xấu thế!” Mẹ vịt bênh chú, mà đàn vẫn chọc."
-        ]
+        ],
+        "en": {
+          "caption": "Mother stood up for him, but the flock still teased.",
+          "paragraphs": [
+            "In the farmyard, everyone had an opinion: the hen pecked him, the ducks nipped him, and the little girl who fed the chickens even tossed bran at him. “Oh my, how ugly he is!” Mother Duck stood up for him, but the flock still teased."
+          ]
+        }
       },
       {
         "title": "Đêm qua hàng rào",
@@ -93,7 +126,14 @@
         "paragraphs": [
           "Đêm xuống, chú chui qua hàng rào, chạy vào cỏ cao. Cỏ rạ rào rào sau lưng, như cũng thấy tội.",
           "Khác một chút, có sao đâu, bé?"
-        ]
+        ],
+        "en": {
+          "caption": "The straw grass swished behind him.",
+          "paragraphs": [
+            "When night fell, he slipped through the fence and ran into the tall grass. The straw grass swished behind him, as if it felt sorry too.",
+            "Being a little different — is that so bad, little one?"
+          ]
+        }
       },
       {
         "title": "Đầm sậy",
@@ -103,7 +143,14 @@
         "paragraphs": [
           "Đầm sậy phủ sương sớm mỏng như tấm khăn voan. Chú nằm giữa cỏ sậy, thở phù phù.",
           "Hai chú ngỗng trời sà xuống, ngộ nghĩnh tợn: “Này bạn xấu xí, đi theo bọn tao không? Đầm kia có mấy cô ngỗng xinh lắm!” Chú chưa kịp trả lời."
-        ]
+        ],
+        "en": {
+          "caption": "Two very cheeky wild geese.",
+          "paragraphs": [
+            "The marsh lay under morning mist, thin as a veil. He lay among the reeds, breathing hard.",
+            "Two wild geese landed, terribly cheeky: “Hey, ugly one, want to join us? There are some pretty geese over that marsh!” Before he could answer—"
+          ]
+        }
       },
       {
         "title": "Bốp! Bốp!",
@@ -113,7 +160,14 @@
         "paragraphs": [
           "Bốp! Bốp! Tiếng súng nổ vang. Hai chú ngỗng rơi xuống sậy. Khói xanh bay lên. Chú nép sát bùn, run như lá.",
           "Một con chó săn to lao tới, răng trắng lấp lánh... rồi lướt qua, không thèm cắn. “Ơ,” chú thở dài, “xấu cũng có ích thật.”"
-        ]
+        ],
+        "en": {
+          "caption": "The hunting dog ran past, and would not bite.",
+          "paragraphs": [
+            "Bang! Bang! Gunshots rang out. The two geese fell into the reeds. Blue smoke drifted up. He pressed into the mud, shaking like a leaf.",
+            "A big hunting dog leapt close, teeth gleaming... then ran right past, and would not bite. “Well,” sighed the little one, “being ugly has its uses.”"
+          ]
+        }
       },
       {
         "title": "Cái nhà xiêu vẹo",
@@ -123,7 +177,14 @@
         "paragraphs": [
           "Cuối cùng chú tới một căn nhà xiêu vẹo, đứng dựa vào gió mà chưa biết ngã về bên nào. Trong nhà có ba người: bà lão mắt kém, cậu mèo đen và chị gà mái chân ngắn.",
           "“Ơ, một con vịt béo!” bà lão cười. Ba tuần trôi qua, chú không đẻ nổi một quả trứng nào."
-        ]
+        ],
+        "en": {
+          "caption": "A house that couldn't decide which way to fall.",
+          "paragraphs": [
+            "At last he reached a crooked old house leaning on the wind, not sure which way to fall. Inside lived an old woman with weak eyes, a black cat, and a short-legged hen.",
+            "“Oh, a plump duck!” the old woman laughed. Three weeks went by, and he did not lay a single egg."
+          ]
+        }
       },
       {
         "title": "Hai câu hỏi",
@@ -132,7 +193,13 @@
         "caption": "Hai câu hỏi, hai tiếng “không”.",
         "paragraphs": [
           "Cậu mèo hỏi: “Mày biết rừ rừ không?” — “Không.” Chị gà hỏi: “Mày đẻ được trứng không?” — “Không.” — “Vậy thì im miệng là vừa.”"
-        ]
+        ],
+        "en": {
+          "caption": "Two questions, two little “no”s.",
+          "paragraphs": [
+            "The cat asked: “Can you purr?” — “No.” The hen asked: “Can you lay eggs?” — “No.” — “Then you'd better keep quiet.”"
+          ]
+        }
       },
       {
         "title": "Nhớ nước",
@@ -142,7 +209,14 @@
         "paragraphs": [
           "Nắng cửa mở, gió lùa vào mát rượi. Chú thấy nhớ nước ghê — cái cảm giác mình lặn xuống, cả thế giới xanh òa trên đầu.",
           "“Đi thôi,” chú nói nhỏ, và đi. Mùa thu rụng lá vàng, lá cam."
-        ]
+        ],
+        "en": {
+          "caption": "He missed the water so much.",
+          "paragraphs": [
+            "The sunny door stood open, and the wind blew in, cool and fresh. He missed the water so much — that feeling of diving down while the whole world turned green above his head.",
+            "“Time to go,” he said softly, and went. Autumn dropped yellow leaves, orange leaves."
+          ]
+        }
       },
       {
         "title": "Đàn chim trắng như tuyết",
@@ -152,7 +226,14 @@
         "paragraphs": [
           "Một chiều cuối thu, một đàn chim trắng như tuyết bay qua đầu chú, cổ cong duyên dáng, kêu những tiếng lạ lùng. Chú ngửa nhìn theo đến khi trời chỉ còn vài đốm trắng.",
           "Mùa đông gõ cửa từng nhà."
-        ]
+        ],
+        "en": {
+          "caption": "Only a few white specks were left in the sky.",
+          "paragraphs": [
+            "One late-autumn evening, a flock of birds white as snow flew over his head, their necks gracefully curved, calling strange, lovely cries. He tilted his head back and watched until only a few white specks were left.",
+            "Winter knocked on every door, house by house."
+          ]
+        }
       },
       {
         "title": "Hồ hẹp dần",
@@ -161,7 +242,13 @@
         "caption": "Chỗ nước sau cùng.",
         "paragraphs": [
           "Cái hồ cứ hẹp dần như tấm gương bị ai phủ khăn mỗi ngày một chút. Chú bơi vòng vòng, đạp chân, giữ lại chốn nước sau cùng."
-        ]
+        ],
+        "en": {
+          "caption": "The last patch of water.",
+          "paragraphs": [
+            "The pond narrowed day by day, like a mirror someone covered with a cloth a little more each morning. He swam in circles, paddling, holding on to the last patch of water."
+          ]
+        }
       },
       {
         "title": "Bác nông dân",
@@ -171,7 +258,14 @@
         "paragraphs": [
           "Đêm ấy, băng đóng cạch lại. Chú bị kẹt, chỉ còn đôi mắt là cựa được. Bác nông dân đi ngang, phá băng bằng guốc gỗ, bọc chú vào áo khoác, mang về.",
           "Đông ấy dài lắm. Nhưng mùa nào rồi cũng qua, bạn nhỏ nhé."
-        ]
+        ],
+        "en": {
+          "caption": "The ice froze over; only his eyes could blink.",
+          "paragraphs": [
+            "That night, the ice snapped shut. He was stuck fast, and only his eyes could move. A farmer passing by broke the ice with his wooden clog, wrapped him in a coat, and carried him home.",
+            "That winter was long. But every winter passes, little friend."
+          ]
+        }
       },
       {
         "title": "Bếp náo loạn",
@@ -180,7 +274,13 @@
         "caption": "Bột vương tung tóe.",
         "paragraphs": [
           "Bếp nhà ấm sực. Nhưng bọn trẻ đùa quá, chú sợ quá: đập cánh văng sữa, rơi tõm vào thùng bơ, bột vương tung tóe. Bà la, trẻ cười, chó sủa. Chú chui ra cửa, nằm thở trong tuyết mới rơi."
-        ]
+        ],
+        "en": {
+          "caption": "Flour flew everywhere.",
+          "paragraphs": [
+            "The farmhouse kitchen was toasty warm. But the children played too rough, and he got so scared: he flapped, spilled the milk, tumbled into the butter churn — flour flew everywhere. The old woman scolded, the children laughed, the dog barked. He squeezed out the door and lay gasping in the new snow."
+          ]
+        }
       },
       {
         "title": "Sáng xuân",
@@ -189,7 +289,13 @@
         "caption": "Người bổng lên như chiếc diều.",
         "paragraphs": [
           "Sáng xuân, chú vỗ cánh, người bổng lên như chiếc diều. Vườn táo đang nở, hoa trắng xóa, thơm ngát."
-        ]
+        ],
+        "en": {
+          "caption": "He rose like a kite.",
+          "paragraphs": [
+            "One spring morning, he flapped his wings — and rose like a kite. The apple orchard was in bloom, white as snow, sweet with scent."
+          ]
+        }
       },
       {
         "title": "Dòng nước trong",
@@ -202,7 +308,17 @@
           "Trong nước in rõ một chú thiên ga trẻ, trắng như tuyết đầu mùa, cổ cong cong. Các thiên ga lớn bơi tới, vuốt cổ chào. Trẻ em trên bờ ném bánh mì, reo lên: “Chú mới đến đẹp nhất!”",
           "Chú giấu mặt vào cánh — vì vui quá, chứ không phải kiêu đâu. Chưa bao giờ chú mơ được thế này, hồi còn là chú vịt xấu xí.",
           "Khác một chút, hóa ra là điều đẹp nhất."
-        ]
+        ],
+        "en": {
+          "caption": "In the water floated a young swan.",
+          "paragraphs": [
+            "Three swans glided down onto the water: snow-white, necks gracefully curved. He knew them at once — the very beauties he had seen that late-autumn evening!",
+            "“Swim over,” he told himself, “better to be pecked than teased forever.” He lowered himself onto the water, bent his neck, and closed his eyes.",
+            "There in the water floated a young swan, white as first snow, neck gently curved. The great swans swam over and stroked his neck in greeting. Children on the bank tossed bread and cheered: “The new one is the loveliest!”",
+            "He hid his face in his wing — from joy, not from pride. Back when he was the ugly duckling, he could never have dreamed of this.",
+            "Being a little different, it turns out, is the loveliest thing of all."
+          ]
+        }
       }
     ]
   },

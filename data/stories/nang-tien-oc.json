@@ -35,7 +35,15 @@
           "Ngày xưa có cô bé tên Út. Tóc đen tết đôi, áo nâu hai vá, đôi chân trần lấm bụi. Út hiền lành và chịu khó, nhưng mẹ đã đi xa từ bé.",
           "Chiếc vỏ ốc vàng nằm im giữa bờ cỏ. Xoáy tròn. Tròn như con xoáy tóc của bà ngoại ngày nào.",
           "Út nhấc lên, đặt vào lòng bàn tay. Nặng chừng… một hạt mưa."
-        ]
+        ],
+        "en": {
+          "caption": "A golden snail shell, spiraled like grandmother's hair.",
+          "paragraphs": [
+            "Once upon a time there was a girl named Ut. Black hair in two braids, a brown dress with two patches, bare feet dusty from the road. Ut was gentle and hard-working, but her mother had gone far away when she was small.",
+            "A golden snail shell lay still among the grass. Spiraled round. Round as the whorl of grandmother's hair, long ago.",
+            "Ut lifted it and set it in her palm. It weighed about... one raindrop."
+          ]
+        }
       },
       {
         "title": "Góc chuồng gà",
@@ -45,7 +53,14 @@
         "paragraphs": [
           "Mẹ Út đi xa từ hồi Út còn bú. Nhà bà dì nuôi Út. Nhưng chỗ của Út là góc chuồng gà sau vườn.",
           "Cơm là cơm thừa. Canh là canh cặn. Út ăn, không dám rơi hạt nào."
-        ]
+        ],
+        "en": {
+          "caption": "Ut's sleeping spot... the chicken coop corner.",
+          "paragraphs": [
+            "Ut's mother went away when Ut was still nursing. Her aunt's household took her in. But Ut's place was the chicken coop behind the garden.",
+            "Her rice was leftover rice. Her soup was the dregs. Ut ate without daring to drop a single grain."
+          ]
+        }
       },
       {
         "title": "Sớm khuya một tay",
@@ -55,7 +70,14 @@
         "paragraphs": [
           "Sớm gánh nước. Trưa cắt cỏ. Chiều bửa củi. Kít! Kít! Cái búa nhỏ nhập nhằng trên đốt tre.",
           "Bà dì vẫn chê. Út không cãi. Út chỉ thở phèo một cái, rồi lại làm tiếp."
-        ]
+        ],
+        "en": {
+          "caption": "Water, grass, firewood... every chore was Ut's.",
+          "paragraphs": [
+            "Mornings, carrying water. Noon, cutting grass. Evenings, chopping wood. Squeak! Squeak! The small axe wobbled on the bamboo knots.",
+            "The aunt scolded anyway. Ut didn't argue. Ut just blew out one long breath, and went back to work."
+          ]
+        }
       },
       {
         "title": "Chiều mưa ra bờ ruộng",
@@ -65,7 +87,14 @@
         "paragraphs": [
           "Một chiều mưa, Út buồn quá, ra bờ ruộng ngồi. Mưa rơi tõm. Tõm. Nước mắt của Út cũng tõm.",
           "“Mẹ ơi…” — Út nói khẽ, hơn tiếng mưa."
-        ]
+        ],
+        "en": {
+          "caption": "Rain fell plop. Tears fell plop too.",
+          "paragraphs": [
+            "One rainy afternoon, Ut felt so sad she went to sit by the rice field. The rain fell plop. Plop. Ut's tears fell plop as well.",
+            "“Mother...” — Ut said it softly, softer than the rain."
+          ]
+        }
       },
       {
         "title": "Ốc vàng nhô lên",
@@ -76,7 +105,15 @@
           "Bỗng bờ bùn động. Sọc! Sọc! Một con ốc vàng nhô lên. To hơn ốc thường một chút. Vỏ óng như ánh đèn tắt.",
           "Út quên khóc. “Bạn ở đây bao lâu rồi nhỉ?”",
           "Út bưng ốc về, thả vào cái âu nước giữa nhà."
-        ]
+        ],
+        "en": {
+          "caption": "Slither! Slither! Someone crawled out.",
+          "paragraphs": [
+            "Suddenly the muddy bank stirred. Slither! Slither! A golden snail poked up. A little bigger than usual. Its shell gleamed like a lamp just turned off.",
+            "Ut forgot to cry. “How long have you been here, friend?”",
+            "Ut carried the snail home and set it in the water basin in the middle of the room."
+          ]
+        }
       },
       {
         "title": "Đêm âu sáng",
@@ -86,7 +123,14 @@
         "paragraphs": [
           "Đêm ấy, lạ thay. Cái âu nước ánh lên vàng dịu. Như ai thả một vầng trăng nhỏ vào giữa nhà.",
           "Út nằm góc chuồng gà, nhìn mãi rồi ngủ. Giấc ngủ mềm như mây."
-        ]
+        ],
+        "en": {
+          "caption": "The basin glowed like a little moon.",
+          "paragraphs": [
+            "That night, strange to say, the water basin glowed a soft gold. As if someone had dropped a little moon into the middle of the house.",
+            "Ut lay in the chicken-coop corner, watching and watching until she slept. Her sleep was soft as cloud."
+          ]
+        }
       },
       {
         "title": "Sáng lạ thường",
@@ -97,7 +141,15 @@
           "Sáng ra, Út mở mắt. Ủa? Sàn nhà quét sạch bong. Chén bát xếp ngay ngắn. Mâm cơm nóng bày sẵn, khói còn nghi ngút.",
           "Ốc ơi, ở trong vỏ, hạt gạo ở trong trấu.",
           "Út nhìn cái âu. Con ốc vàng thò vòi, khẽ gật. Như gật chào."
-        ]
+        ],
+        "en": {
+          "caption": "House clean. Rice fragrant. Who did it?",
+          "paragraphs": [
+            "Morning came, Ut opened her eyes. Oh? The floor was swept spotless. Bowls stacked neatly. A hot meal was laid out, steam still curling.",
+            "Snail in its shell, rice grain in its husk.",
+            "Ut looked at the basin. The golden snail stretched out its feelers and nodded. A tiny hello."
+          ]
+        }
       },
       {
         "title": "Ngày dễ tay",
@@ -107,7 +159,14 @@
         "paragraphs": [
           "Từ đó, ngày nào cũng thế. Út đi gặt, về đã có cơm. Út đi gánh, nước đã đầy vại. Việc nặng hóa nhẹ, việc dài hóa ngắn.",
           "Bạn nhỏ thử chưa? Khi được ai giúp một tay… mệt cũng thành nhẹ."
-        ]
+        ],
+        "en": {
+          "caption": "Heavy work turned light.",
+          "paragraphs": [
+            "From then on, every day the same. Ut went harvesting, came home to cooked rice. Ut went hauling, found the jar already full. Heavy work turned light; long work turned short.",
+            "Have you tried it, little friend? When someone gives you a hand... even tiredness turns light."
+          ]
+        }
       },
       {
         "title": "Bà dì rình",
@@ -118,7 +177,15 @@
           "Bà dì thấy lạ. Nhà nghèo mà cơm no, việc nhẹ. “Chắc có của quý!”",
           "Bà lén rình sau bụy chuối. Kẽ lá hé ra một con mắt.",
           "Bà thấy Út ngồi bên âu, vừa xếp áo vừa nói chuyện với… con ốc."
-        ]
+        ],
+        "en": {
+          "caption": "The aunt hid behind the banana bush.",
+          "paragraphs": [
+            "The aunt found it strange. A poor house, yet full rice and easy work. “There must be a treasure!”",
+            "She sneaked and spied behind the banana bush. The leaves parted to show one eye.",
+            "She saw Ut sitting by the basin, folding clothes and talking to... the snail."
+          ]
+        }
       },
       {
         "title": "Bắt ốc bỏ giỏ",
@@ -129,7 +196,15 @@
           "Hôm sau, bà dì tới âu nước. Bà nhấc con ốc vàng lên, bỏ vào giỏ tre. Đậy nắp. Chốt cài kịch một tiếng.",
           "“Của quý này, từ nay của riêng ta!”",
           "Trong giỏ tối om, ốc rụt vòi im lặng."
-        ]
+        ],
+        "en": {
+          "caption": "The snail went into the basket, lid shut tight.",
+          "paragraphs": [
+            "The next day, the aunt came to the basin. She lifted the golden snail and dropped it into a bamboo basket. Shut the lid. The latch clicked.",
+            "“This treasure is mine alone from now on!”",
+            "In the dark basket, the snail drew in its feelers and stayed silent."
+          ]
+        }
       },
       {
         "title": "Nhà lộn xộn",
@@ -139,7 +214,14 @@
         "paragraphs": [
           "Bà đợi của quý. Nhưng lạ thay. Cơm nát. Canh mặn. Nhà cửa lộn xộn như chuồng chim.",
           "Bà càng giục, việc càng dồn. Bà càng giữ, càng chẳng có gì."
-        ]
+        ],
+        "en": {
+          "caption": "The tighter she held, the more she lost.",
+          "paragraphs": [
+            "The aunt waited for her treasure. But strange: the rice turned mushy. The soup turned salty. The house tumbled about like a bird's nest.",
+            "The more she rushed, the more the chores piled up. The tighter she held on, the less she had."
+          ]
+        }
       },
       {
         "title": "Út tìm ốc",
@@ -149,7 +231,14 @@
         "paragraphs": [
           "Út về, thấy âu trống. Út chạy ra bờ ruộng tìm. Từng ụ cỏ, từng vệt bùn.",
           "“Bạn ơi, bạn ở đâu?” Nước mắt Út rơi tõm. Rơi đúng vào một vết chân ốc cũ. Vết chân sâu và im."
-        ]
+        ],
+        "en": {
+          "caption": "Tears fell on a snail's footprint.",
+          "paragraphs": [
+            "Ut came home and found the basin empty. She ran out to search the field's edge. Every grass hummock, every muddy trail.",
+            "“Friend, where are you?” Ut's tears fell plop. They fell right onto an old snail track. The track was deep and still."
+          ]
+        }
       },
       {
         "title": "Lời trong mơ",
@@ -160,7 +249,15 @@
           "Đêm ấy Út mỏi mệt ngủ quên. Trong mơ, con ốc vàng hiện lên, sáng dịu:",
           "“Út ơi, đừng buồn. Lòng tốt… không nằm trong giỏ đâu. Nó ở trong cách mình đối xử với nhau.”",
           "Út tỉnh dậy. Ngoài hiên, sương đọng thành hạt tròn như vỏ ốc."
-        ]
+        ],
+        "en": {
+          "caption": "“Kindness doesn't live in a basket.”",
+          "paragraphs": [
+            "That night Ut fell asleep, tired out. In her dream the golden snail appeared, glowing gently:",
+            "“Ut, don't be sad. Kindness... does not live in a basket. It lives in how we treat each other.”",
+            "Ut woke. On the porch, dew had gathered into round drops, shaped like little shells."
+          ]
+        }
       },
       {
         "title": "Dì trả ốc về ruộng",
@@ -170,7 +267,14 @@
         "paragraphs": [
           "Bà dì nghe Út kể giấc mơ. Bà ngồi im rất lâu. Rồi bà bưng giỏ tre ra bờ ruộng.",
           "Bà mở nắp, đặt ốc vàng xuống cỏ ướt. “Tôi xin lỗi”, bà nói khẽ. Khẽ như tiếng ốc bò."
-        ]
+        ],
+        "en": {
+          "caption": "“I'm sorry...” — the aunt said softly.",
+          "paragraphs": [
+            "The aunt heard Ut tell her dream. She sat still for a very long time. Then she carried the bamboo basket out to the field.",
+            "She opened the lid and set the golden snail on the wet grass. “I'm sorry,” she said softly. Soft as a snail crawling."
+          ]
+        }
       },
       {
         "title": "Ốc vàng trở lại",
@@ -181,7 +285,15 @@
           "Ốc vàng nằm im một chút. Rồi sọc! sọc! — nhô lên thăm dò. Bạn ở lại bờ ruộng. Nhưng nhà Út từ hôm ấy lại ấm.",
           "Ốc ơi, ở trong vỏ, hạt gạo ở trong trấu.",
           "Dì bớt gắt. Út bớt mệt. Bữa cơm nhà có tiếng cười khúc khích."
-        ]
+        ],
+        "en": {
+          "caption": "Slither! Slither! The friend came back!",
+          "paragraphs": [
+            "The golden snail lay still for a moment. Then slither! slither! — it poked out, feeling the air. The friend stayed by the rice field. But from that day, Ut's house was warm again.",
+            "Snail in its shell, rice grain in its husk.",
+            "The aunt grew less harsh. Ut grew less tired. At dinner there was giggling again."
+          ]
+        }
       },
       {
         "title": "Mùa lúa chín",
@@ -192,48 +304,89 @@
           "Mùa ấy lúa chín vàng rộ. Út gặt cùng dì. Gạo đầy bồ, Út bê một bát sang cho bà lão hàng xóm.",
           "Ốc ơi, ở trong vỏ, điều lành ở trong nhau.",
           "Vỏ ốc nhỏ mà đựng được cả tấm lòng."
-        ]
+        ],
+        "en": {
+          "caption": "Goodness... lives in each other.",
+          "paragraphs": [
+            "That season the rice ripened gold. Ut harvested alongside her aunt. When the bin was full, Ut carried a bowl to the old neighbor lady.",
+            "Snail in its shell, goodness lives in each other.",
+            "A little shell can hold a whole loving heart."
+          ]
+        }
       }
     ]
   },
   "compareNotes": [
-    { "beat": "Mở truyện", "kind": "lược bớt",
+    {
+      "beat": "Mở truyện",
+      "kind": "lược bớt",
       "orig": "Bản dân gian mở bằng lai lịch cô mồ côi ở với dì ghẻ, dần dần vào nỗi khổ.",
       "pt": "Vào thẳng chiếc vỏ ốc vàng — “Xoáy tròn. Tròn như con xoáy tóc của bà ngoại.”",
-      "note": "Quy tắc 1: vật mồi nhỏ bé mở đầu; hình so sánh gắn người thân." },
-    { "beat": "Đời sống với dì ghẻ", "kind": "làm dịu",
+      "note": "Quy tắc 1: vật mồi nhỏ bé mở đầu; hình so sánh gắn người thân."
+    },
+    {
+      "beat": "Đời sống với dì ghẻ",
+      "kind": "làm dịu",
       "orig": "Dì ghẻ ngược đãi: chửi bới, đói khổ, ngủ góc chuồng gà.",
       "pt": "Giữ ngủ góc chuồng, cơm thừa canh cặn; bỏ lời chửi — chỉ còn “bà vẫn chê, Út không cãi”.",
-      "note": "Quy tắc 6: khổ đủ để thương, không đè nặng tâm lý bé trước giờ ngủ." },
-    { "beat": "Ốc vàng giúp đỡ", "kind": "giữ nút cốt",
+      "note": "Quy tắc 6: khổ đủ để thương, không đè nặng tâm lý bé trước giờ ngủ."
+    },
+    {
+      "beat": "Ốc vàng giúp đỡ",
+      "kind": "giữ nút cốt",
       "orig": "Từ khi nhặt ốc về, nhà cửa sạch sẽ, cơm canh sẵn sàng mỗi ngày.",
       "pt": "Giữ nguyên phép lạ; thêm đêm âu nước sáng như trăng nhỏ cho bé hình dung.",
-      "note": "Nút cốt “lòng tốt được đáp lại” giữ trọn." },
-    { "beat": "Điệp khúc cổ", "kind": "thêm mới",
+      "note": "Nút cốt “lòng tốt được đáp lại” giữ trọn."
+    },
+    {
+      "beat": "Điệp khúc cổ",
+      "kind": "thêm mới",
       "orig": "Không có.",
       "pt": "Mượn câu ca quen “Ốc ơi ở trong vỏ, hạt gạo ở trong trấu” (×2) → biến tấu kết: “điều lành ở trong nhau.”",
-      "note": "Đúng quy tắc 3: điệp khúc quen của dân gian + một chữ đổi ở câu cuối." },
-    { "beat": "Dì ghẻ tham lam", "kind": "làm dịu",
+      "note": "Đúng quy tắc 3: điệp khúc quen của dân gian + một chữ đổi ở câu cuối."
+    },
+    {
+      "beat": "Dì ghẻ tham lam",
+      "kind": "làm dịu",
       "orig": "Dì rình, bắt ốc, đập vỡ vỏ, ốc chết — bi kịch thật sự.",
       "pt": "Dì bắt ốc bỏ giỏ đậy kín; ốc chỉ “rụt vòi im lặng”. Không ai chết.",
-      "note": "Chuẩn bị cho phần kết mềm — mất mát vẫn có (nhà lộn xộn, Út khóc) nhưng không vĩnh viễn." },
-    { "beat": "Hậu quả tham lam", "kind": "giữ nút cốt",
+      "note": "Chuẩn bị cho phần kết mềm — mất mát vẫn có (nhà lộn xộn, Út khóc) nhưng không vĩnh viễn."
+    },
+    {
+      "beat": "Hậu quả tham lam",
+      "kind": "giữ nút cốt",
       "orig": "Nhà cửa bừa bãi, cơm nát canh mặn, của quý không đến.",
       "pt": "Giữ nguyên: “Bà càng giữ, càng chẳng có gì.”",
-      "note": "Moral trung tâm giữ nguyên văn ý, chỉ nén câu." },
-    { "beat": "Kết truyện", "kind": "đổi giọng kể",
+      "note": "Moral trung tâm giữ nguyên văn ý, chỉ nén câu."
+    },
+    {
+      "beat": "Kết truyện",
+      "kind": "đổi giọng kể",
       "orig": "Ốc chết, cô bé chôn vỏ, khóc; nàng tiên ốc không còn — kết buồn.",
       "pt": "Ốc hiện trong mơ dạy “lòng tốt không nằm trong giỏ”; dì hối lỗi, trả ốc về ruộng; nhà ấm lại, mùa lúa chia sẻ.",
-      "note": "Thay đổi lớn nhất và có chủ đích: quy tắc 6 (không rùng rợm/kết đè) + quy tắc 10 (không giảng đạo) — bài học tham-làm-mất vẫn nguyên, nhưng cho cả dì lẫn bé một lối về." },
-    { "beat": "Câu hỏi thở", "kind": "thêm mới",
+      "note": "Thay đổi lớn nhất và có chủ đích: quy tắc 6 (không rùng rợm/kết đè) + quy tắc 10 (không giảng đạo) — bài học tham-làm-mất vẫn nguyên, nhưng cho cả dì lẫn bé một lối về."
+    },
+    {
+      "beat": "Câu hỏi thở",
+      "kind": "thêm mới",
       "orig": "Không có.",
       "pt": "“Bạn nhỏ thử chưa? Khi được ai giúp một tay… mệt cũng thành nhẹ.”",
-      "note": "Quy tắc 5: một hơi thở giữa truyện cho bé cùng cảm." }
+      "note": "Quy tắc 5: một hơi thở giữa truyện cho bé cùng cảm."
+    }
   ],
   "seedSentence": "Vỏ ốc nhỏ mà đựng được cả tấm lòng.",
   "glossary": [
-    { "term": "âu nước", "note": "chậu đồng to đựng nước" },
-    { "term": "bồ gạo", "note": "thùng lớn đựng thóc gạo" },
-    { "term": "quầng gánh", "note": "đệm đỡ gánh trên vai" }
+    {
+      "term": "âu nước",
+      "note": "chậu đồng to đựng nước"
+    },
+    {
+      "term": "bồ gạo",
+      "note": "thùng lớn đựng thóc gạo"
+    },
+    {
+      "term": "quầng gánh",
+      "note": "đệm đỡ gánh trên vai"
+    }
   ]
 }

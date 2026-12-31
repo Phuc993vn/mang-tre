@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đêm ngon giấc — Măng Tre Cổ Tích</title>
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="night" class="nt-body">
+
+<header class="nt-bar">
+  <a class="nt-home" href="./">🏠 Về tủ truyện</a>
+  <strong>🌙 Đêm ngon giấc</strong>
+  <button id="nt-sim" class="nt-chip" title="Giả lập sau 20:00 để kiểm thử chế độ ru ngủ">🧪 Giả lập 20:00</button>
+</header>
+
+<main class="nt-main">
+  <section class="nt-left">
+    <h1 class="nt-title">Chọn 2–3 truyện cho đêm nay</h1>
+    <div id="nt-pick" class="nt-pick"></div>
+    <div class="nt-play-row">
+      <button id="nt-start" class="nt-btn nt-btn--main">▶️ Bắt đầu ru ngủ</button>
+      <button id="nt-stop" class="nt-btn" hidden>⏹ Dừng</button>
+      <span id="nt-now" class="nt-now"></span>
+    </div>
+
+    <div class="nt-timer-row">
+      <span>Hẹn giờ:</span>
+      <button class="nt-tgl" data-min="10">10 phút</button>
+      <button class="nt-tgl" data-min="15">15 phút</button>
+      <button class="nt-tgl" data-min="20">20 phút</button>
+      <button class="nt-tgl" data-min="30">30 phút</button>
+    </div>
+  </section>
+
+  <section class="nt-right">
+    <div class="nt-hourglass-wrap">
+      <svg id="nt-hourglass" class="nt-hourglass" viewBox="0 0 120 160" aria-hidden="true">
+        <defs>
+          <clipPath id="nt-clip-top"><path d="M20 18 H100 L62 74 L62 78 L58 78 L58 74 L20 18 Z"/></clipPath>
+          <clipPath id="nt-clip-bot"><path d="M24 142 H96 L62 92 L62 88 L58 88 L58 92 L24 142 Z"/></clipPath>
+        </defs>
+        <path d="M18 12 H102 M18 148 H102" stroke="#F2D9A0" stroke-width="5" stroke-linecap="round"/>
+        <path d="M22 14 V26 L56 74 V86 L22 134 V146" fill="none" stroke="#F2D9A0" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M98 14 V26 L64 74 V86 L98 134 V146" fill="none" stroke="#F2D9A0" stroke-width="4" stroke-linejoin="round"/>
+        <g clip-path="url(#nt-clip-top)"><rect id="nt-sand-top" x="14" y="10" width="92" height="66" fill="#F2B950"/></g>
+        <g clip-path="url(#nt-clip-bot)"><rect id="nt-sand-bot" x="14" y="148" width="92" height="60" fill="#F2B950"/></g>
+        <line id="nt-stream" x1="60" y1="80" x2="60" y2="140" stroke="#F2B950" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round" opacity="0"/>
+      </svg>
+      <p class="nt-clock" id="nt-clock">--:--</p>
+    </div>
+    <canvas id="nt-wave" class="nt-wave" width="600" height="120"></canvas>
+    <p class="nt-note" id="nt-note">Sóng âm hiển thị khi bắt đầu phát.</p>
+  </section>
+</main>
+
+<script type="module" src="night.js"></script>
+</body>
+</html>

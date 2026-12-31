@@ -19,8 +19,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(new Date().toLocaleTimeString('vi-VN'), ...a);
 
 const [promptFile, destFile, convKey] = process.argv.slice(2);
-if (!promptFile || !destFile || !CONVS[convKey]) {
-  console.error('Dùng: node tools/redraw.mjs <tệp-prompt.txt> <ảnh-đích.png> <chu-vit-xau-xi|cay-tre-tram-dot>');
+const CONV = CONVS[convKey] || (convKey && convKey.startsWith('http') ? convKey : null);
+if (!promptFile || !destFile || !CONV) {
+  console.error('Dùng: node tools/redraw.mjs <tệp-prompt.txt> <ảnh-đích.png> <khoá-hội-thoại | URL https://gemini.google.com/app/...>');
   process.exit(1);
 }
 const MSG = readFileSync(promptFile, 'utf8').trim();
@@ -30,6 +31,7 @@ async function cdpJson(path, method = 'GET') { const r = await fetch(CDP + path,
 const tabs = await cdpJson('/json/list');
 const tab = tabs.find((t) => t.type === 'page' && t.url.includes('gemini.google.com'));
 if (!tab) throw new Error('Không thấy tab Gemini.');
+await cdpJson(`/json/activate/${tab.id}`, 'PUT').catch(() => {});
 const ws = new WebSocket(tab.webSocketDebuggerUrl);
 await new Promise((res, rej) => { ws.addEventListener('open', res, { once: true }); ws.addEventListener('error', rej, { once: true }); });
 let id = 0; const pending = new Map();
@@ -48,8 +50,8 @@ window.__h = {
 }; 'OK'`;
 async function h(expr) { const r = await send('Runtime.evaluate', { expression: expr, returnByValue: true, awaitPromise: true }); return r.result?.value; }
 
-log(`Mở hội thoại ${convKey}...`);
-await send('Page.navigate', { url: CONVS[convKey] });
+log(`Mở hội thoại ${CONV}...`);
+await send('Page.navigate', { url: CONV });
 await sleep(7000);
 await send('Runtime.evaluate', { expression: PAGE_HELPERS });
 
