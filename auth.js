@@ -304,7 +304,9 @@
     bar.append(wrap);
     const paint = () => {
       const u = MTAuth.user;
-      if (u && u.id) {
+      // trang chủ: LUÔN hiện cặp nút [Đăng nhập] [Đăng ký] như mẫu
+      const home = document.body.dataset.page === 'home';
+      if (u && u.id && !home) {
         wrap.innerHTML = `<button class="auth-userchip" title="Đổi người dùng / đăng xuất">
           <span class="auth-chip-av" style="background:${u.color}">${u.avatar}</span> ${u.name}${u.kind === 'parent' ? ' 🛡️' : ''}</button>`;
         wrap.querySelector('.auth-userchip').addEventListener('click', () => openModal('login'));
