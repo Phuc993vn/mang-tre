@@ -19,6 +19,9 @@ BOOKS = {
     "con-rong-chau-tien": "con-rong-chau-tien.json",
     "gio-va-mat-troi": "gio-va-mat-troi.json",
     "kien-va-bo-cau": "kien-va-bo-cau.json",
+    "tam-cam": "tam-cam.json",
+    "cay-khare": "cay-khare.json",
+    "so-dua": "so-dua.json",
 }
 VOICES = {
     "hoai-my": "vi-VN-HoaiMyNeural",

@@ -1,0 +1,246 @@
+{
+  "slug": "so-dua",
+  "title": "Sọ Dừa",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Sọ Dừa",
+    "detail": "Truyện cổ dân gian Việt Nam về cậu bé sinh ra trong sọ dừa, hiền lành giỏi giang và câu chuyện chọn rể thần. Bản Leoz-Studio kể gọt nhẹ những phần thô cho bé nhỏ.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/so-dua-cover.jpg",
+  "coverAlt": "Cậu bé đội vỏ sọ dừa cười hiền ngồi trên bờ ruộng thổi sáo tre, đàn trâu béo vi vu gặm cỏ, cô công chúa áo hồng đứng gần nghe say mê, nắng chiều vàng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Hai vợ chồng nghèo hiếm muộn. Một hôm người vợ mang vỏ sọ dừa đi về, để trên giường, rồi mang thai và sinh ra một cậu bé đội vỏ sọ dừa, gọi là Sọ Dừa.",
+      "Sọ Dừa lớn lên ở nhà bà mẹ, ngày ngày đi chăn trâu cho phú ông, học rất giỏi, giỏi cả cày ruộng công. Con gái phú ông ba người: hai cô chị kiêu kịch, cô út hiền lành thương Sọ Dừa.",
+      "Một năm phú ông mở cuộc thi chọn rể, cho các chàng trai cùng cày thửa ruộng, nấu nồi cơm và thi văn. Sọ Dừa đều vượt trội, cưới được cô út.",
+      "Bản gốc còn có phần thần tình: Sọ Dừa hóa chàng trai khôi ngô trong đêm, đánh thắng yêu quái cứu vợ. Bản Leoz giữ tinh thần kỳ diệu nhưng kể ngắn dịu, bỏ chi tiết đánh ghen máu me."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Vỏ ngoài trơn",
+    "sections": [
+      {
+        "title": "Chiếc sọ dừa ven đường",
+        "art": "assets/art-gemini/so-dua-p01.png",
+        "artAlt": "Một chiếc vỏ sọ dừa khô tròn lăn lóc bên bờ ruộng sau cơn mưa, cỏ ướt giọt long lanh, nắng xuyên qua kẽ lá, con đom đóm đậu cạnh",
+        "caption": "Trơn nhẵn, óng ẩm — ai bỏ quên đây?",
+        "paragraphs": [
+          "Chuyện lạ này bắt đầu từ một chiếc sọ dừa. Nó nằm ven đường làng, trơn nhẵn, óng ẩm như được ai lau mãi.",
+          "Gió thổi qua, sọ dừa lăn vòng vòng một tí rồi nằm im. Như đang đợi một ai đó nhặt lên."
+        ]
+      },
+      {
+        "title": "Hai bà mẹ đơn côi",
+        "art": "assets/art-gemini/so-dua-p02.png",
+        "artAlt": "Người đàn bà áo nâu tóc muối tiêu gánh hai thùng nước đi trên đường làng, mặt hiền mà hốc hác vì lam lũ, nhà tranh nhỏ sau lưng",
+        "caption": "Một mình, mà vẫn hiền.",
+        "paragraphs": [
+          "Đường làng ấy, có bà mẹ goá cành rau. Chồng mất sớm, bà gánh nước, bán rau, nuôi mình bằng hai bàn tay.",
+          "Bà hiền, làng ai cũng thương. Chỉ có nỗi: nhà vắng tiếng trẻ con đã lâu lắm rồi."
+        ]
+      },
+      {
+        "title": "Nhặt sọ dừa",
+        "art": "assets/art-gemini/so-dua-p03.png",
+        "artAlt": "Bà mẹ cúi nhặt chiếc sọ dừa ven đường, đặt lên lòng bàn tay ngắm nghía, mặt tò mò hiền hậu, chiều vàng dịu",
+        "caption": "Bà nhặt lên, ủ trong lòng tay.",
+        "paragraphs": [
+          "Một chiều gánh rau về, bà chạm chân vào chiếc sọ dừa. Ôi, sao trơn và ấm một cách lạ.",
+          "Bà mỉm cười nhặt lên: “Thôi, về mình mình làm bạn.”"
+        ]
+      },
+      {
+        "title": "Sọ dừa trên giường",
+        "art": "assets/art-gemini/so-dua-p04.png",
+        "artAlt": "Trong nhà tranh tối đèn dầu, bà mẹ đặt sọ dừa lên góc giường tre lót cói, quấn cho nó mảnh vải mềm, nhìn nó như nhìn đứa con",
+        "caption": "Đặt lên góc giường, phủ mảnh vải.",
+        "paragraphs": [
+          "Về nhà, bà đặt sọ dừa lên góc giường, lót mảnh vải mềm. Chăm chú nhìn một lúc, bà thấy lòng ấm lạ thường.",
+          "Từ hôm có sọ dừa, nhà như bớt vắng. Bà ra vườn cũng ngoái lại nhìn."
+        ]
+      },
+      {
+        "title": "Tiếng cười trong sọ",
+        "art": "assets/art-gemini/so-dua-p05.png",
+        "artAlt": "Đêm trăng qua kẽ vách, sọ dừa trên giường phát sáng nhẹ và nứt ra một đường, đôi mắt tròn đen tinh nghịch nhìn ra, bàn tay bé xíu vẫy",
+        "caption": "Rắc… sọ nứt, một tiếng cười khe khẽ.",
+        "paragraphs": [
+          "Đêm trăng rằm, bà đang nằm thì nghe: rắc… rắc… Từ chiếc sọ, một đường nứt nhẹ hé ra.",
+          "Trong khe, một đôi mắt tròn đen láy nhìn bà. Rồi một tiếng cười khe khẽ, trong như giọt suối."
+        ]
+      },
+      {
+        "title": "Cậu bé sọ dừa",
+        "art": "assets/art-gemini/so-dua-p06.png",
+        "artAlt": "Sáng sớm, cậu bé thân hình nhỏ nhắn đội vỏ sọ dừa che kín đầu ngồi cạnh bà mẹ trên giường, hai tay bé ôm tay bà, nắng cửa rót vàng",
+        "caption": "Con của mẹ đây rồi!",
+        "paragraphs": [
+          "Sáng ra, trên giường có một cậu bé nhỏ nhắn, đội vỏ sọ dừa che kín đầu. Cậu gọi bà bằng tiếng thật khẽ: “Mẹ ơi.”",
+          "Bà ôm lấy cậu, nước mắt rơi mà miệng cười. Nhà có con rồi. Con của mẹ, vỏ ngoài trơn, mà trong thật nhuần."
+        ]
+      },
+      {
+        "title": "Lớn nhanh như thổi",
+        "art": "assets/art-gemini/so-dua-p07.png",
+        "artAlt": "Cậu bé sọ dừa khệ nệ bê chén cơm cho mẹ, ngồi bên bếp lửa nhỏ, ngoài hiên treo quần áo vá nhỏ xíu phơi, vườn rau xanh tốt",
+        "caption": "Chợt một ngày, cậu biết làm mọi việc.",
+        "paragraphs": [
+          "Sọ Dừa lớn nhanh như thổi. Hôm biết đi, hôm sau biết nhóm bếp, rồi gánh nước, tưới rau.",
+          "Nhà bớt nặng cho bà mẹ từng ngày. Bà cứ nhìn con mà cười mỉm."
+        ]
+      },
+      {
+        "title": "Đi theo mẹ ra đồng",
+        "art": "assets/art-gemini/so-dua-p08.png",
+        "artAlt": "Sọ Dừa cầm cày nhỏ theo sau mẹ ra cánh đồng lúa non xanh, mồ hôi lấm trán, áo vá, cánh cò trắng bay trên ruộng",
+        "caption": "Mẹ cày đằng trước, con nhổ cỏ đằng sau.",
+        "paragraphs": [
+          "Mấy mùa lúa sau, Sọ Dừa theo mẹ ra đồng. Nhổ cỏ, gặt lúa, gánh bó rạ — việc gì cậu cũng làm gọn.",
+          "Làng bắt đầu đồn: nhà bà goá có cậu bé đội sọ dừa, chăm nhất làng."
+        ]
+      },
+      {
+        "title": "Chiếc sáo tre",
+        "art": "assets/art-gemini/so-dua-p09.png",
+        "artAlt": "Sọ Dừa ngồi trên bờ ruộng tự đục chiếc sáo tre nhỏ, những lỗ tròn đều đặn, ánh trăng lấp lánh trên lưỡi dao bé xíu",
+        "caption": "Tự đục lấy một chiếc sáo tre.",
+        "paragraphs": [
+          "Chiều chiều nghỉ trâu, Sọ Dừa cắt một ống tre non, lấy dao đục lỗ. Từng lỗ tròn đều tăm tắp.",
+          "Rồi cậu đưa sáo lên mép sọ, thử một hơi. Tiếng sáo đầu tiên bay lên trong veo."
+        ]
+      },
+      {
+        "title": "Tiếng sáo trên đồng",
+        "art": "assets/art-gemini/so-dua-p10.png",
+        "artAlt": "Sọ Dừa đội sọ dừa ngồi trên lưng trâu già thổi sáo, đàn trâu đứng nghe, đàn cò trắng đáp xuống quanh chân, hoàng hôn vàng rực cả cánh đồng",
+        "caption": "Trâu đứng nghe, cò đáp xuống gần.",
+        "paragraphs": [
+          "Từ đó, chiều nào cũng có tiếng sáo trên đồng. Tiếng trong, chạy dọc theo luống lúa.",
+          "Con trâu già đứng im nhai dừng lại. Đàn cò trắng đáp xuống quanh chân cậu, nghiêng đầu nghe."
+        ]
+      },
+      {
+        "title": "Nhà phú ông",
+        "art": "assets/art-gemini/so-dua-p11.png",
+        "artAlt": "Sân nhà ngói lớn của phú ông, ba cô con gái đứng trên sân: hai cô chị áo gấm đỏ chít khăn chát kiêu kỳ, cô út áo hồng nhạt đứng nép sau hiền lành",
+        "caption": "Quanh cái sân, ba nàng thơ — ba cô con gái.",
+        "paragraphs": [
+          "Cuối làng, nhà phú ông có ba cô con gái. Hai cô chị áo gấm, đi đâu cũng ngẩng cao mũi.",
+          "Cô út nhỏ nhất, mặc áo hồng nhạt, hay ra bờ ruộng ngắt rau, đứng nghe tiếng sáo rất lâu."
+        ]
+      },
+      {
+        "title": "Cô út nghe sáo",
+        "art": "assets/art-gemini/so-dua-p12.png",
+        "artAlt": "Cô út áo hồng đứng sau bụi chuối lắng nghe tiếng sáo, tay ôm rổ rau, má hồng lên, mắt sáng, tiếng sáo như làn sóng nhỏ phát sáng trong không khí",
+        "caption": "Nghe mãi không chán, tự nhiên má đỏ lên.",
+        "paragraphs": [
+          "Chiều nào cô út cũng ghé bờ ruộng, đứng nghe. Tiếng sáo như gió mát, như suối xa.",
+          "Nghe mãi, má cô hồng lên. Cô út thầm nghĩ: người thổi sáo này chắc hiền lắm."
+        ]
+      },
+      {
+        "title": "Cốc cơm mùa gặt",
+        "art": "assets/art-gemini/so-dua-p13.png",
+        "artAlt": "Cô út đặt cốc cơm đầy ắp muối vừng trên bờ ruộng cạnh chỗ Sọ Dừa ngồi, hai người nhìn nhau, Sọ Dừa kính cẩn nhận lấy",
+        "caption": "Một cốc cơm, muối vừng thơm phức.",
+        "paragraphs": [
+          "Mùa gặt nắng to, cô út bưng cho Sọ Dừa một cốc cơm, rắc muối vừng thơm phức.",
+          "Cậu đội sọ nhận lấy hai tay, cám ơn rất lễ phép. Từ đó, cô út ghé bờ ruộng mỗi chiều."
+        ]
+      },
+      {
+        "title": "Lời chế nhạo",
+        "art": "assets/art-gemini/so-dua-p14.png",
+        "artAlt": "Hai cô chị áo gấm đứng trên sân chỉ trỏ cười nhạo Sọ Dừa đội sọ ở xa dưới cổng, cô út đỏ mặt nắm tay váy nhìn xuống, Sọ Dừa vẫn điềm nhiên",
+        "caption": "“Cái sọ dừa ấy mà cũng đòi…”",
+        "paragraphs": [
+          "Hai cô chị biết chuyện, chế giỡu ỏm tỏi: “Sọ dừa mà cũng nghĩ chuyện gì lên trời!”",
+          "Cô út cắn môi không nói gì. Cô chỉ thấy buồn thay cho hai chị."
+        ]
+      },
+      {
+        "title": "Cuộc thi chọn rể",
+        "art": "assets/art-gemini/so-dua-p15.png",
+        "artAlt": "Sân phú ông treo phướng đỏ, các chàng trai làng xúm xít mang cày, niêu cơm, bút vở tới dự thi, phú ông ngồi ghế thái sư nhìn, hộ pháp để trống",
+        "caption": "Ai cày nhanh, cơm dẻo, thơ hay — lấy cô út.",
+        "paragraphs": [
+          "Năm ấy phú ông mở cuộc thi chọn rể cho cô út: sáng cày thửa ruộng, trưa nấu nồi cơm, chiều làm bài thơ.",
+          "Cả làng xôn xao. Chàng nào chàng nấy chuẩn bị cày mới, niêu đồng, giấy đỏ."
+        ]
+      },
+      {
+        "title": "Thửa ruộng sáng ấy",
+        "art": "assets/art-gemini/so-dua-p16.png",
+        "artAlt": "Sọ Dừa cày hàng cày thẳng tắp đều đẹp như vẽ, bùn tung lên hai bên thành rãnh gọn gàng, các chàng trai khác nhìn theo tròn mắt, sương sáng",
+        "caption": "Luống cày thẳng như vạch.",
+        "paragraphs": [
+          "Sáng thi, Sọ Dừa khoác cái cày nhỏ của mẹ. Cậu xuống ruộng, một tay giữ cày, bước đều.",
+          "Luống cày thẳng tắp như vạch. Đất tơi như bột. Cả bãi ruộng im phăng phắc."
+        ]
+      },
+      {
+        "title": "Nồi cơm trưa",
+        "art": "assets/art-gemini/so-dua-p17.png",
+        "artAlt": "Sọ Dừa bới nồi cơm đất nung, cơm trắng dẻo khói bốc thơm lừng, cô út nhìn nồi cơm mỉm cười, các chàng trai khác nồi cơm khê cháy",
+        "caption": "Cơm chín dẻo, thơm lên tận sân.",
+        "paragraphs": [
+          "Trưa, nồi cơm cậu nấu chín dẻo, hạt trắng ngần, thơm lừng cả góc sân.",
+          "Nồi của mấy chàng trai kìa, kẻ khê người sống. Phú ông gật đầu: “Cơm ngon thật.”"
+        ]
+      },
+      {
+        "title": "Bài thơ chiều",
+        "art": "assets/art-gemini/so-dua-p18.png",
+        "artAlt": "Sọ Dừa cầm bút viết chữ trên giấy dó, từng nét chữ tròn đều đẹp, phú ông và khách khứa nghiêng mình đọc, cô út đứng sau che miệng cười",
+        "caption": "Chữ tròn, ý hiền, đọc là thấy mát.",
+        "paragraphs": [
+          "Chiều, cậu viết một bài thơ ngắn. Chữ tròn đều, ý hiền lành như ru.",
+          "Người đọc xong, ai cũng thấy lòng dịu lại. Phú ông đứng dậy: “Rể là cậu này.”"
+        ]
+      },
+      {
+        "title": "Đêm tách sọ",
+        "art": "assets/art-gemini/so-dua-p19.png",
+        "artAlt": "Đêm tân hôn đèn lồng đỏ, Sọ Dừa nhẹ nhàng tách đôi vỏ sọ dưa ra, hiện ra chàng trai khôi ngô hiền hậu áo xanh, cô út nhìn ngỡ ngàng rồi mỉm cười",
+        "caption": "Rắc! Vỏ sọ mở — một chàng trai hiền.",
+        "paragraphs": [
+          "Đêm cưới, cậu đưa tay tách nhẹ vỏ sọ. Rắc! Vỏ sọ mở ra, đặt xuống góc bàn.",
+          "Trong ánh đèn lồng là một chàng trai khôi ngô, mắt hiền như thuở còn trong sọ. Cô út nhìn rồi bật cười: “Mình biết ngay mà.”"
+        ]
+      },
+      {
+        "title": "Tiếng sáo mãi xanh",
+        "art": "assets/art-gemini/so-dua-p20.png",
+        "artAlt": "Cánh đồng lúa chín vàng, chàng trai áo xanh thổi sáo cho cô vợ áo hồng và bà mẹ già nghe, đàn trâu và đàn cò vây quanh, nắng chiều rực rỡ, vỏ sọ dừa nằm an trên mâm gỗ",
+        "caption": "Vỏ ngoài trơn — mà trong là cả tiếng sáo hiền.",
+        "paragraphs": [
+          "Từ đó, chiều chiều, tiếng sáo lại vang trên đồng. Giờ có thêm hai người nghe: cô vợ áo hồng, và bà mẹ ngồi ghế tre.",
+          "Chiếc vỏ sọ cũ được đặt trang trọng trên mâm gỗ, như một vật kỷ niệm của nhà.",
+          "Vỏ ngoài trơn nhẵn, mà bên trong là cả tiếng sáo hiền. Vỏ ngoài trơn — trong ấm, đó là chuyện nhà Sọ Dừa."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Nguồn gốc Sọ Dừa", "kind": "giữ", "orig": "Bà mẹ mang sọ dừa về rồi mang thai sinh bé đội sọ", "pt": "Sọ dừa đặt trên giường, đêm trăng nứt ra thành bé", "note": "Giữ chất kỳ ảo, tránh chi tiết thai nghén phức tạp." },
+    { "beat": "Chăn trâu cho phú ông", "kind": "đổi nhẹ", "orig": "Sọ Dừa ở đậu chăn trâu cho phú ông", "pt": "Sọ Dừa ở với mẹ, theo mẹ ra đồng, thổi sáo chăn trâu thuê", "note": "Giữ mái ấm mẹ con." },
+    { "beat": "Ba cô con gái", "kind": "giữ", "orig": "Hai chị kiêu, cô út hiền thương Sọ Dừa", "pt": "Giữ nguyên + chi tiết cốc cơm muối vừng", "note": "Tình cảm nảy từ sự tử tế hằng ngày." },
+    { "beat": "Cuộc thi chọn rể", "kind": "giữ", "orig": "Thi cày, nấu cơm, văn", "pt": "Giữ đủ ba vòng thi, tách cảnh cho rõ", "note": "Bóc tách từng phần thi cho bé theo dõi được." },
+    { "beat": "Phần thần kỳ đánh quái", "kind": "bỏ", "orig": "Sọ Dừa hóa chàng khôi ngô, đánh thắng yêu quái cứu vợ", "pt": "Chỉ giữ khoảnh khắc đêm cưới tách sọ thành chàng trai hiền", "note": "Bỏ chiến đấu, giữ phép màu dịu dàng." },
+    { "beat": "Kết", "kind": "thêm", "orig": "Sống hạnh phúc", "pt": "Tiếng sáo chiều, vỏ sọ đặt trên mâm gỗ làm kỷ niệm", "note": "Hạt giống: vỏ ngoài trơn, trong là tiếng sáo hiền." },
+    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Vỏ ngoài trơn → vỏ ngoài trơn, trong ấm", "note": "Chuỗi 3 lần biến tấu chuẩn Leoz." }
+  ],
+  "seedSentence": "Vỏ ngoài trơn nhẵn — bên trong là cả tiếng sáo hiền.",
+  "glossary": [
+    { "term": "sọ dừa", "note": "vỏ dừa khô róc sạch, tròn và cứng" },
+    { "term": "muối vừng", "note": "muối trộn hạt vừng rang thơm, chấm cơm rất ngon" },
+    { "term": "luống cày", "note": "rãnh đất lật lên khi cày, thẳng mới đẹp" }
+  ]
+}

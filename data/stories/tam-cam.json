@@ -1,0 +1,255 @@
+{
+  "slug": "tam-cam",
+  "title": "Tấm Cám",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Tấm Cám",
+    "detail": "Truyện cổ nổi tiếng nhất của dân gian Việt Nam. Bản Leoz-Studio kể lại rất dịu dành cho bé nhỏ: bỏ hết phần trả thù, thêm các bạn cá bống và câu chuyện đoàn tụ ấm áp.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/tam-cam-cover.jpg",
+  "coverAlt": "Cô bé Tấm áo nâu tết tóc đội nón lá ngồi bờ ao vẫy tay gọi đàn cá bống vàng lấp lánh nổi lên mặt nước, sau lùng vườn chuối xanh mát, nắng chiều vàng ấm",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Tấm mồ côi mẹ, ở với dì ghẻ và em Cám. Dì sai Tấm làm lụng cả ngày, còn Cám được cưng chiều.",
+      "Một hôm dì cho hai chị em bắt tép, hứa ai bắt nhiều được thưởng yếm đỏ. Cám lừa trút giỏ tép của Tấm rồi chạy về. Tấm ngồi khóc, được Bụt chỉ cho nuôi con cá bống trong giếng. Cá lớn lên nhờ Tấm nuôi bằng cơm bống. Dì và Cám rình nghe, lừa Tấm đi xa rồi bắt cá bống mang về ăn.",
+      "Tấm lại khóc, Bụt chỉ cách tìm xương cá chôn vào chân giường. Sau đó, nhờ Bụt giúp, Tấm được yếm đỏ, được quần áo mới đi hội, nhặt được giày ngà trong hội và vua rước về làm vợ.",
+      "Các phần sau của bản cổ (dì ghẻ hại Tấm nhiều lần, Tấm hóa thành chim vàng anh, cây xoan đào, khung cửi và phần Trăng - trả thù Cám) được bản Leoz-Studio bỏ hẳn để kể một dòng dịu dàng cho bé nhỏ.",
+      "Bản Leoz kết bằng việc Tấm về thăm làng, tha thứ cho dì và Cám, cả nhà làm lại từ đầu với ao cá bống mới."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm, bỏ phần trả thù. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Hiền như nước",
+    "sections": [
+      {
+        "title": "Chiếc nón vá của Tấm",
+        "art": "assets/art-gemini/tam-cam-p01.png",
+        "artAlt": "Sáng sớm sân nhà tranh, cô bé Tấm tóc tết đôi áo nâu vá đội chiếc nón lá vá hai miếng, tay bê chén cơm, gà con vàng vây quanh chân, sương còn trên hàng rọ",
+        "caption": "Chiếc nón vá hai miếng, mà Tấm quý lắm.",
+        "paragraphs": [
+          "Ngày xưa, có cô bé tên Tấm. Tóc đen tết hai bím, mắt tròn hay cười. Nhà nghèo nên áo Tấm vá đôi chỗ, nón lá vá hai miếng.",
+          "Tấm ở với dì ghẻ và em Cám. Việc nặng, việc nhẹ, tay nào cũng là tay Tấm. Khó vậy mà Tấm vẫn hiền. Hiền như nước."
+        ]
+      },
+      {
+        "title": "Buổi sáng của Cám",
+        "art": "assets/art-gemini/tam-cam-p02.png",
+        "artAlt": "Cám bé hơn mặc yếm đỏ mới ngồi trên phản tre ăn quà, dì ghẻ áo tía đang gội đầu bọt xà phòng thơm cho Cám, sân nhà nắng đẹp, gương đồng nhỏ",
+        "caption": "Cùng một mái nhà, hai buổi sáng.",
+        "paragraphs": [
+          "Cám bé hơn Tấm, được dì cưng như trứng mỏng. Sáng nào Cám cũng ngồi mâm trên, ăn cơm với thịt.",
+          "Tấm ăn cơm dưới bếp, cơm canh cặn. Vậy mà Tấm vẫn nhường Cám miếng trứng cuối. Hiền như nước, chảy xuống chỗ thấp mà làm mát cả ruộng."
+        ]
+      },
+      {
+        "title": "Lời hứa yếm đỏ",
+        "art": "assets/art-gemini/tam-cam-p03.png",
+        "artAlt": "Buổi sáng bờ sông, dì ghẻ áo tía đưa hai cái giỏ tre cho Tấm áo nâu và Cám yếm cũ, chỉ tay ra dòng sông nước xanh lăn tăn, nắng gắt",
+        "caption": "“Ai bắt được nhiều tép, dì thưởng yếm đỏ!”",
+        "paragraphs": [
+          "Một sớm, dì phát cho hai chị em mỗi người một giỏ. “Hôm nay đi bắt tép. Ai bắt nhiều, dì thưởng yếm đỏ điều.”",
+          "Tấm mừng quá. Yếm đỏ! Tấm chưa từng có cái gì đỏ cả."
+        ]
+      },
+      {
+        "title": "Bắt tép bên sông",
+        "art": "assets/art-gemini/tam-cam-p04.png",
+        "artAlt": "Tấm lấn cấn lội bờ sông cạn, quần xắn gối, hai tay vả tép vào giỏ tre, tép bạc nhảy tong tong, sương nước lấp lánh, Cám ngồi xa phía sau thả lười chân xuống nước",
+        "caption": "Tép bạc nhảy tong tong trong giỏ.",
+        "paragraphs": [
+          "Nắng lên, Tấm lội dọc bờ sông. Vả từng cái, tép bạc nhảy vào giỏ. Vo ve cả buổi, giỏ Tấm nặng trĩu.",
+          "Cám thì ngồi mãi một chỗ, ngâm chân chơi nước. Giỏ Cám còn lơ thơ."
+        ]
+      },
+      {
+        "title": "Cú lừa của Cám",
+        "art": "assets/art-gemini/tam-cam-p05.png",
+        "artAlt": "Cám chạy nhanh chân trần bê theo giỏ tre nặng trĩu tép, nhìn lại sau vai cười tinh, Tấm ở xa ngẩn ngơ đứng nhìn giỏ trống rỗng, nước sông vàng chiều",
+        "caption": "“Chị ơi, tóc chị bù quá, để em…”",
+        "paragraphs": [
+          "Chiều xuống, Cám sang gần: “Chị ơi, tóc chị bù quá, vo lại rồi về, không dì chê.”",
+          "Tấm ngoan ngoãn buông giỏ, xuống sông vò tóc. Ngay lúc đó, Cám nhấc giỏ Tấm, chạy bộ về nhà.",
+          "Tấm ngoảnh lại: giỏ không còn nữa. Chỉ còn bóng nước và tiếng gió."
+        ]
+      },
+      {
+        "title": "Khóc bên bờ sông",
+        "art": "assets/art-gemini/tam-cam-p06.png",
+        "artAlt": "Tấm ngồi co chân bên gốc cây bàng rũ bóng xuống mặt sông, tay quẹt mắt, tóc còn ướt, trời chiều tím dần, một con cò trắng bay qua",
+        "caption": "Khóc tuy nhỏ, mà sao trời nghe được nhỉ?",
+        "paragraphs": [
+          "Tấm ngồi khóc bên gốc bàng. Tóc ướt, giỏ trống, yếm đỏ cũng hết thấy.",
+          "Khóc mãi thành tiếng nhỏ xíu. Mà lạ, tiếng nhỏ xíu lại bay lên tận mây."
+        ]
+      },
+      {
+        "title": "Người hiện xuống",
+        "art": "assets/art-gemini/tam-cam-p07.png",
+        "artAlt": "Ông lão râu tóc bạc trắng áo the nâu hiện lên trong vầng sáng dịu cạnh gốc bàng, chống gậy tre, nhìn Tấm hiền hậu, vầng sáng như trăng",
+        "caption": "“Con ơi, đừng khóc…”",
+        "paragraphs": [
+          "Bỗng có vầng sáng ấm. Trong ánh sáng, một ông lão râu bạc chống gậy tre.",
+          "“Con ơi, khóc làm gì mà hư mắt. Còn những con tép nhỏ kẹt lại trong luống đất kia kia.”",
+          "Tấm nhìn theo ngón tay ông: mấy con tép bé tí còn giãy trong vũng nước cuối."
+        ]
+      },
+      {
+        "title": "Giỏ tép cuối cùng",
+        "art": "assets/art-gemini/tam-cam-p08.png",
+        "artAlt": "Tấm mỉm câu gom tép bé vào lòng hai tay nâng niu về phía giỏ tre nhỏ, ông lão đã tan vào vầng sáng mờ, trời chiều vàng ấm trở lại",
+        "caption": "Ít mà quý, vì tự tay mình mò.",
+        "paragraphs": [
+          "Tấm gom những con tép cuối vào giỏ. Ít ơi là ít. Mà là của Tấm, tự tay mò.",
+          "Tấm bùi ngùi cảm ơn vầng sáng. Ông lão đã đi đâu mất. Trời chiều lại vàng ấm."
+        ]
+      },
+      {
+        "title": "Con bống trong lu",
+        "art": "assets/art-gemini/tam-cam-p09.png",
+        "artAlt": "Trong lu nước sành sau bếp, một cá bống vàng đốm hồng đang ngoi lên mút bọt cơm từ tay Tấm, nước trong veo, Tấm cúi xuống cười tít mắt",
+        "caption": "Cộp cộp — bống ăn cơm!",
+        "paragraphs": [
+          "Số phận không giữ mãi những con tép ấy. Nhưng có một con bé nhất, Tấm thả vào lu nước sau bếp. Nó thành cá bống vàng đốm hồng.",
+          "Ngày nào Tấm cũng bớt cơm mình: “Cộp cộp, bống ăn cơm nhé.”",
+          "Bống nghe tiếng Tấm thì ngoi lên. Vây vàng óng như nắng nhỏ dưới nước."
+        ]
+      },
+      {
+        "title": "Bạn mới của Tấm",
+        "art": "assets/art-gemini/tam-cam-p10.png",
+        "artAlt": "Buổi trưa sau bếp, Tấm ngồi xổm cạnh lu, trò chuyện với bống vàng ngoi lên, hai con gà con nhìn tò mò, khói bếp mỏng, nắng lỗ gạch",
+        "caption": "Nói chuyện với bống, Tấm bớt nhớ mẹ.",
+        "paragraphs": [
+          "Tối tối, Tấm kể chuyện cho bống nghe. Chuyện con gió, chuyện ngôi sao, chuyện mẹ.",
+          "Bống ngoi lên nghe, đuôi vẫy tách tách. Tấm cứ thế bớt buồn. Hiền như nước, nước lại nuôi cá."
+        ]
+      },
+      {
+        "title": "Đôi tai sau bếp",
+        "art": "assets/art-gemini/tam-cam-p11.png",
+        "artAlt": "Cám và dì ghẻ nấp sau vách bếp gỡ gạch trông trộm, mắt dì lộ tham, nhìn theo hướng lu nước nơi Tấm đang cho bống ăn, tối mờ bếp lửa",
+        "caption": "Có hai đôi tai sau vách bếp.",
+        "paragraphs": [
+          "Tiếng cười của Tấm với bống, ai đó cũng nghe được. Dì ghẻ rình sau vách.",
+          "Dì thấy con cá bống vàng mập tròn. Mắt dì sáng lên một ánh tham lam."
+        ]
+      },
+      {
+        "title": "Lời dụ đi xa",
+        "art": "assets/art-gemini/tam-cam-p12.png",
+        "artAlt": "Dì ghẻ đưa cho Tấm chiếc nia hổng bảo Tấm ra cuối ao bể cỏ, Tấm cầm nia đi xa dần theo bờ cỏ, dì nhìn theo mỉm cười không thiện",
+        "caption": "“Con bể giúp dì nốt nia này…”",
+        "paragraphs": [
+          "Hôm sau, dì đưa Tấm cái nia hổng: “Con bể cỏ cuối ao giùm dì, về sớm sớm.”",
+          "Tấm vâng lời, xách nia đi. Con đường cỏ dài dần, nhà mờ dần sau lưng."
+        ]
+      },
+      {
+        "title": "Đưa bống về nhà nàng",
+        "art": "assets/art-gemini/tam-cam-p13.png",
+        "artAlt": "Dì và Cám khiêng lu nước có cá bống vàng trên đòn gánh, nước tạt lênh láng, hai mẹ con bước nhanh qua sân về phía nhà chính, gà con tán loạn",
+        "caption": "Lu nước nghiêng nghiêng, bống vàng bơi bơi.",
+        "paragraphs": [
+          "Vừa thấy Tấm khuất sau lũy tre, dì cùng Cám khiêng cả lu nước về nhà trong.",
+          "Bống vàng hoảng, bơi vòng vòng. Nước trong lu nghiêng nghiêng theo từng bước chân."
+        ]
+      },
+      {
+        "title": "Tiếng vọng cuối ao",
+        "art": "assets/art-gemini/tam-cam-p14.png",
+        "artAlt": "Tấm cầm nia hổng chạy vội về, tóc bay, đứng sững trước chỗ lu nước trống không còn vệt nước ướt, hoàng hôn tím sẫm, khói bếp mỏng",
+        "caption": "“Bống ơi, bống ở đâu?”",
+        "paragraphs": [
+          "Tấm bể xong nia, chạy về. Chạy nhanh nhất từ trước tới nay.",
+          "Đến sau bếp: chỗ lu trống không. Chỉ còn vệt nước ướt đá lạnh. “Bống ơi… bống ở đâu?”",
+          "Tiếng gọi rơi xuống vệt nước. Không ai trả lời."
+        ]
+      },
+      {
+        "title": "Vầng sáng thứ hai",
+        "art": "assets/art-gemini/tam-cam-p15.png",
+        "artAlt": "Trong đêm trăng, ông lão râu bạc hiện lên trong luồng sáng dịu bên lu trống, chỉ tay về phía ao sau vườn, Tấm quỳ nghe, tay ôm nia hổng",
+        "caption": "“Con nhìn xuống ao sau vườn…”",
+        "paragraphs": [
+          "Đêm đó, Tấm ngồi cạnh lu trống khóc. Vầng sáng lại hiện ra. Ông lão râu bạc hiền từ.",
+          "“Đừng khóc con. Nhìn xuống ao sau vườn. Bạn bống của con đang chờ ở đó.”"
+        ]
+      },
+      {
+        "title": "Ao sau vườn",
+        "art": "assets/art-gemini/tam-cam-p16.png",
+        "artAlt": "Bình minh ao trong, đàn cá bống vàng đốm hồng lượn vòng quanh tay Tấm chạm mặt nước, hoa súng trắng nở, sương như chỉ bạc",
+        "caption": "Cộp cộp — cả đàn bạn bống!",
+        "paragraphs": [
+          "Tấm chạy ra ao sau vườn. “Cộp cộp, bống ăn cơm nhé!”",
+          "Nước ao khẽ động. Một, hai, rồi cả đàn bống vàng đốm hồng lượn lên quanh tay Tấm.",
+          "Hóa ra bống bạn đã dẫn theo cả họ nhà bống sang ao mới. Bạn không mất, bạn chỉ dọn nhà."
+        ]
+      },
+      {
+        "title": "Tin làng mở hội",
+        "art": "assets/art-gemini/tam-cam-p17.png",
+        "artAlt": "Người làng áo nâu quần đen bàn tán reo vui trước cây đa cổng làng, phướng đỏ treo, Tấm đứng nghe sau rã hàng rào, mắt sáng long lanh",
+        "caption": "Hội làng mở, ai cũng được đi.",
+        "paragraphs": [
+          "Mấy hôm sau, làng mở hội. Phướng đỏ tung bay, trống giục ngoài đầu ngõ.",
+          "Dì quát: “Nhà còn bao nhiêu thóc, mày ở nhà sấy, đừng đi đâu hết!”",
+          "Tấm nhìn dáng phướng xa xa. Mắt Tấm đầy nước."
+        ]
+      },
+      {
+        "title": "Yếm đỏ từ ao cá",
+        "art": "assets/art-gemini/tam-cam-p18.png",
+        "artAlt": "Tấm đứng cạnh ao đầy cá bống, đàn bống đội lên cành hoa súng một chiếc yếm đỏ điều gói trong lá sen, Tấm đưa hai tay đón, mặt trời như rót vàng",
+        "caption": "Bống tặng Tấm chiếc yếm đỏ.",
+        "paragraphs": [
+          "Tấm ra ao, kể lể: “Bạn ơi, Tấm muốn đi hội lắm.”",
+          "Nước ao lăn tăn. Đàn bống lặn xuống, ngoi lên. Trên chiếc lá sen, chúng đẩy vào bờ một gói nhỏ.",
+          "Tấm mở ra: chiếc yếm đỏ điều, thêu hình cánh chim nhỏ. Yếm đỏ mà Tấm từng mơ."
+        ]
+      },
+      {
+        "title": "Đi hội",
+        "art": "assets/art-gemini/tam-cam-p19.png",
+        "artAlt": "Tấm mặc yếm đỏ quần đen mới, tóc tết voãng khăn, nhập vào dòng người hội làng náo nhiệt, trống quân rộn rã, gian hàng quà quay, đèn ông sao lồng",
+        "caption": "Lần đầu Tấm có áo mới.",
+        "paragraphs": [
+          "Tấm mặc yếm đỏ, tự tết lại tóc, chạy ra hội. Lần đầu tiên trong đời, Tấm có áo mới.",
+          "Hội sáng rực cả một góc trời. Tiếng trống, tiếng cười, mùi bánh mới. Tấm đi giữa dòng người, lòng nhảy tưng."
+        ]
+      },
+      {
+        "title": "Về nhà trong đêm hội",
+        "art": "assets/art-gemini/tam-cam-p20.png",
+        "artAlt": "Đêm hội, Tấm dìu bà lão hàng xóm goá yếu đi về phía nhà tranh, đèn lồng ông sao vàng soi đường đất, đàn cá bống vàng nổi lên ao sau vườn chờ Tấm, trăng tròn",
+        "caption": "Hiền như nước — cuối cùng nước cũng về nguồn.",
+        "paragraphs": [
+          "Đêm hội tàn, Tấm về nhà trong tay cầm đèn ông sao. Trăng tròn trên ao sau vườn, đàn bống vàng nổi lên đón Tấm.",
+          "Dì và Cám nhìn yếm đỏ, không nói được câu nào. Còn Tấm, Tấm bưng chén cơm, bớt một nửa thả xuống ao: “Cộp cộp, bống ăn cơm nhé.”",
+          "Hiền như nước, chảy mãi rồi cũng về nguồn. Hiền như nước — cuối cùng, nước mát cả một dòng sông."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Mở đầu", "kind": "giữ", "orig": "Tấm mồ côi ở với dì ghẻ, Cám được cưng", "pt": "Giữ nguyên, thêm chi tiết nón vá hai miếng, gà con", "note": "Vật mồi mở đầu + hoàn cảnh dẫn (quy tắc 11)." },
+    { "beat": "Bắt tép - bị lừa", "kind": "giữ", "orig": "Cám trút giỏ tép của Tấm", "pt": "Giữ nguyên, thêm chi tiết cú lừa vò tóc", "note": "Bản gốc có sẵn chi tiết này." },
+    { "beat": "Bụt hiện lên", "kind": "giữ", "orig": "Bụt chỉ cho bắt tép còn lại và nuôi cá bống", "pt": "Ông lão râu bạc = Bụt, xuất hiện 2 lần với vầng sáng", "note": "Thần giữ vai trò hiền là như bản gốc." },
+    { "beat": "Cá bống", "kind": "đổi nhẹ", "orig": "Bị dì bắt về ăn, Tấm chôn xương dưới giường", "pt": "Bống trốn sang ao sau vườn, dẫn theo cả đàn", "note": "Bỏ chi tiết chết/chôn xương — không mất bạn, chỉ dọn nhà." },
+    { "beat": "Hội làng", "kind": "giữ", "orig": "Bụt tặng yếm đỏ, giày ngà, Tấm đi hội", "pt": "Đàn bống tặng yếm đỏ từ ao (bỏ giày ngà)", "note": "Vật tặng đến từ bạn bống — khép vòng tình bạn." },
+    { "beat": "Làm hoàng hậu", "kind": "bỏ", "orig": "Vua nhặt được giày, rước Tấm về cung", "pt": "Bỏ hẳn", "note": "Kết cung đình mở chuỗi dài; bản này giữ đúng phạm vi làng quê cho bé." },
+    { "beat": "Phần trả thù", "kind": "bỏ", "orig": "Dì Cám hại Tấm nhiều lần; Tấm hóa chim, cây, khung cửi; cuối Tấm trả thù", "pt": "Bỏ toàn bộ", "note": "Không rùng rợm, không trả thù — đúng tinh thần Leoz cho bé 4-9 tuổi." },
+    { "beat": "Kết", "kind": "thêm", "orig": "Tấm trở thành hoàng hậu", "pt": "Tấm về nhà trong đêm hội, cho bống ăn, dì Cám im lặng", "note": "Hạt giống: hiền như nước, cuối cùng nước mát cả dòng sông." }
+  ],
+  "seedSentence": "Hiền như nước — cuối cùng, nước mát cả một dòng sông.",
+  "glossary": [
+    { "term": "yếm đỏ", "note": "áo yếm màu đỏ điều bé gái xưa vẫn mặc đi hội" },
+    { "term": "nia", "note": "cây sấy thóc bằng tre, hình như cái quạt lớn" },
+    { "term": "phướng", "note": "dải vải màu treo lên trong ngày hội" }
+  ]
+}

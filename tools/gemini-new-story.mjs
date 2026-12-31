@@ -22,6 +22,9 @@ const STORIES = {
   'con-rong-chau-tien': 'con-rong-chau-tien.json',
   'gio-va-mat-troi': 'gio-va-mat-troi.json',
   'kien-va-bo-cau': 'kien-va-bo-cau.json',
+  'tam-cam': 'tam-cam.json',
+  'cay-khare': 'cay-khare.json',
+  'so-dua': 'so-dua.json',
 };
 
 const SHEETS_VN = {
@@ -67,6 +70,24 @@ const SHEETS_VN = {
 (2) CHIM BỒ CÂU — bồ câu xám ánh xanh, cổ ánh tím, mỏ hồng, mắt tròn hiền, cánh xám bạc.
 (3) LÁ BÀNG ĐỎ — chiếc lá bàng năm thuỳ đỏ cam, cuống dài, trôi trên mặt nước.
 (4) NGƯỜI ĐẶT LƯỚI — người gầy đội nón tre, áo xám nâu, vác tấm lưới dây và cọc tre, mặt lo lắng chứ không dữ.`,
+
+  'tam-cam': `Bang nhan vat (character sheet) tren nen kem #FBF3E4, nhan vat dung canh nhau toan than, cung ti le:
+(1) TAM - co be chuong 12 tuoi toc tet doi bim, ao nau vai tho vai nhieu mieng, mat tron hien, cuoi nhe.
+(2) DI GHE - phu nu trung nien ao tim, khan sat xanh, mat gat ma khong du.
+(3) CAM - be hon Tam, yem do dieu moi, net luoi tinh nghich.
+(4) CA BONG VANG - ca bong nho mai vang dom hong, trong lu nuoc trong.
+(5) ONG LAO BUT - ong lao rau bac trang nhu may, ao the nau, gay tre, mat hien`,
+  'cay-khare': `Bang nhan vat tren nen kem #FBF3E4, nhan vat dung canh nhau toan than, cung ti le:
+(1) EM TRAI - chang trai tre ao nau vai tho, mat hien, tay chai vi lam.
+(2) ANH TRAI - ao lua do, khan vang, mat tham lam nhin do vat.
+(3) ME GIA - ba lao toc muoi tieu, ao nau, ngoi tren ghe tre.
+(4) CHIM THAN - chim to lung vang anh nhu tia nang, duoi xom, mat tron sang`,
+  'so-dua': `Bang nhan vat tren nen kem #FBF3E4, nhan vat dung canh nhau toan than, cung ti le:
+(1) SO DUA - cau be than nho ao nau vai, doi vao vo so dua tron kin dau, chi thay mat tron den hien.
+(2) BA ME GOA - phu nu trung nien ao nau vai, toc muoi tieu, mat hien lam luan.
+(3) CO UT - co gai tre ao hong nhat, toc tet dai, mat hien, dung le phieng.
+(4) HAI CO CHI - hai co gai ao gam do, khan chat, dung dung trang trieu.
+(5) PHU ONG - ong gia giau co, ao the den, dung day uy nghi`,
 };
 
 const STYLE_VN = `Tranh minh họa sách thiếu nhi, màu gouache phẳng mềm có vân giấy nhẹ. Bảng màu ấm cố định: nền kem #FBF3E4, nâu mực ấm #3E3128, đất nung #E07856, xanh râu #7FA07C, vàng mật #F2B950, xanh trời nhạt #7FB5C9, hồng trái mơ #C96B84. Nét tròn trịa thân thiện, mắt chấm tròn, má hồng, không bóng đổ gắt, ánh sáng dịu từ trái trên. TUYỆT ĐỐI không có chữ, số, logo hay watermark trong tranh. Khung ngang tỉ lệ 4:3.`;

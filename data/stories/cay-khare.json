@@ -1,0 +1,247 @@
+{
+  "slug": "cay-khare",
+  "title": "Cây Khế",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Cây khế",
+    "detail": "Truyện cổ dân gian Việt Nam về hai anh em chia tài sản và chim thần trả ơn khế chín. Bản Leoz-Studio kể dịu hơn ở phần kết cho bé nhỏ.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/cay-khare-cover.jpg",
+  "coverAlt": "Cậu em áo nâu ngồi cười trên cành cây khế sai quả vàng chín, chú chim thần to lông vàng ánh đội túi ngọc trên lưng bay ngang, trời chiều nắng vàng rực",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Người em hiền lành bị anh chia phần giữa: chỉ được một cây khế ở góc vườn, còn anh lấy nhà cửa, ruộng vườn.",
+      "Người em chăm tưới, cây khế sai trĩu. Một ngày chim thần đến ăn khế, hứa trả ơn: làm túi khế vàng đựng trong túi da, dặn không được mở giữa đường. Người em vâng lời, được túi vàng mang về.",
+      "Người anh thấy vậy đòi đổi toàn bộ tài sản lấy cây khế. Chim thần lại đến, cho người anh túi to nhưng trong là than hồng và lửa, vì người anh tham lam.",
+      "Bản Leoz đổi phần kết lửa thành bài học nhẹ nhàng: chim cho anh túi than nhắc rằng của làm ra phải tận tay, hai anh em hiểu ra và sum họp."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không phạt gắt. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Ngọt từ miếng khế",
+    "sections": [
+      {
+        "title": "Quả khế chín đầu mùa",
+        "art": "assets/art-gemini/cay-khare-p01.png",
+        "artAlt": "Cận cảnh một quả khế vàng chín rực nằm giữa lá xanh trên cành, sương sớm đọng giọt tròn trong, nắng xuyên qua làm quả như phát sáng",
+        "caption": "Chua chua, ngọt ngát — mùa khế về.",
+        "paragraphs": [
+          "Câu chuyện này bắt đầu từ một quả khế. Quả vàng chín đầu mùa, nằm giữa vạt lá xanh mướt.",
+          "Cắt một miếng, chua chua ngọt ngát. Cái vị làm nhấp nhảy đầu lưỡi. Ngọt từ miếng khế, mà giòn tan cả buổi sáng."
+        ]
+      },
+      {
+        "title": "Hai anh em",
+        "art": "assets/art-gemini/cay-khare-p02.png",
+        "artAlt": "Trong sân nhà tranh, anh trai áo lụa đỏ khoanh tay đứng cạnh chồng thóc, em trai áo nâu khiêm tốn đứng xa hơn vóc dáng nhỏ hơn, cha mẹ già ngồi ghế tre giữa",
+        "caption": "Cùng cha mẹ, khác nhau một trời.",
+        "paragraphs": [
+          "Nhà này có hai anh em. Anh mạnh mẽ, thích của nhiều. Em hiền lành, thích làm bằng tay.",
+          "Cha mẹ già yếu dần, đám ruộng nhà nhờ hai anh em gánh vác. Cày đi, cày lại, cũng đến ngày chia phần."
+        ]
+      },
+      {
+        "title": "Chia phần",
+        "art": "assets/art-gemini/cay-khare-p03.png",
+        "artAlt": "Người anh đứng giữa nhà lớn với rương gỗ chìa khóa, người em nhỏ bé ôm gậy đứng ở góc vườn cạnh cây khế nhỏ, hàng rào ngăn hai khoảng sân",
+        "caption": "Anh lấy nhà to, em nhận cây khế.",
+        "paragraphs": [
+          "Chia phần ngày ấy, anh chọn trước: nhà ba gian, ruộng ngay, trâu cày, rương thóc.",
+          "Còn lại cho em: một cây khế góc vườn. Em nhìn cây khế nhỏ, cúi đầu chào anh, rồi dắt mẹ qua ở với mình."
+        ]
+      },
+      {
+        "title": "Góc vườn của riêng em",
+        "art": "assets/art-gemini/cay-khare-p04.png",
+        "artAlt": "Buổi chiều, người em quây hàng rào tre quanh cây khế nhỏ, dựng lều lá nhỏ cạnh đó cho mẹ nằm nghỉ, khói cơm nhỏ lên ấm áp",
+        "caption": "Tay mình làm, ấm một góc vườn.",
+        "paragraphs": [
+          "Em ở góc vườn với mẹ. Em quây rào tre, dựng lều lá, nhóm bếp.",
+          "Buổi tối gió về, mẹ nằm trong lều ấm. Em ngồi cạnh cây khế, hát khẽ. Tay mình làm — ấm cả góc vườn."
+        ]
+      },
+      {
+        "title": "Tưới cây mỗi sớm",
+        "art": "assets/art-gemini/cay-khare-p05.png",
+        "artAlt": "Sáng sương, người em tưới nước gáo gỗ cho cây khế, vun gốc bằng cuốc nhỏ, lá khế xanh mướt lấp lánh giọt nước",
+        "caption": "Sớm một gáo nước, chiều một lần vun gốc.",
+        "paragraphs": [
+          "Em tưới cây mỗi sớm. Một gáo nước, vun gốc, bắt sâu từng lá.",
+          "Cây khế như hiểu lòng em. Lá xanh dày thêm mỗi ngày, cành vươn ra như cánh tay chở mát cái lều nhỏ."
+        ]
+      },
+      {
+        "title": "Cây sai trĩu",
+        "art": "assets/art-gemini/cay-khare-p06.png",
+        "artAlt": "Cây khế cao sai trĩu quả vàng óng chín mọng chi chít, người em đứng dưới cây ngước nhìn há hốc mồm sung sướng, mẹ già cười ngồi ghế tre",
+        "caption": "Cả cây vàng rực một màu.",
+        "paragraphs": [
+          "Rồi một sớm, em ra vườn và đứng sững. Cây khế sai trĩu. Quả vàng óng, chi chít từ gốc tới ngọn.",
+          "Cả cây như khoác áo vàng. Mẹ ngồi dưới gốc, cười không khép miệng."
+        ]
+      },
+      {
+        "title": "Chú chim từ phương xa",
+        "art": "assets/art-gemini/cay-khare-p07.png",
+        "artAlt": "Bầu trời xám đục, chú chim thần to lông vàng ánh sải cánh đáp xuống cành khế, gió làm lá bay, người em đứng nhìn tròn mắt",
+        "caption": "Bụp! Cả cành khế rung lên.",
+        "paragraphs": [
+          "Bỗng trời xa có bóng to. Bụp! Chim đáp xuống cành. Cả cây rung nhẹ, rơi lác đác vài quả.",
+          "Chú chim to lạ thường, lông vàng ánh như tia nắng. Nó nghiêng đầu, nhìn những quả khế chín."
+        ]
+      },
+      {
+        "title": "Lời chim nói",
+        "art": "assets/art-gemini/cay-khare-p08.png",
+        "artAlt": "Chim thần vàng cúi đầu nói chuyện với người em nhỏ dưới gốc cây khế, người em chắp tay lễ phép lắng nghe, vài quả khế rơi cạnh chân",
+        "caption": "“Cho tôi ăn một quả, tôi trả túi ngọc.”",
+        "paragraphs": [
+          "Chim kêu khẽ, tiếng vang như chuông xa: “Cho tôi ăn quả khế chín. Ăn xong, tôi mang trả túi ngọc.”",
+          "Em trai chạy ra cười: “Cây này sai lắm, chú chim ăn thoải mái ạ!”"
+        ]
+      },
+      {
+        "title": "Mỗi ngày chim đến",
+        "art": "assets/art-gemini/cay-khare-p09.png",
+        "artAlt": "Chim thần vàng mổ từng quả khế chín trên cành, người em ngồi gốc cây đếm quả, mẹ cảm ơn chim, nắng chiều vàng",
+        "caption": "Ăn một quả, chim gật đầu một cái.",
+        "paragraphs": [
+          "Từ đó, mỗi chiều chim lại đến. Ăn một quả, gật đầu một cái, rồi bay về núi.",
+          "Em không đếm của. Em chỉ thấy vui, vì cây mình trồng có bạn đến ăn."
+        ]
+      },
+      {
+        "title": "Chim rủ về đảo",
+        "art": "assets/art-gemini/cay-khare-p10.png",
+        "artAlt": "Chim thần xòe rộng cánh vàng chờ người em trèo lên lưng, đùi chim đeo túi da to, người em ôm cổ chim hồi hộp",
+        "caption": "“Ngồi lên lưng tôi, lấy túi ngọc.”",
+        "paragraphs": [
+          "Hôm ấy chim no quả, nói: “Đến lúc trả ơn. Ngồi lên lưng tôi, ta về đảo lấy túi ngọc.”",
+          "Em nhìn mẹ. Mẹ gật đầu cười: “Đi con, chim hiền đấy.”"
+        ]
+      },
+      {
+        "title": "Bay qua biển mây",
+        "art": "assets/art-gemini/cay-khare-p11.png",
+        "artAlt": "Chim thần vàng bay giữa biển mây trắng bồng bềnh, người em trên lưng ôm cổ chim nhìn xuống ruộng làng nhỏ xíu xanh mướt, nắng như dải lụa vàng",
+        "caption": "Gió tai óc ù ù, mây bay lướt ngang.",
+        "paragraphs": [
+          "Chim cất cánh. Gió tai óc ù ù. Ruộng làng nhỏ dần thành ô vuông xanh mướt.",
+          "Mây lướt ngang, mát lạnh cả mặt. Em ngồi trên lưng chim, tim đập thình thích như trống hội."
+        ]
+      },
+      {
+        "title": "Đảo ngọc",
+        "art": "assets/art-gemini/cay-khare-p12.png",
+        "artAlt": "Đảo núi đá lung linh các viên ngọc vàng bạc ngũ sắc nằm khắp bãi cát trắng, chim thần chỉ vào đống túi da cho người em chọn",
+        "caption": "Bãi cát trắng lấp lánh như sao rơi.",
+        "paragraphs": [
+          "Đến nơi: đảo núi đá, bãi cát trắng. Ngọc vàng, ngọc xanh nằm lấp lánh khắp nơi như sao rơi.",
+          "Chim chỉ một chiếc túi da nhỏ: “Lấy túi này. Nhớ kỹ: không mở giữa đường.”"
+        ]
+      },
+      {
+        "title": "Túi da nhẹ bâng",
+        "art": "assets/art-gemini/cay-khare-p13.png",
+        "artAlt": "Người em ngồi sau lưng chim trên đường bay về, ôm chặt túi da nhỏ buộc dây gọn gàng, mắt lim dim tin tưởng, hoàng hôn tím",
+        "caption": "Nhẹ bâng, mà ấm một bên sườn.",
+        "paragraphs": [
+          "Em cầm túi da, nhẹ bâng như túi trống. Nhưng em không mở. Em nhớ lời chim.",
+          "Đường về dài, tò mò cồn cào. Em bấm vào tay: chưa về tới nhà, chưa mở."
+        ]
+      },
+      {
+        "title": "Mở túi ở nhà",
+        "art": "assets/art-gemini/cay-khare-p14.png",
+        "artAlt": "Trong lều lá đèn dầu, người em và mẹ mở túi da, ngọc vàng vàng bạc bạc ngũ sắc đổ ra sáng lấp lóa cả căn lều, hai người che mắt vì sáng",
+        "caption": "Ngọc đổ ra — sáng cả căn lều.",
+        "paragraphs": [
+          "Về tới lều, em mới tháo dây túi. Moi ra: ngọc! Vàng, bạc, xanh, tím, rựng sáng cả căn lều.",
+          "Mẹ con nhìn nhau, mắt tròn xoe. Rồi cả hai bật cười. Tiếng cười bay ra ngoài vườn khế."
+        ]
+      },
+      {
+        "title": "Tin lan tới nhà anh",
+        "art": "assets/art-gemini/cay-khare-p15.png",
+        "artAlt": "Người anh áo lụa đứng bên cửa nhà lớn nghe người hàng xóm thì thầm chỉ tay về phía lều lá, mắt anh mở to tham lam phát sáng",
+        "caption": "Tin dữ bay nhanh hơn gió.",
+        "paragraphs": [
+          "Chuyện túi ngọc lan tới tai anh. Anh sang ngay, mắt tròn: “Em đổi không? Anh cho em hết nhà to, ruộng tốt!”",
+          "Em hiền, nghĩ một lúc rồi gật: đổi. Chỉ xin giữ lại cây khế và căn lều cho mẹ."
+        ]
+      },
+      {
+        "title": "Chim đến với anh",
+        "art": "assets/art-gemini/cay-khare-p16.png",
+        "artAlt": "Chim thần vàng đáp cành khế nhìn người anh áo lụa đang vội vàng gặt hái hết quả chín xếp thành đống, mồ hôi đổ",
+        "caption": "Chim vẫn đến. Chim nhìn rất kỹ.",
+        "paragraphs": [
+          "Chim vẫn chiều chiều đến ăn khế. Nhưng lần này, chim nhìn anh rất lâu, rất kỹ.",
+          "Anh thì hái sẵn đống khế chín, đứng canh, mắt đo từng quả chim mổ."
+        ]
+      },
+      {
+        "title": "Túi to hơn",
+        "art": "assets/art-gemini/cay-khare-p17.png",
+        "artAlt": "Trên đảo ngọc, chim thần đưa cho người anh một chiếc túi da to gấp ba, anh ôm ghì cười tham, mắt nhắm lại vì tưởng tượng",
+        "caption": "“Túi to này — của cậu.”",
+        "paragraphs": [
+          "Đến phiên anh, chim cho chọn. Anh lao ngay vào đống túi to nhất: “Túi này! Túi to ắt nhiều ngọc!”",
+          "Chim khẽ thở dài, gật đầu: “Được. Cậu giữ kỹ, đừng mở giữa đường.”"
+        ]
+      },
+      {
+        "title": "Mở giữa đò",
+        "art": "assets/art-gemini/cay-khare-p18.png",
+        "artAlt": "Trên thuyền giữa sông, người anh không nhịn nổi mở dây túi da to, khói than và bụi than bay ra phì phỏng làm anh hắt xì chói mắt, mặt đen than",
+        "caption": "Phụt! Than bay đầy mặt.",
+        "paragraphs": [
+          "Về tới giữa đò, anh không nhịn nổi. Dây túi vừa lỏng — phụt!",
+          "Không phải ngọc. Là than. Than bay ra đen cả mặt, cả tay. Anh hắt xì liên hồi, suýt làm rơi túi xuống sông."
+        ]
+      },
+      {
+        "title": "Bài học từ bụi than",
+        "art": "assets/art-gemini/cay-khare-p19.png",
+        "artAlt": "Người anh mặt lem than ngồi trước cửa nhà, nhìn đôi tay chai sần của mình rồi nhìn phía vườn khế nơi em đang tưới cây, mắt anh mở ra hiểu ra",
+        "caption": "Than không nóng — nó chỉ nhắc nhẹ.",
+        "paragraphs": [
+          "Anh ôm túi than về, ngồi trước cửa rất lâu. Than không ai thắp, chỉ là than.",
+          "Anh nhìn đôi bàn tay mình. Bàn tay chưa bao giờ vun gốc, tưới cây. Anh chợt hiểu điều em từng nói: ngọt từ miếng khế mình trồng."
+        ]
+      },
+      {
+        "title": "Hai anh em góc vườn",
+        "art": "assets/art-gemini/cay-khare-p20.png",
+        "artAlt": "Hoàng hôn, hai anh em cùng tưới cây khế, anh cuốc vun gốc, em gáo tưới nước, mẹ già ngồi ghế tre cười, cây khế lại đơm hoa khế trắng li ti",
+        "caption": "Ngọt từ miếng khế — mà ngọt nhất là mình cùng trồng.",
+        "paragraphs": [
+          "Sáng hôm sau, anh sang góc vườn, xin em một chiếc cuốc. Anh bắt đầu vun gốc khế.",
+          "Chiều chiều, hai anh em thay nhau tưới. Cây khế lại đơm hoa trắng li ti, thơm như gạo mới.",
+          "Mùa sau, khế lại vàng. Anh cắt cho em miếng to nhất: “Em ăn trước, cây em trồng trước.” Ngọt từ miếng khế — mà ngọt nhất, là hai anh em cùng trồng."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "beat": "Chia phần", "kind": "giữ", "orig": "Anh tham chiếm nhà ruộng, em chỉ có cây khế", "pt": "Giữ nguyên, thêm chi tiết em dắt mẹ về ở cùng", "note": "Thêm tình mẫu tử cho ấm." },
+    { "beat": "Chăm cây", "kind": "thêm", "orig": "Kể ngắn", "pt": "Thêm nhịp tưới nước - vun gốc - bắt sâu", "note": "Vì sao cây sai quả — bé cần thấy sự chăm." },
+    { "beat": "Chim thần", "kind": "giữ", "orig": "Chim ăn khế hứa trả ơn", "pt": "Chim ăn một quả, gật đầu một cái — nhịp thân thiện", "note": "Quan hệ cho - nhận rõ ràng, dễ thương." },
+    { "beat": "Túi ngọc", "kind": "giữ", "orig": "Dặn không mở giữa đường", "pt": "Giữ nguyên, thêm chi tiết em bấm tay nhịn tò mò", "note": "Khoảnh khắc rèn lòng kiên nhẫn." },
+    { "beat": "Anh đổi tài sản", "kind": "giữ", "orig": "Anh đòi đổi cả nhà ruộng lấy cây khế", "pt": "Em đổi, chỉ giữ lại cây khế và lều mẹ", "note": "Em hiền nhưng không tham — giữ đúng chất." },
+    { "beat": "Phần phạt anh", "kind": "đổi nhẹ", "orig": "Túi than hồng và lửa thiêu rụi nhà anh", "pt": "Túi than thường, anh lem mặt, ngồi suy ngẫm", "note": "Không lửa cháy — chỉ bụi than như lời nhắc." },
+    { "beat": "Kết", "kind": "đổi", "orig": "Anh mất trắng, kết cục xấu", "pt": "Anh hiểu ra, sang xin cuốc, hai anh em cùng chăm cây", "note": "Hạt giống: ngọt nhất là mình cùng trồng." },
+    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Ngọt từ miếng khế - biến tấu cuối: ngọt nhất là cùng trồng", "note": "Đúng chuỗi điệp khúc Leoz 3 lần." }
+  ],
+  "seedSentence": "Ngọt từ miếng khế — mà ngọt nhất, là hai anh em cùng trồng.",
+  "glossary": [
+    { "term": "khế", "note": "quả chua ngát, cắt miếng như ngôi sao" },
+    { "term": "túi da", "note": "cái túi may bằng da, rất bền" },
+    { "term": "vun gốc", "note": "thêm đất quanh gốc cây cho cây khỏe" }
+  ]
+}
