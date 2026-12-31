@@ -85,7 +85,7 @@ async function run() {
       art.append(img);
       const no = el('span', 'bk-pageno', String(pg.i + 1));
       const txt = el('div', 'bk-text');
-      txt.append(el('h2', 'bk-scene-title', s.title));
+      // kể liền mạch: không tiêu đề cảnh, chỉ lời kể dưới tranh
       s.paragraphs.forEach((p) => {
         txt.append(el('p', isRefrain(p, st.leozstudio.refrain) ? 'refrain' : null, p));
       });

@@ -259,16 +259,8 @@ a.card-cta{text-decoration:none;display:inline-block}
 }
 .progress>i{display:block;height:100%;width:0;background:var(--clay);transition:width .15s linear}
 
-/* khung cảnh (bản Leoz-Studio) */
-.scene{margin:0 0 2.1rem}
-.scene-head{display:flex;align-items:center;gap:.8rem;margin:0 0 .7rem}
-.scene-no{
-  font-family:var(--font-display);font-weight:800;font-size:.85rem;flex:0 0 auto;
-  background:var(--honey);border:2px solid var(--ink);border-radius:50%;
-  width:2.5rem;height:2.5rem;display:grid;place-items:center;box-shadow:2px 2px 0 rgba(62,49,40,.35);
-  transform:rotate(-4deg);
-}
-.scene-title{font-family:var(--font-display);font-weight:800;font-size:clamp(1.25rem,3vw,1.7rem);margin:0}
+/* khung cảnh (bản Leoz-Studio) — kể liền mạch, không tiêu đề cảnh */
+.scene{margin:0 0 1.15rem}
 .scene-art{
   border:2px solid var(--ink);border-radius:20px 14px 18px 12px;overflow:hidden;margin:.2rem 0 .35rem;
   box-shadow:var(--shadow-soft);background:#FFFDF6;
@@ -279,10 +271,6 @@ a.card-cta{text-decoration:none;display:inline-block}
   text-align:center;margin:.15rem 0 .8rem;transform:rotate(-.7deg);
 }
 .scene p{font-size:var(--fs);margin:.65rem 0;max-width:66ch}
-.scene p:first-of-type::first-letter{
-  font-family:var(--font-display);font-weight:800;color:var(--clay);
-  font-size:2.7em;float:left;line-height:.85;padding:.06em .12em 0 0;
-}
 .refrain{
   font-family:var(--font-display);font-weight:700;color:#8a5a3c;
   background:#FBE8BD;border:2px dashed var(--honey);border-radius:16px 10px 14px 10px;
@@ -322,7 +310,6 @@ a.card-cta{text-decoration:none;display:inline-block}
 .orig-pane .orig-src{font-size:.8rem;color:var(--ink-soft);margin:0 0 .8rem;line-height:1.5}
 .orig-pane p{font-size:.94rem;line-height:1.75;margin:.55rem 0}
 .compare .scene p{font-size:calc(var(--fs) - .06rem)}
-.compare .scene p:first-of-type::first-letter{font-size:2.2em}
 .compare .scene-art img{max-height:340px;object-fit:cover}
 
 .story-loading{color:var(--ink-soft);font-family:var(--font-hand);font-size:1.5rem;text-align:center;padding:3rem 0}

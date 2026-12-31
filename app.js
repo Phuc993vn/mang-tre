@@ -54,13 +54,9 @@ function isRefrain(p, refrain) {
 }
 
 function renderScene(section, st, compare) {
+  // kể liền mạch: không hiện số cảnh hay tiêu đề, chỉ tranh + lời kể
   const sc = el('section', 'scene');
-  const head = el('div', 'scene-head');
-  head.append(el('span', 'scene-no', 'cảnh'), el('h3', 'scene-title', section.title));
-  sc.append(head);
-
   const art = el('figure', 'scene-art');
-  art.style.margin = '.2rem 0 .35rem';
   const img = el('img');
   // ưu tiên tranh Gemini (PNG) nếu có, trang .svg làm phương án dự phòng
   if (/\.svg$/.test(section.art)) {
