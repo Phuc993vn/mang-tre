@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mẫu giao diện kiểu Google Sites — Măng Tre Cổ Tích</title>
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{
+  --gs-blue:#1a73e8; --gs-blue-dark:#1557b0; --gs-ink:#202124; --gs-grey:#5f6368;
+  --gs-line:#dadce0; --gs-bg:#f8f9fa; --gs-card:#fff;
+}
+.gs-body{margin:0;font-family:'Nunito','Roboto',system-ui,sans-serif;color:var(--gs-ink);background:#fff}
+.gs-top{display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem;border-bottom:1px solid var(--gs-line)}
+.gs-top img{width:34px;height:34px;border-radius:50%}
+.gs-top strong{font-family:'Baloo 2',sans-serif;font-size:1.05rem}
+.gs-top .sp{flex:1}
+.gs-login{font-family:'Roboto',sans-serif;font-weight:500;font-size:.9rem;display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--gs-blue);color:#fff;border:none;border-radius:999px;padding:.55rem 1.15rem;cursor:pointer;
+  box-shadow:0 1px 3px rgba(60,64,67,.3);transition:background .15s, box-shadow .15s}
+.gs-login:hover{background:var(--gs-blue-dark);box-shadow:0 2px 6px rgba(60,64,67,.35)}
+
+.gs-banner{position:relative;height:230px;overflow:hidden}
+.gs-banner img{width:100%;height:100%;object-fit:cover}
+.gs-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,33,36,.05),rgba(32,33,36,.55))}
+.gs-banner-txt{position:absolute;left:0;right:0;bottom:1rem;text-align:center;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.gs-banner-txt h1{font-family:'Baloo 2',sans-serif;font-size:clamp(1.6rem,4.5vw,2.6rem);margin:0}
+.gs-banner-txt p{margin:.25rem 0 0;font-size:.95rem;opacity:.92}
+
+.gs-nav{position:sticky;top:0;z-index:5;display:flex;gap:.2rem;justify-content:center;flex-wrap:wrap;
+  background:#fff;border-bottom:1px solid var(--gs-line);padding:.45rem .8rem;box-shadow:0 1px 2px rgba(60,64,67,.12)}
+.gs-nav a{text-decoration:none;color:var(--gs-grey);font-weight:600;font-size:.92rem;padding:.5rem .95rem;border-radius:8px;transition:background .15s,color .15s}
+.gs-nav a:hover,.gs-nav a.is-on{background:#e8f0fe;color:var(--gs-blue)}
+
+.gs-main{max-width:1080px;margin:auto;padding:1.4rem 1rem}
+.gs-hero{text-align:center;padding:1rem 0 1.4rem}
+.gs-hero h2{font-family:'Baloo 2',sans-serif;font-size:clamp(1.4rem,3.6vw,2rem);margin:0 0 .4rem}
+.gs-hero p{color:var(--gs-grey);margin:0 auto .9rem;max-width:56ch}
+.gs-cta{display:inline-flex;gap:.6rem;align-items:center;background:var(--gs-blue);color:#fff;text-decoration:none;
+  font-weight:600;border-radius:999px;padding:.65rem 1.5rem;box-shadow:0 1px 3px rgba(60,64,67,.3)}
+.gs-cta:hover{background:var(--gs-blue-dark)}
+.gs-cta--alt{background:#fff;color:var(--gs-blue);border:1.5px solid var(--gs-blue);box-shadow:none}
+
+.gs-section-title{display:flex;align-items:center;gap:.6rem;margin:1.2rem 0 .7rem;color:var(--gs-ink)}
+.gs-section-title h3{font-family:'Baloo 2',sans-serif;font-size:1.15rem;margin:0}
+.gs-section-title span{color:var(--gs-grey);font-size:.85rem}
+
+.gs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.gs-card{background:var(--gs-card);border:1px solid var(--gs-line);border-radius:16px;overflow:hidden;display:grid;
+  transition:box-shadow .2s ease, transform .2s ease}
+.gs-card:hover{box-shadow:0 4px 18px rgba(60,64,67,.22);transform:translateY(-3px)}
+.gs-card .im{height:140px;overflow:hidden}
+.gs-card .im img{width:100%;height:100%;object-fit:cover;display:block}
+.gs-card .bd{padding:.8rem .9rem .9rem;display:grid;gap:.3rem}
+.gs-card .bd strong{font-family:'Baloo 2',sans-serif;font-size:1.02rem}
+.gs-card .bd small{color:var(--gs-grey);font-size:.8rem}
+.gs-card .go{margin-top:.35rem;color:var(--gs-blue);font-weight:700;font-size:.88rem;text-decoration:none}
+.gs-card .go:hover{text-decoration:underline}
+
+.gs-note{margin-top:1.6rem;background:#e8f0fe;border:1px solid #c6dafc;border-radius:14px;padding:.9rem 1rem;font-size:.9rem;color:#174ea6}
+.gs-foot{margin-top:2rem;border-top:1px solid var(--gs-line);padding:1rem;text-align:center;color:var(--gs-grey);font-size:.82rem}
+</style>
+</head>
+<body class="gs-body">
+
+<div class="gs-top">
+  <img src="assets/icons/logo.png" alt="">
+  <strong>Măng Tre Cổ Tích</strong>
+  <span class="sp"></span>
+  <button class="gs-login" onclick="mtToast('Mẫu Google Sites: Đăng nhập')">👤 Đăng nhập</button>
+</div>
+
+<div class="gs-banner">
+  <img src="assets/art-gemini/rua-va-tho-cover.jpg" alt="">
+  <div class="gs-banner-txt">
+    <h1>Tủ truyện cổ tích cho bé</h1>
+    <p>Đọc · Nghe · Tập đọc — kể liền mạch bằng giọng Leoz-Studio</p>
+  </div>
+</div>
+
+<nav class="gs-nav">
+  <a class="is-on" href="#gs-sach">Kệ truyện</a>
+  <a href="#">Đêm ngon giấc</a>
+  <a href="#">Bầu trời sự tích</a>
+  <a href="#">Đèn lồng</a>
+  <a href="#">Khu phụ huynh</a>
+</nav>
+
+<main class="gs-main">
+  <section class="gs-hero">
+    <h2>Chào bé! Hôm nay mình đọc gì?</h2>
+    <p>10 truyện cổ tích chọn lọc, tranh vẽ riêng từng cảnh, giọng đọc hai nhân vật, song ngữ Việt–Anh và góc ru ngủ trước khi đi bed.</p>
+    <a class="gs-cta" href="#gs-sach">📖 Bắt đầu đọc</a>
+    <a class="gs-cta gs-cta--alt" href="#">🌙 Nghe radio truyện đêm</a>
+  </section>
+
+  <div class="gs-section-title" id="gs-sach">
+    <h3>Kệ truyện</h3><span>bấm vào một cuốn để mở</span>
+  </div>
+  <div class="gs-grid" id="gs-grid"></div>
+
+  <div class="gs-note">
+    💡 <strong>Ghi chú:</strong> đây là bản xem thử phong cách Google Sites (banner ảnh lớn, thanh menu dính đầu, thẻ trắng bo góc + bóng mỏng, nút Google xanh, font Roboto). Nếu bạn muốn tôi sao chính xác trang Sites của mình: bấm <em>Chia sẻ → Xuất bản / Anyone with the link</em> rồi gửi link <code>/view</code> (hoặc chụp màn hình gửi tôi).
+  </div>
+</main>
+
+<footer class="gs-foot">Măng Tre Cổ Tích · truyện public domain kể lại theo văn phong Leoz-Studio</footer>
+
+<script src="auth.js"></script>
+<script type="module">
+const { stories } = await fetch('data/index.json').then((r) => r.json());
+const grid = document.getElementById('gs-grid');
+for (const s of stories) {
+  const st = await fetch(`data/stories/${s}.json`).then((r) => r.json());
+  const a = document.createElement('a');
+  a.className = 'gs-card';
+  a.href = `reader.html?slug=${s}`;
+  a.innerHTML = `<div class="im"><img src="${st.cover}" alt="" loading="lazy"></div>
+    <div class="bd"><strong>${st.title}</strong><small>${st.subtitle}</small><span class="go">Đọc truyện →</span></div>`;
+  grid.append(a);
+}
+</script>
+</body>
+</html>
