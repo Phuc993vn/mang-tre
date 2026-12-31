@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chọn mẫu nút Đăng nhập — Măng Tre Cổ Tích</title>
+<link rel="icon" href="assets/icons/logo-192.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.demo-wrap{max-width:860px;margin:auto;padding:1.2rem;display:grid;gap:1.2rem}
+.demo-h{font-family:var(--font-display);font-size:1.3rem;margin:0}
+.demo-sub{color:var(--ink-soft);margin:.2rem 0 0}
+.demo-box{border:2px dashed var(--ink-soft);border-radius:18px;overflow:hidden;background:#FFFDF6}
+.demo-tag{display:inline-block;font-family:var(--font-display);background:var(--ink);color:#FFFDF6;padding:.25rem .9rem;border-radius:0 0 12px 0;margin-bottom:.4rem}
+.demo-note{padding:.5rem .9rem .8rem;color:var(--ink-soft);font-size:.85rem;border-top:1.5px dashed var(--honey)}
+
+/* ===== MẪU A: nút trắng viền đậm (hoà với phong cách truyện) ===== */
+.hA{display:flex;align-items:center;gap:.9rem;padding:.8rem 1rem;border-bottom:2px solid var(--ink);background:#FFFDF6}
+.hA .sp{flex:1}
+.btnA{font-family:var(--font-display);font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:999px;padding:.5rem 1.15rem;cursor:pointer;
+  box-shadow:2.5px 2.5px 0 rgba(62,49,40,.28);transition:transform .15s ease, box-shadow .15s ease}
+.btnA:hover{transform:translate(-1px,-2px);box-shadow:4px 5px 0 rgba(62,49,40,.3)}
+.btnA .ico{width:1.15rem;height:1.15rem;border-radius:50%;background:var(--honey);display:grid;place-items:center;font-size:.7rem}
+
+/* ===== MẪU B: nút mật ong đặc — nổi như nút chính ===== */
+.hB{display:flex;align-items:center;gap:.9rem;padding:.8rem 1rem;border-bottom:2px solid var(--ink);
+  background:linear-gradient(90deg,#FFFDF6,#FBF3E4)}
+.hB .sp{flex:1}
+.btnB{font-family:var(--font-display);font-weight:800;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--honey);color:var(--ink);border:2.5px solid var(--ink);border-radius:14px;padding:.55rem 1.3rem;cursor:pointer;
+  box-shadow:0 6px 0 #C98F2B, 0 10px 18px rgba(201,143,43,.35);transition:transform .12s ease, box-shadow .12s ease}
+.btnB:hover{transform:translateY(2px);box-shadow:0 4px 0 #C98F2B, 0 6px 12px rgba(201,143,43,.3)}
+.btnB:active{transform:translateY(5px);box-shadow:0 1px 0 #C98F2B}
+
+/* ===== MẪU C: avatar tròn + menu sổ (kiểu app hiện đại) ===== */
+.hC{display:flex;align-items:center;gap:.9rem;padding:.8rem 1rem;border-bottom:2px solid var(--ink);background:#FFFDF6}
+.hC .sp{flex:1}
+.avC{width:2.6rem;height:2.6rem;border-radius:50%;border:2.5px solid var(--ink);background:linear-gradient(135deg,#7FB5C9,#7FA07C);
+  display:grid;place-items:center;font-size:1.15rem;cursor:pointer;position:relative;box-shadow:0 3px 8px rgba(62,49,40,.25)}
+.avC::after{content:"";position:absolute;right:-2px;bottom:-2px;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--clay);border:2px solid #fff}
+.menuC{position:absolute;top:110%;right:0;background:#FFFDF6;border:2px solid var(--ink);border-radius:14px;padding:.4rem;
+  display:none;gap:.15rem;min-width:180px;box-shadow:0 14px 40px rgba(62,49,40,.28);z-index:5}
+.menuC a,.menuC button{display:flex;gap:.5rem;align-items:center;border:none;background:none;font-family:var(--font-display);
+  font-size:.9rem;color:var(--ink);padding:.5rem .7rem;border-radius:10px;cursor:pointer;text-align:left;width:100%}
+.menuC a:hover,.menuC button:hover{background:var(--cream,#FBF3E4)}
+.hC .who{position:relative}
+.hC .who.open .menuC{display:grid}
+
+/* ===== MẪU D: pill gradient ấm — kiểu web hiện đại ===== */
+.hD{display:flex;align-items:center;gap:.9rem;padding:.8rem 1rem;border-bottom:2px solid var(--ink);background:#FFFDF6}
+.hD .sp{flex:1}
+.btnD{font-family:var(--font-display);font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.5rem;
+  background:linear-gradient(120deg,#E07856,#C96B84);color:#FFF7E8;border:none;border-radius:999px;padding:.6rem 1.35rem;
+  cursor:pointer;box-shadow:0 8px 20px rgba(201,107,132,.4), inset 0 1px 0 rgba(255,255,255,.35);transition:filter .15s ease, transform .15s ease}
+.btnD:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btnD.logined{background:#FFFDF6;color:var(--ink);border:2px solid var(--ink);box-shadow:none;gap:.55rem}
+.btnD .dot{width:1.35rem;height:1.35rem;border-radius:50%;background:#F2B950;display:grid;place-items:center;font-size:.8rem}
+</style>
+</head>
+<body class="pt-body">
+
+<main class="demo-wrap">
+  <h1 class="demo-h">🎨 Chọn mẫu nút Đăng nhập</h1>
+  <p class="demo-sub">Bấm thử từng mẫu — chọn mẫu nào thì báo tôi số/mã mẫu (ví dụ: “chọn mẫu B”).</p>
+
+  <div class="demo-box">
+    <span class="demo-tag">MẪU A</span>
+    <header class="hA">
+      <img src="assets/icons/logo.png" alt="" style="width:40px;height:40px;border-radius:10px">
+      <strong style="font-family:var(--font-display)">Măng Tre Cổ Tích</strong>
+      <span class="sp"></span>
+      <button class="btnA" onclick="mtToast('Mẫu A: Đăng nhập')"><span class="ico">👤</span> Đăng nhập</button>
+    </header>
+    <p class="demo-note">Nút trắng viền đậm + bóng nhấn nhẹ — hoà hoàn toàn với phong cách truyện tranh ấm của web. Nhẹ nhàng, không gây chú ý quá mức cho bé.</p>
+  </div>
+
+  <div class="demo-box">
+    <span class="demo-tag">MẪU B</span>
+    <header class="hB">
+      <img src="assets/icons/logo.png" alt="" style="width:40px;height:40px;border-radius:10px">
+      <strong style="font-family:var(--font-display)">Măng Tre Cổ Tích</strong>
+      <span class="sp"></span>
+      <button class="btnB" onclick="mtToast('Mẫu B: Đăng nhập')">🔑 Đăng nhập</button>
+    </header>
+    <p class="demo-note">Nút mật ong đặc, nền lún xuống khi bấm (kiểu nút chơi game) — nổi bật như nút hành động chính, bé và phụ huynh đều thấy ngay.</p>
+  </div>
+
+  <div class="demo-box">
+    <span class="demo-tag">MẪU C</span>
+    <header class="hC">
+      <img src="assets/icons/logo.png" alt="" style="width:40px;height:40px;border-radius:10px">
+      <strong style="font-family:var(--font-display)">Măng Tre Cổ Tích</strong>
+      <span class="sp"></span>
+      <div class="who" id="whoC">
+        <button class="avC" onclick="document.getElementById('whoC').classList.toggle('open')">🐣</button>
+        <nav class="menuC">
+          <button onclick="mtToast('Mẫu C: Đăng nhập')">👤 Đăng nhập</button>
+          <button onclick="mtToast('Mẫu C: Đổi người dùng')">🔄 Đổi người dùng</button>
+          <button onclick="mtToast('Mẫu C: Khu phụ huynh')">👨‍👩‍👧 Khu phụ huynh</button>
+        </nav>
+      </div>
+    </header>
+    <p class="demo-note">Chỉ một chấm tròn avatar (có chấm đỏ báo hiệu chưa đăng nhập) — bấm mới sổ menu. Gọn nhất, kiểu ứng dụng hiện đại (Netflix / YouTube Kids).</p>
+  </div>
+
+  <div class="demo-box">
+    <span class="demo-tag">MẪU D</span>
+    <header class="hD">
+      <img src="assets/icons/logo.png" alt="" style="width:40px;height:40px;border-radius:10px">
+      <strong style="font-family:var(--font-display)">Măng Tre Cổ Tích</strong>
+      <span class="sp"></span>
+      <button class="btnD" onclick="mtToast('Mẫu D: Đăng nhập')">✨ Đăng nhập</button>
+      <button class="btnD logined" onclick="mtToast('Mẫu D: đã đăng nhập')"><span class="dot">🐼</span> Bảo Bảo ▾</button>
+    </header>
+    <p class="demo-note">Hai trạng thái: chưa vào = pill gradient cam-hồng "Đăng nhập"; đã vào = pill trắng avatar + tên bé. Kiểu web dịch vụ hiện đại.</p>
+  </div>
+</main>
+
+<script src="auth.js"></script>
+</body>
+</html>

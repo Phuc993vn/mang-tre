@@ -756,8 +756,10 @@ a.card-cta{text-decoration:none;display:inline-block}
 .auth-go:hover{filter:brightness(1.08)}
 .auth-note{font-size:.82rem;color:var(--ink-soft)}
 .auth-x{position:absolute;top:.6rem;right:.7rem;border:none;background:transparent;font-size:1rem;cursor:pointer;color:var(--ink-soft)}
-.auth-chip{display:inline-flex;align-items:center;gap:.35rem;font-family:var(--font-display);font-weight:700;font-size:.85rem;
-  border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);padding:.25rem .7rem .25rem .3rem;cursor:pointer;margin-left:auto}
+ .auth-chip{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--font-display);font-weight:700;font-size:.88rem;
+  border:2.5px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);padding:.3rem .95rem;cursor:pointer;margin-left:auto;
+  box-shadow:2.5px 2.5px 0 rgba(62,49,40,.28);transition:transform .15s ease,box-shadow .15s ease}
+.auth-chip:hover{transform:translate(-1px,-2px);box-shadow:4px 5px 0 rgba(62,49,40,.3)}
 .rd-bar .auth-chip{background:rgba(251,243,228,.1);color:#FBF3E4;border-color:rgba(251,243,228,.35);margin-left:0}
 .nt-bar .auth-chip,.sky-bar .auth-chip{background:rgba(243,231,208,.08);color:#F3E7D0;border-color:rgba(243,231,208,.35);margin-left:0}
 .auth-chip-av{width:1.6rem;height:1.6rem;border-radius:50%;display:grid;place-items:center;font-size:.95rem}

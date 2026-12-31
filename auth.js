@@ -234,7 +234,7 @@
     bar.append(chip);
     const paint = () => {
       const u = MTAuth.user;
-      if (!u || !u.id) { chip.innerHTML = '👤 <span>Vào bằng tài khoản</span>'; return; }
+      if (!u || !u.id) { chip.innerHTML = '👤 <span>Đăng nhập</span>'; chip.title = 'Đăng nhập / tạo tài khoản'; return; }
       chip.innerHTML = `<span class="auth-chip-av" style="background:${u.color}">${u.avatar}</span> <span>${u.name}</span>` +
         (u.kind === 'parent' ? ' 🛡️' : '');
       chip.title = 'Bấm để đổi người dùng / đăng xuất';
