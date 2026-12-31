@@ -837,3 +837,27 @@ a.card-cta{text-decoration:none;display:inline-block}
 .auth-pickwrap{display:grid;gap:.3rem}
 .auth-picklbl{font-size:.8rem;font-weight:700;color:var(--ink-soft)}
 .auth-pane label small{font-weight:400;color:var(--ink-soft)}
+
+/* ---------- form đầy đủ trong modal ---------- */
+.auth-h{font-family:var(--font-display);font-size:1.1rem;margin:.2rem 0 .15rem;text-align:center}
+.auth-bigbtn{
+  width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.8rem;
+  background:#FBFAF8;border:1.5px solid #E0DDD8;border-radius:999px;padding:.65rem 1.1rem;cursor:pointer;
+  transition:border-color .15s ease,background .15s ease;margin:.4rem 0 .2rem;
+}
+.auth-bigbtn:hover{border-color:#0E7A5F;background:#F3FBF8}
+.auth-bigbtn-ico{font-size:1.25rem;color:#1F1F1F}
+.auth-bigbtn-txt{text-align:left;font-weight:700;color:#1A1A1A;font-size:.95rem;line-height:1.25}
+.auth-bigbtn-arrow{color:#0E7A5F;font-weight:800;font-size:1.1rem}
+.auth-or{display:grid;place-items:center;margin:.55rem 0 .35rem}
+.auth-or span{font-size:.78rem;color:var(--ink-soft);background:#FFFDF6;padding:0 .6rem;position:relative}
+.auth-or::before{content:"";position:absolute;left:1rem;right:1rem;height:1px;background:var(--honey);opacity:.6}
+.auth-passbox{position:relative;display:block}
+.auth-passbox input{width:100%;padding-right:2.6rem}
+.auth-eye{position:absolute;right:.5rem;top:50%;transform:translateY(-50%);border:none;background:none;cursor:pointer;font-size:1rem;opacity:.55}
+.auth-eye:hover{opacity:1}
+.auth-formrow{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.auth-check{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:600;color:var(--ink-soft)}
+.auth-back{text-align:center;margin:.45rem 0 0}
+.auth-two{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+@media (max-width:420px){.auth-two{grid-template-columns:1fr}}
