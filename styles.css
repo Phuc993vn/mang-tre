@@ -799,3 +799,41 @@ a.card-cta{text-decoration:none;display:inline-block}
 .pt-set small{font-weight:400;color:var(--ink-soft)}
 .pt-check{grid-template-columns:auto 1fr;align-items:center;display:flex;gap:.5rem}
 .pt-note{color:var(--ink-soft);font-size:.82rem}
+
+/* ---------- Cặp nút Đăng nhập / Đăng ký (theo mẫu) ---------- */
+.auth-btns{display:inline-flex;align-items:center;gap:.5rem;margin-left:auto}
+.auth-btln{
+  font-family:var(--font-body);font-weight:600;font-size:.88rem;color:#333;
+  background:#fff;border:1.5px solid #CCC;border-radius:999px;padding:.42rem 1.05rem;cursor:pointer;
+  transition:border-color .15s ease,color .15s ease,background .15s ease;
+}
+.auth-btln:hover{border-color:#0E7A5F;color:#0E7A5F;background:#F3FBF8}
+.auth-btsu{
+  font-family:var(--font-body);font-weight:700;font-size:.88rem;color:#fff;
+  background:#0E7A5F;border:none;border-radius:999px;padding:.5rem 1.3rem;cursor:pointer;
+  box-shadow:0 2px 8px rgba(14,122,95,.35);transition:background .15s ease,transform .15s ease;
+}
+.auth-btsu:hover{background:#0C6B52;transform:translateY(-1px)}
+.auth-userchip{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--font-display);font-weight:700;font-size:.88rem;
+  border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);padding:.28rem .9rem .28rem .3rem;cursor:pointer;
+  box-shadow:2px 2px 0 rgba(62,49,40,.25)}
+/* nền tối (reader/night/sky) */
+.rd-bar .auth-btns,.nt-bar .auth-btns,.sky-bar .auth-btns{margin-left:0}
+.rd-bar .auth-btln,.nt-bar .auth-btln,.sky-bar .auth-btln{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5);color:#F3E7D0}
+.rd-bar .auth-btln:hover,.nt-bar .auth-btln:hover,.sky-bar .auth-btln:hover{border-color:#7FCDB2;color:#9FE3C6}
+.rd-bar .auth-btsu,.nt-bar .auth-btsu,.sky-bar .auth-btsu{background:#12A37E}
+.rd-bar .auth-userchip,.nt-bar .auth-userchip,.sky-bar .auth-userchip{background:rgba(251,243,228,.1);border-color:rgba(251,243,228,.4);color:#F3E7D0}
+/* tabs modal */
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;background:#F1EBDD;border-radius:14px;padding:.3rem;margin:.5rem 0 .8rem}
+.auth-tab{font-family:var(--font-display);font-weight:700;font-size:.95rem;border:none;background:transparent;color:var(--ink-soft);
+  border-radius:10px;padding:.5rem .6rem;cursor:pointer}
+.auth-tab.is-on{background:#fff;color:#0E7A5F;box-shadow:0 1px 4px rgba(62,49,40,.18)}
+.auth-go--green{background:#0E7A5F}
+.auth-go--green:hover{filter:brightness(1.08)}
+.auth-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.auth-linkbtn{font-family:var(--font-display);font-size:.82rem;font-weight:700;color:#0E7A5F;background:none;border:none;
+  cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.auth-mini{display:grid;gap:.5rem;border-top:1.5px dashed var(--honey);margin-top:.6rem;padding-top:.6rem}
+.auth-pickwrap{display:grid;gap:.3rem}
+.auth-picklbl{font-size:.8rem;font-weight:700;color:var(--ink-soft)}
+.auth-pane label small{font-weight:400;color:var(--ink-soft)}
