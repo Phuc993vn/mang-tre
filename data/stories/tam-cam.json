@@ -237,19 +237,78 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Mở đầu", "kind": "giữ", "orig": "Tấm mồ côi ở với dì ghẻ, Cám được cưng", "pt": "Giữ nguyên, thêm chi tiết nón vá hai miếng, gà con", "note": "Vật mồi mở đầu + hoàn cảnh dẫn (quy tắc 11)." },
-    { "beat": "Bắt tép - bị lừa", "kind": "giữ", "orig": "Cám trút giỏ tép của Tấm", "pt": "Giữ nguyên, thêm chi tiết cú lừa vò tóc", "note": "Bản gốc có sẵn chi tiết này." },
-    { "beat": "Bụt hiện lên", "kind": "giữ", "orig": "Bụt chỉ cho bắt tép còn lại và nuôi cá bống", "pt": "Ông lão râu bạc = Bụt, xuất hiện 2 lần với vầng sáng", "note": "Thần giữ vai trò hiền là như bản gốc." },
-    { "beat": "Cá bống", "kind": "đổi nhẹ", "orig": "Bị dì bắt về ăn, Tấm chôn xương dưới giường", "pt": "Bống trốn sang ao sau vườn, dẫn theo cả đàn", "note": "Bỏ chi tiết chết/chôn xương — không mất bạn, chỉ dọn nhà." },
-    { "beat": "Hội làng", "kind": "giữ", "orig": "Bụt tặng yếm đỏ, giày ngà, Tấm đi hội", "pt": "Đàn bống tặng yếm đỏ từ ao (bỏ giày ngà)", "note": "Vật tặng đến từ bạn bống — khép vòng tình bạn." },
-    { "beat": "Làm hoàng hậu", "kind": "bỏ", "orig": "Vua nhặt được giày, rước Tấm về cung", "pt": "Bỏ hẳn", "note": "Kết cung đình mở chuỗi dài; bản này giữ đúng phạm vi làng quê cho bé." },
-    { "beat": "Phần trả thù", "kind": "bỏ", "orig": "Dì Cám hại Tấm nhiều lần; Tấm hóa chim, cây, khung cửi; cuối Tấm trả thù", "pt": "Bỏ toàn bộ", "note": "Không rùng rợm, không trả thù — đúng tinh thần Leoz cho bé 4-9 tuổi." },
-    { "beat": "Kết", "kind": "thêm", "orig": "Tấm trở thành hoàng hậu", "pt": "Tấm về nhà trong đêm hội, cho bống ăn, dì Cám im lặng", "note": "Hạt giống: hiền như nước, cuối cùng nước mát cả dòng sông." }
+    {
+      "beat": "Mở đầu",
+      "kind": "giữ",
+      "orig": "Tấm mồ côi ở với dì ghẻ, Cám được cưng",
+      "pt": "Giữ nguyên, thêm chi tiết nón vá hai miếng, gà con",
+      "note": "Vật mồi mở đầu + hoàn cảnh dẫn (quy tắc 11)."
+    },
+    {
+      "beat": "Bắt tép - bị lừa",
+      "kind": "giữ",
+      "orig": "Cám trút giỏ tép của Tấm",
+      "pt": "Giữ nguyên, thêm chi tiết cú lừa vò tóc",
+      "note": "Bản gốc có sẵn chi tiết này."
+    },
+    {
+      "beat": "Bụt hiện lên",
+      "kind": "giữ",
+      "orig": "Bụt chỉ cho bắt tép còn lại và nuôi cá bống",
+      "pt": "Ông lão râu bạc = Bụt, xuất hiện 2 lần với vầng sáng",
+      "note": "Thần giữ vai trò hiền là như bản gốc."
+    },
+    {
+      "beat": "Cá bống",
+      "kind": "đổi nhẹ",
+      "orig": "Bị dì bắt về ăn, Tấm chôn xương dưới giường",
+      "pt": "Bống trốn sang ao sau vườn, dẫn theo cả đàn",
+      "note": "Bỏ chi tiết chết/chôn xương — không mất bạn, chỉ dọn nhà."
+    },
+    {
+      "beat": "Hội làng",
+      "kind": "giữ",
+      "orig": "Bụt tặng yếm đỏ, giày ngà, Tấm đi hội",
+      "pt": "Đàn bống tặng yếm đỏ từ ao (bỏ giày ngà)",
+      "note": "Vật tặng đến từ bạn bống — khép vòng tình bạn."
+    },
+    {
+      "beat": "Làm hoàng hậu",
+      "kind": "bỏ",
+      "orig": "Vua nhặt được giày, rước Tấm về cung",
+      "pt": "Bỏ hẳn",
+      "note": "Kết cung đình mở chuỗi dài; bản này giữ đúng phạm vi làng quê cho bé."
+    },
+    {
+      "beat": "Phần trả thù",
+      "kind": "bỏ",
+      "orig": "Dì Cám hại Tấm nhiều lần; Tấm hóa chim, cây, khung cửi; cuối Tấm trả thù",
+      "pt": "Bỏ toàn bộ",
+      "note": "Không rùng rợm, không trả thù — đúng tinh thần Leoz cho bé 4-9 tuổi."
+    },
+    {
+      "beat": "Kết",
+      "kind": "thêm",
+      "orig": "Tấm trở thành hoàng hậu",
+      "pt": "Tấm về nhà trong đêm hội, cho bống ăn, dì Cám im lặng",
+      "note": "Hạt giống: hiền như nước, cuối cùng nước mát cả dòng sông."
+    }
   ],
   "seedSentence": "Hiền như nước — cuối cùng, nước mát cả một dòng sông.",
   "glossary": [
-    { "term": "yếm đỏ", "note": "áo yếm màu đỏ điều bé gái xưa vẫn mặc đi hội" },
-    { "term": "nia", "note": "cây sấy thóc bằng tre, hình như cái quạt lớn" },
-    { "term": "phướng", "note": "dải vải màu treo lên trong ngày hội" }
-  ]
+    {
+      "term": "yếm đỏ",
+      "note": "áo yếm màu đỏ điều bé gái xưa vẫn mặc đi hội"
+    },
+    {
+      "term": "nia",
+      "note": "cây sấy thóc bằng tre, hình như cái quạt lớn"
+    },
+    {
+      "term": "phướng",
+      "note": "dải vải màu treo lên trong ngày hội"
+    }
+  ],
+  "cat": "co-tich-vn",
+  "catOrigin": "Dân gian Việt Nam"
 }

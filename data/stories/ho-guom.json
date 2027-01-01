@@ -1,0 +1,282 @@
+{
+  "slug": "ho-guom",
+  "title": "Sự Tích Hồ Gươm",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "5–10 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Hồ Hoàn Kiếm",
+    "detail": "Truyền thuyết về vua Lê Lợi trả gươm báu cho rùa vàng sau khi đánh đuổi giặc ngoại xâm, hồ Tả Vọng từ đó mang tên Hoàn Kiếm. Bản Leoz-Studio gọi quân xâm lăng là 'quân phương Bắc', lược bớt trận mạc, giữ trọn các nút: ngư ông bắt được lưỡi gươm, nhà vua nhặt chuôi, rùa vàng đòi gươm.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/ho-guom-cover.jpg",
+  "coverAlt": "Rùa vàng khổng lồ lưng bạc nổi giữa hồ xanh sóng gợn, ngậm thanh gươm sáng long lanh, sau lưng là tháp Rùa nhỏ và cầu Thê Húc đỏ cong nghiêng soi bóng, trời chiều vàng ấm",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Giặc Minh xâm lược, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn. Nghĩa quân thiếu vũ khí tốt, phải lui về rừng núi.",
+      "Ngư ông Lê Thận đánh cá ba lần kéo lưới đều được thanh sắt, sau biết đó là lưỡi gươm thần có chữ minh. Lê Lợi xuống đồng cày được chuôi gươm nạm ngọc. Ghép hai món, thanh gươm báu sáng rực.",
+      "Nhờ gươm báu, nghĩa quân thắng trận, đánh đuổi giặc, Lê Lợi lên ngôi vua, dựng kinh thành Thăng Long.",
+      "Một hôm vua dạo chơi hồ Tả Vọng, rùa vàng nổi lên nói: xin bệ hạ hoàn thanh gươm báu cho Long Quân. Vua rút gươm trao rùa, rùa ngậm gươm lặn xuống nước. Từ đó hồ gọi là Hoàn Kiếm.",
+      "Bản Leoz đổi giặc Minh thành 'quân phương Bắc', giảm trận mạc dữ dội; các nút còn lại giữ nguyên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Sáng lên",
+    "sections": [
+      {
+        "title": "Hồ giữa phố",
+        "art": "assets/art-gemini/ho-guom-p01.jpg",
+        "artAlt": "Hồ Gươm xanh biếc sáng sớm giữa phố phố cổ, cầu Thê Húc đỏ cong soi bóng nước, liễu rủ, người đi bộ thong thả, sương mỏng",
+        "caption": "Giữa lòng phố — một mặt hồ xanh.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một mặt hồ. Hồ xanh biếc nằm giữa lòng phố, liễu rủ hai bờ.",
+          "Sáng sớm, sương chưa tan mà mặt hồ đã loang loáng. Cầu đỏ cong cong như một nét chì. Người ta gọi hồ là Hồ Gươm. Sao lại là gươm? Nghe chuyện này đã."
+        ]
+      },
+      {
+        "title": "Chàng trai Lam Sơn",
+        "art": "assets/art-gemini/ho-guom-p02.jpg",
+        "artAlt": "Lê Lợi chàng trai rám nắng tóc vấn khăn, áo nâu vai chai, đứng giữa cánh đồng quê Lam Sơn, tay chống lưỡi cày, sau lưng nhà tranh và rặng tre",
+        "caption": "Tay cày chai — lòng thương dân.",
+        "paragraphs": [
+          "Hồi ấy, ở vùng Lam Sơn có chàng trai tên Lê Lợi. Chàng lớn lên bên ruộng đồng, bàn tay chai vì cày.",
+          "Chàng ăn nói nhỏ nhẹ mà ai cũng nghe. Vì câu nào chàng nói cũng nghĩ cho dân làng trước."
+        ]
+      },
+      {
+        "title": "Quân phương Bắc",
+        "art": "assets/art-gemini/ho-guom-p03.jpg",
+        "artAlt": "Làng xóm buồn bã trước đoàn quân xâm lăng áo đen đi qua đường đất, cờ xám, dân làng nép sau cửa, con trâu sợ hãi giật dây cột",
+        "caption": "Giặc đến — làng mình mất mùa.",
+        "paragraphs": [
+          "Một ngày, quân phương Bắc tràn xuống. Chúng chiếm ruộng, bắt dân nộp lúa, nộp ngựa.",
+          "Cánh đồng không còn tiếng cười. Trẻ con thôi chạy rong, người lớn thôi hát ru. Làng như cái nhà mất mái."
+        ]
+      },
+      {
+        "title": "Dựng cờ",
+        "art": "assets/art-gemini/ho-guom-p04.jpg",
+        "artAlt": "Lê Lợi đứng trên mô đất cao giơ cao ngọn cờ vải đỏ sao vàng, quanh mô hàng trăm dân làng gọn gàng cầm chằm chằm giáo tre, nắng sớm rực rỡ",
+        "caption": "Cờ đỏ dựng giữa núi.",
+        "paragraphs": [
+          "Lê Lợi không chịu nổi nữa. Chàng đem ruộng vườn ra tuyên bố: đánh đuổi giặc, trả ruộng cho dân.",
+          "Cờ đỏ dựng lên giữa núi lam. Thanh niên kéo về từng nhóm, có người mang theo cả con trâu cày của nhà."
+        ]
+      },
+      {
+        "title": "Khó khăn",
+        "art": "assets/art-gemini/ho-guom-p05.jpg",
+        "artAlt": "Trại nghĩa quân trong rừng khuya, đống lửa nhỏ, người lính áo rách ôm giáo tre ngủ gật, Lê Lợi ngồi cạnh đống lửa nhìn sâu vào bóng rừng",
+        "caption": "Gươm cùn — quân mỏi.",
+        "paragraphs": [
+          "Khởi nghĩa ai cũng tưởng nhanh. Nhưng quân giặc đông, gươm giáo nghĩa quân lại cùn.",
+          "Thua vài trận, nghĩa quân rút lên rừng sâu. Đêm nằm nghe gió, Lê Lợi tự hỏi: bao giờ mới trả được ruộng cho dân?"
+        ]
+      },
+      {
+        "title": "Lưới cá lần thứ ba",
+        "art": "assets/art-gemini/ho-guom-p06.jpg",
+        "artAlt": "Ngư ông Lê Thận râu bạc áo tơi đứng trên thuyền thúng kéo lưới, lần thứ ba lưới nặng trĩu, thanh vật dài sáng mờ trong nước xanh, trăng vàng soi",
+        "caption": "Lưới nặng — có vật sáng.",
+        "paragraphs": [
+          "Chuyện lạ xảy ra với một ngư ông tên Lê Thận. Chú đánh cá trên sông, ba lần thả lưới.",
+          "Lần một, lưới nặng mà chỉ có thanh sắt. Lần hai cũng thanh sắt. Lần ba, chú nhặt lên xem — hóa ra là một lưỡi gươm, sáng mờ như ngọc."
+        ]
+      },
+      {
+        "title": "Gươm sáng rực",
+        "art": "assets/art-gemini/ho-guom-p07.jpg",
+        "artAlt": "Trong nhà tranh đơn sơ, Lê Thận nâng thanh lưỡi gươm ánh sáng lạnh rực cả gian buồng, chú ngạc nhiên nhìn, ngoài kia trời vừa tối",
+        "caption": "Lưỡi gươm sáng rực cả nhà.",
+        "paragraphs": [
+          "Lê Thận đem lưỡi gươm về treo trên vách. Bữa nào về muộn, nhìn lên là thấy vách sáng.",
+          "Chú nghĩ thầm: vật này không phải của người thường. Chú thắp hương, giữ gìn như giữ một lời hẹn."
+        ]
+      },
+      {
+        "title": "Người đến thăm",
+        "art": "assets/art-gemini/ho-guom-p08.jpg",
+        "artAlt": "Lê Lợi áo nâu bước vào nhà tranh thăm Lê Thận, vừa ngoảnh lại thì lưỡi gươm trên vách sáng long lanh như mời gọi, hai người nhìn",
+        "caption": "Gươm gặp chủ — sáng liền.",
+        "paragraphs": [
+          "Người quen của Lê Thận có Lê Lợi. Một tối, Lê Lợi ghé chơi.",
+          "Chưa ngồi ấm chỗ, bỗng lưỡi gươm trên vách sáng long lanh. Lê Thận cầm gươm dâng hai tay: vật này đợi minh chúa. Minh chúa chính là anh."
+        ]
+      },
+      {
+        "title": "Chuôi ngọc",
+        "art": "assets/art-gemini/ho-guom-p09.jpg",
+        "artAlt": "Lê Lợi cày ruộng nước, tay nhặt lên chuôi gươm nạm ngọc xanh từ bùn, nắng chiều vàng chiếu, mây trời in trên mặt ruộng",
+        "caption": "Ruộng tặng chuôi ngọc.",
+        "paragraphs": [
+          "Chuyện chưa hết. Hôm khác, Lê Lợi xuống ruộng cày giúp dân.",
+          "Cày được vài luống, cày chạm phải vật cứng. Lê Lợi nhặt lên: một chuôi gươm nạm ngọc xanh, mát tay như đá suối."
+        ]
+      },
+      {
+        "title": "Hai món ghép nhau",
+        "art": "assets/art-gemini/ho-guom-p10.jpg",
+        "artAlt": "Lê Lợi ghép chuôi ngọc vào lưỡi gươm, tia sáng trắng xanh bắn ra bốn hướng, quân sĩ quanh đó che mắt vui mừng, đêm rừng sáng như ban ngày",
+        "caption": "Keng — gươm báu thành hình.",
+        "paragraphs": [
+          "Lê Lợi đem chuôi ngọc về, ghép vào lưỡi gươm. Keng một tiếng, hai món khớp như sinh ra để chờ nhau.",
+          "Ánh sáng trắng xanh loang ra, rừng đêm sáng như ban ngày. Quân sĩ reo lên: gươm báu! Gươm báu!"
+        ]
+      },
+      {
+        "title": "Vai chai luyện",
+        "art": "assets/art-gemini/ho-guom-p11.jpg",
+        "artAlt": "Sân tập trong rừng, nghĩa quân tập gươm theo hàng, Lê Lợi làm mẫu đường gươm, gươm báu ánh lên vệt sáng, trẻ con trèo cây xem",
+        "paragraphs": [
+          "Có gươm nhưng Lê Lợi không vội đánh. Chàng luyện quân mỗi sớm: gươm theo tay, chân theo bước.",
+          "Vai lại chai thêm một tầng. Nhưng lần này chai vì gươm, vì dân — khác hồi chai vì cày."
+        ],
+        "caption": "Luyện cho muộn — thắng cho sớm."
+      },
+      {
+        "title": "Trận cuối",
+        "art": "assets/art-gemini/ho-guom-p12.jpg",
+        "artAlt": "Trận đánh cuối trên đồng quê, nghĩa quân cờ đỏ ào ào tiến, quân xâm lăng cờ xám bỏ chạy tán loạn, gươm báu sáng vệt dài như sao băng, nắng thắng rực",
+        "caption": "Giặc tan — như mây sạch trời.",
+        "paragraphs": [
+          "Trận cuối cùng đến. Gươm báu trên tay Lê Lợi quét một vòng sáng, quân cờ đỏ ào tới.",
+          "Quân phương Bắc bỏ chạy tan tác, như mây đen bị gió thổi sạch. Cánh đồng lại thuộc về dân."
+        ]
+      },
+      {
+        "title": "Vua của dân",
+        "art": "assets/art-gemini/ho-guom-p13.jpg",
+        "artAlt": "Lê Lợi mặc áo vàng ngồi trên ngai gỗ trong điện, dân làng xếp hàng dâng hoa quả tươi, chú bé đầu tròn dâng bông sen, khói trầm thơm",
+        "caption": "Lên ngai — vẫn nhớ ruộng.",
+        "paragraphs": [
+          "Nước sạch bóng, dân tôn Lê Lợi lên ngôi vua. Vua dời về kinh thành bên một mặt hồ xanh mát.",
+          "Ngày đầu tiên trị vì, vua ban lệnh: trả ruộng cho từng nhà, tha thuế cho làng bị chiến tranh. Dân mừng như hội."
+        ]
+      },
+      {
+        "title": "Chiều trên hồ",
+        "art": "assets/art-gemini/ho-guom-p14.jpg",
+        "artAlt": "Chiều tà, vua áo nhã ngồi trên thuyền rồng nhỏ dạo mặt hồ Tả Vọng trong xanh, mặt trời vàng cam phản chiếu, rặng liễu và mây im",
+        "caption": "Thuyền nhẹ — hồ chưa tên.",
+        "paragraphs": [
+          "Hôm ấy trời trong, vua dạo chơi trên hồ. Thuyền đi chậm, nước trong thấy cả đàn cá đỏ.",
+          "Mặt hồ còn gọi là Tả Vọng, chưa có tên riêng. Ai cũng thầm nghĩ: hồ đẹp thế, phải đặt một cái tên xứng."
+        ]
+      },
+      {
+        "title": "Rùa vàng",
+        "art": "assets/art-gemini/ho-guom-p15.jpg",
+        "artAlt": "Rùa vàng khổng lồ lưng mọc túi bạc nổi lên khỏi mặt hồ xanh, đầu ngẩng cao nhìn thuyền rồng, vòng nước lan tỏa, vua đứng lên nghênh đón",
+        "caption": "Vòng nước lan — rùa vàng nổi.",
+        "paragraphs": [
+          "Bỗng mặt hồ dậy gợn. Một vòng, hai vòng — lan từ giữa hồ vào thuyền.",
+          "Rồi rùa vàng nổi lên, to như chiếc mâm, lưng bạc phơ. Rùa ngẩng đầu nhìn vua, chậm rãi lên tiếng."
+        ]
+      },
+      {
+        "title": "Lời xin",
+        "art": "assets/art-gemini/ho-guom-p16.jpg",
+        "artAlt": "Rùa vàng đầu ngẩng cao nói với vua trên thuyền, chữ như làn sóng nhẹ trên mặt nước, vua chắp tay nghiêng mình nghe, chiều vàng dịu",
+        "caption": "Xin trả gươm cho Long Quân.",
+        "paragraphs": [
+          "Rùa nói giọng trầm như chuông sâu: bệ hạ đã xong việc lớn. Xin hoàn thanh gươm báu về cho Long Quân.",
+          "Vua nghẹn nhẹ. Gươm đi cùng vua bao trận. Nhưng vua hiểu: mượn thì phải trả, xong việc thì nên trả ngay."
+        ]
+      },
+      {
+        "title": "Trao gươm",
+        "art": "assets/art-gemini/ho-guom-p17.jpg",
+        "artAlt": "Vua rút thanh gươm sáng vành vừa rời vỏ, cúi mình trao về phía rùa vàng, rùa ngậm nhẹ lưỡi gươm, nước hồ lắng trong, ánh sáng dịu dần",
+        "caption": "Gươm về — nước lặng xanh.",
+        "paragraphs": [
+          "Vua rút gươm, cúi mình trao xuống. Rùa vàng ngậm nhẹ lưỡi gươm, lặn vào nước.",
+          "Mặt hồ lặng dần, xanh hơn, trong hơn. Như vừa trả xong một món nợ dài, cả hồ thở phào."
+        ]
+      },
+      {
+        "title": "Hồ Hoàn Kiếm",
+        "art": "assets/art-gemini/ho-guom-p18.jpg",
+        "artAlt": "Người xưađứng tại bờ hồ chỉ tay bàn bạc, phía giữa hồ còn vòng nước loang, chữ viết tượng hình bay nhẹ trên trời như mộng, chiều vàng",
+        "caption": "Hoàn gươm — hồ có tên.",
+        "paragraphs": [
+          "Từ hôm đó, người ta gọi hồ là Hoàn Kiếm — hồ Hoàn Gươm.",
+          "Tên đẹp như một lời cảm ơn. Cảm ơn ai? Cảm ơn chiếc gươm giúp dân, và cảm ơn cái rùa đã nhắc: việc xong thì nên trả."
+        ]
+      },
+      {
+        "title": "Tháp nhỏ giữa hồ",
+        "art": "assets/art-gemini/ho-guom-p19.jpg",
+        "artAlt": "Tháp Rùa nhỏ xám trên ốc đảo giữa hồ, cây xanh um tùm, sáng sớm chim bay qua, người dap bộ quanh bờ, cầu Thê Húc đỏ cong sau",
+        "caption": "Tháp nhỏ — canh giấc hồ.",
+        "paragraphs": [
+          "Giữa hồ có ốc đảo nhỏ, trên đảo dựng tháp cổ rêu xanh. Tháp như người gác đêm, canh giấc cho hồ.",
+          "Mỗi sớm, chim bay qua tháp gọi nhau thức dậy. Mỗi chiều, tháp soi bóng dài trên nước."
+        ]
+      },
+      {
+        "title": "Chú rùa hôm nay",
+        "art": "assets/art-gemini/ho-guom-p20.jpg",
+        "artAlt": "Bé trai và mẹ đứng trên cầu đỏ ngắm chú rùa già lưng bạc ngoi lên tắm nắng giữa hồ xanh, nắng vàng rắc mặt nước, bồ câu trắng đậu thành hàng",
+        "caption": "Ngoi lên — như giữ một lời hẹn.",
+        "paragraphs": [
+          "Người ta kể, cháu của chú rùa vàng năm xưa vẫn còn ở lại hồ. Hôm nào trời đẹp, chú lại ngoi lên tắm nắng.",
+          "Trẻ con đứng trên cầu đỏ reo nhỏ: rùa kìa! Như thể chú ngoi lên chỉ để nói: lời hẹn xưa, hồ và mình vẫn giữ."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "kind": "nút truyện",
+      "orig": "Giặc Minh xâm lược",
+      "pt": "Đổi thành 'quân phương Bắc' cho trung tính với bé nhỏ, giảm màu sắc sợ hãi."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Lê Thận ba lần kéo lưới đều được lưỡi gươm",
+      "pt": "Giữ nguyên chi tiết ba lần — bé thích cấu trúc lặp."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Lê Lợi cày ruộng nhặt được chuôi ngọc",
+      "pt": "Giữ nguyên — và thêm lý do: vua xuống cày giúp dân (hoàn cảnh dẫn, quy tắc 11)."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Rùa vàng xin hoàn gươm cho Long Quân",
+      "pt": "Giữ nguyên, thêm đoạn vua 'nghẹn nhẹ' để bé thấy việc trả tuy khó mà nên."
+    },
+    {
+      "kind": "cảm xúc",
+      "orig": "Chiến trận dữ dội",
+      "pt": "Lược thành một đoạn ngắn: giặc tan như mây đen bị gió thổi."
+    },
+    {
+      "kind": "điệp khúc",
+      "orig": "Không có",
+      "pt": "Thêm điệp khúc 'sáng lên' biến tấu theo mỗi lần gươm xuất hiện."
+    }
+  ],
+  "seedSentence": "Keng một tiếng, hai món khớp như sinh ra để chờ nhau.",
+  "glossary": [
+    {
+      "w": "khởi nghĩa",
+      "d": "cùng nhau đứng lên chống quân xâm lăng"
+    },
+    {
+      "w": "Long Quân",
+      "d": "vua dưới thủy cung, chủ của những vật báu dưới nước"
+    },
+    {
+      "w": "Hoàn Kiếm",
+      "d": "hoàn là trả lại; Hoàn Kiếm nghĩa là hồ hoàn trả gươm"
+    },
+    {
+      "w": "minh chúa",
+      "d": "người lãnh đạo sáng suốt, thương dân"
+    }
+  ]
+}

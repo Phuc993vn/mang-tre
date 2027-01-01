@@ -27,6 +27,11 @@ BOOKS = {
     "ong-lao-danh-ca": "ong-lao-danh-ca.json",
     "co-be-ban-diem": "co-be-ban-diem.json",
     "thanh-giong": "thanh-giong.json",
+    "son-tinh-thuy-tinh": "son-tinh-thuy-tinh.json",
+    "ho-guom": "ho-guom.json",
+    "trau-cau": "trau-cau.json",
+    "co-be-quang-khan-do": "co-be-quang-khan-do.json",
+    "nang-tien-ca": "nang-tien-ca.json",
 }
 VOICES = {
     "hoai-my": "vi-VN-HoaiMyNeural",

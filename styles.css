@@ -644,6 +644,12 @@ a.card-cta{text-decoration:none;display:inline-block}
   background:#FFFDF6;color:var(--ink);border-radius:999px;padding:.34rem .8rem;cursor:pointer;
 }
 .feel-chip.is-on{background:var(--honey)}
+/* thể loại: chip + badge trên thẻ truyện */
+.cat-chip.is-on{background:var(--bamboo,#7FA07C);color:#FFF}
+.chip-cat{font-size:.72rem;font-weight:700}
+.cat-co-tich-vn{background:#E8F1E4;color:#3E6B3A;border:1.5px solid #9CBF97}
+.cat-than-thoai{background:#F3E8F5;color:#6B3A78;border:1.5px solid #C9A8D4}
+.cat-co-tich-nn{background:#E8EFF5;color:#3A5A78;border:1.5px solid #A8C4D8}
 .card-cta-read{background:var(--sage,#7FA07C);color:#FFF;border-color:var(--ink)}
 
 /* ---------- D1: dãy đèn lồng ---------- */

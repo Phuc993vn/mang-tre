@@ -232,18 +232,71 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Thân thế", "kind": "giữ", "orig": "Mồ côi sống lều gốc đa, khỏe mạnh hiền lành", "pt": "Giữ nguyên + chi tiết đàn gỗ mẹ để lại", "note": "Chiếc đàn thành vật mồi âm nhạc xuyên truyện." },
-    { "beat": "Con quái", "kind": "đổi nhẹ", "orig": "Chằn tinh quấy phá, Thạch Sanh chém giết", "pt": "Con rắn to chắn đường, bị ấn gậy một nhát nhẹ rồi rút vào rừng", "note": "Không máu me, không ghê rợn — thắng bằng gan hơn." },
-    { "beat": "Lý Thông cướp công", "kind": "giữ", "orig": "Lý Thông lừa giành công, phong quan, giam Thạch Sanh", "pt": "Giữ việc cướp công bằng chén rượu; bỏ phần giam ngục", "note": "Giam ngục thay bằng việc Thạch Sanh cứ ở lại lều đánh đàn." },
-    { "beat": "Công chúa bệnh", "kind": "giữ", "orig": "Tiếng đàn cứu công chúa, chân tướng sáng", "pt": "Giữ nguyên, tiếng đàn vẽ hình sóng vàng", "note": "Nút cốt giữ đúng như bản cổ." },
-    { "beat": "Xử Lý Thông", "kind": "đổi nhẹ", "orig": "Vua tội, xử chém Lý Thông", "pt": "Lý Thông sợ chạy biệt xứ", "note": "Không hình phạt nặng — chạy trốn là đủ." },
-    { "beat": "Nồi cơm thần", "kind": "giữ", "orig": "Tiệc cưới chỉ nồi cơm nhỏ ăn không hết", "pt": "Giữ nguyên + câu “cơm người hiền như đất”", "note": "Chi tiết dân gian đẹp, giữ làm cao trào đám cưới." },
-    { "beat": "Kết", "kind": "thêm", "orig": "Sống hạnh phúc", "pt": "Lều mới thành trạm nghỉ cho khách đường xa", "note": "Người hiền che cho làng — khớp hạt giống kết." }
+    {
+      "beat": "Thân thế",
+      "kind": "giữ",
+      "orig": "Mồ côi sống lều gốc đa, khỏe mạnh hiền lành",
+      "pt": "Giữ nguyên + chi tiết đàn gỗ mẹ để lại",
+      "note": "Chiếc đàn thành vật mồi âm nhạc xuyên truyện."
+    },
+    {
+      "beat": "Con quái",
+      "kind": "đổi nhẹ",
+      "orig": "Chằn tinh quấy phá, Thạch Sanh chém giết",
+      "pt": "Con rắn to chắn đường, bị ấn gậy một nhát nhẹ rồi rút vào rừng",
+      "note": "Không máu me, không ghê rợn — thắng bằng gan hơn."
+    },
+    {
+      "beat": "Lý Thông cướp công",
+      "kind": "giữ",
+      "orig": "Lý Thông lừa giành công, phong quan, giam Thạch Sanh",
+      "pt": "Giữ việc cướp công bằng chén rượu; bỏ phần giam ngục",
+      "note": "Giam ngục thay bằng việc Thạch Sanh cứ ở lại lều đánh đàn."
+    },
+    {
+      "beat": "Công chúa bệnh",
+      "kind": "giữ",
+      "orig": "Tiếng đàn cứu công chúa, chân tướng sáng",
+      "pt": "Giữ nguyên, tiếng đàn vẽ hình sóng vàng",
+      "note": "Nút cốt giữ đúng như bản cổ."
+    },
+    {
+      "beat": "Xử Lý Thông",
+      "kind": "đổi nhẹ",
+      "orig": "Vua tội, xử chém Lý Thông",
+      "pt": "Lý Thông sợ chạy biệt xứ",
+      "note": "Không hình phạt nặng — chạy trốn là đủ."
+    },
+    {
+      "beat": "Nồi cơm thần",
+      "kind": "giữ",
+      "orig": "Tiệc cưới chỉ nồi cơm nhỏ ăn không hết",
+      "pt": "Giữ nguyên + câu “cơm người hiền như đất”",
+      "note": "Chi tiết dân gian đẹp, giữ làm cao trào đám cưới."
+    },
+    {
+      "beat": "Kết",
+      "kind": "thêm",
+      "orig": "Sống hạnh phúc",
+      "pt": "Lều mới thành trạm nghỉ cho khách đường xa",
+      "note": "Người hiền che cho làng — khớp hạt giống kết."
+    }
   ],
   "seedSentence": "Cây đa đứng đó, che cho người hiền — và người hiền lại che cho cả làng.",
   "glossary": [
-    { "term": "gốc đa", "note": "chân cây đa, rễ tỏa rộng thành ghế tự nhiên" },
-    { "term": "trạm rượu", "note": "quán nhỏ ven đường bán rượu cho khách qua" },
-    { "term": "vắt giày lên cổ", "note": "chạy trốn rất nhanh, chẳng kịp đi giày" }
-  ]
+    {
+      "term": "gốc đa",
+      "note": "chân cây đa, rễ tỏa rộng thành ghế tự nhiên"
+    },
+    {
+      "term": "trạm rượu",
+      "note": "quán nhỏ ven đường bán rượu cho khách qua"
+    },
+    {
+      "term": "vắt giày lên cổ",
+      "note": "chạy trốn rất nhanh, chẳng kịp đi giày"
+    }
+  ],
+  "cat": "co-tich-vn",
+  "catOrigin": "Dân gian Việt Nam"
 }

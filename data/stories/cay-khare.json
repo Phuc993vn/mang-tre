@@ -229,19 +229,78 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Chia phần", "kind": "giữ", "orig": "Anh tham chiếm nhà ruộng, em chỉ có cây khế", "pt": "Giữ nguyên, thêm chi tiết em dắt mẹ về ở cùng", "note": "Thêm tình mẫu tử cho ấm." },
-    { "beat": "Chăm cây", "kind": "thêm", "orig": "Kể ngắn", "pt": "Thêm nhịp tưới nước - vun gốc - bắt sâu", "note": "Vì sao cây sai quả — bé cần thấy sự chăm." },
-    { "beat": "Chim thần", "kind": "giữ", "orig": "Chim ăn khế hứa trả ơn", "pt": "Chim ăn một quả, gật đầu một cái — nhịp thân thiện", "note": "Quan hệ cho - nhận rõ ràng, dễ thương." },
-    { "beat": "Túi ngọc", "kind": "giữ", "orig": "Dặn không mở giữa đường", "pt": "Giữ nguyên, thêm chi tiết em bấm tay nhịn tò mò", "note": "Khoảnh khắc rèn lòng kiên nhẫn." },
-    { "beat": "Anh đổi tài sản", "kind": "giữ", "orig": "Anh đòi đổi cả nhà ruộng lấy cây khế", "pt": "Em đổi, chỉ giữ lại cây khế và lều mẹ", "note": "Em hiền nhưng không tham — giữ đúng chất." },
-    { "beat": "Phần phạt anh", "kind": "đổi nhẹ", "orig": "Túi than hồng và lửa thiêu rụi nhà anh", "pt": "Túi than thường, anh lem mặt, ngồi suy ngẫm", "note": "Không lửa cháy — chỉ bụi than như lời nhắc." },
-    { "beat": "Kết", "kind": "đổi", "orig": "Anh mất trắng, kết cục xấu", "pt": "Anh hiểu ra, sang xin cuốc, hai anh em cùng chăm cây", "note": "Hạt giống: ngọt nhất là mình cùng trồng." },
-    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Ngọt từ miếng khế - biến tấu cuối: ngọt nhất là cùng trồng", "note": "Đúng chuỗi điệp khúc Leoz 3 lần." }
+    {
+      "beat": "Chia phần",
+      "kind": "giữ",
+      "orig": "Anh tham chiếm nhà ruộng, em chỉ có cây khế",
+      "pt": "Giữ nguyên, thêm chi tiết em dắt mẹ về ở cùng",
+      "note": "Thêm tình mẫu tử cho ấm."
+    },
+    {
+      "beat": "Chăm cây",
+      "kind": "thêm",
+      "orig": "Kể ngắn",
+      "pt": "Thêm nhịp tưới nước - vun gốc - bắt sâu",
+      "note": "Vì sao cây sai quả — bé cần thấy sự chăm."
+    },
+    {
+      "beat": "Chim thần",
+      "kind": "giữ",
+      "orig": "Chim ăn khế hứa trả ơn",
+      "pt": "Chim ăn một quả, gật đầu một cái — nhịp thân thiện",
+      "note": "Quan hệ cho - nhận rõ ràng, dễ thương."
+    },
+    {
+      "beat": "Túi ngọc",
+      "kind": "giữ",
+      "orig": "Dặn không mở giữa đường",
+      "pt": "Giữ nguyên, thêm chi tiết em bấm tay nhịn tò mò",
+      "note": "Khoảnh khắc rèn lòng kiên nhẫn."
+    },
+    {
+      "beat": "Anh đổi tài sản",
+      "kind": "giữ",
+      "orig": "Anh đòi đổi cả nhà ruộng lấy cây khế",
+      "pt": "Em đổi, chỉ giữ lại cây khế và lều mẹ",
+      "note": "Em hiền nhưng không tham — giữ đúng chất."
+    },
+    {
+      "beat": "Phần phạt anh",
+      "kind": "đổi nhẹ",
+      "orig": "Túi than hồng và lửa thiêu rụi nhà anh",
+      "pt": "Túi than thường, anh lem mặt, ngồi suy ngẫm",
+      "note": "Không lửa cháy — chỉ bụi than như lời nhắc."
+    },
+    {
+      "beat": "Kết",
+      "kind": "đổi",
+      "orig": "Anh mất trắng, kết cục xấu",
+      "pt": "Anh hiểu ra, sang xin cuốc, hai anh em cùng chăm cây",
+      "note": "Hạt giống: ngọt nhất là mình cùng trồng."
+    },
+    {
+      "beat": "Điệp khúc",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Ngọt từ miếng khế - biến tấu cuối: ngọt nhất là cùng trồng",
+      "note": "Đúng chuỗi điệp khúc Leoz 3 lần."
+    }
   ],
   "seedSentence": "Ngọt từ miếng khế — mà ngọt nhất, là hai anh em cùng trồng.",
   "glossary": [
-    { "term": "khế", "note": "quả chua ngát, cắt miếng như ngôi sao" },
-    { "term": "túi da", "note": "cái túi may bằng da, rất bền" },
-    { "term": "vun gốc", "note": "thêm đất quanh gốc cây cho cây khỏe" }
-  ]
+    {
+      "term": "khế",
+      "note": "quả chua ngát, cắt miếng như ngôi sao"
+    },
+    {
+      "term": "túi da",
+      "note": "cái túi may bằng da, rất bền"
+    },
+    {
+      "term": "vun gốc",
+      "note": "thêm đất quanh gốc cây cho cây khỏe"
+    }
+  ],
+  "cat": "co-tich-vn",
+  "catOrigin": "Dân gian Việt Nam"
 }

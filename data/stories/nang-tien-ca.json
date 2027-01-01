@@ -1,0 +1,282 @@
+{
+  "slug": "nang-tien-ca",
+  "title": "Nàng Tiên Cá",
+  "subtitle": "Cổ tích Andersen · Đan Mạch · kể lại theo Leoz-Studio",
+  "age": "5–10 tuổi",
+  "minutes": 9,
+  "origin": {
+    "name": "Hans Christian Andersen — 'Den lille Havfrue' (1837), Đan Mạch",
+    "detail": "Cổ tích nổi tiếng của Andersen về tiểu tiên cá đổi giọng lấy chân, cứu hoàng tử, và bước chọn hy sinh cuối cùng. Bản Leoz-Studio giữ các nút kinh điển, kể phần đau đớn nhẹ hơn, kết bằng hình ảnh ánh sáng sớm trên sóng cho bé vừa xúc động vừa thấy ấm.",
+    "license": "Public domain (Andersen 1837)"
+  },
+  "cover": "assets/art-gemini/nang-tien-ca-cover.jpg",
+  "coverAlt": "Tiểu tiên cá tóc vàng dài óng ả, đuôi cá xanh ngọc lấp lánh vảy, ngồi trên tảng đá giữa biển đêm trăng, tay ôm gối ngắm chiếc tàu buồm xa xa sáng đèn, sao trời phản chiếu trên sóng",
+  "original": {
+    "label": "Bản Andersen (kể lại trung thành)",
+    "paragraphs": [
+      "Tiểu tiên cá út, giọng hát hay nhất hoàng tộc đáy biển, năm mười lăm tuổi được phép ngoi lên nhìn thế giới. Nàng thấy hoàng tử trên tàu, bão làm tàu vỡ, nàng cứu hoàng tử lên bãi cát.",
+      "Hoàng tử tỉnh dậy thấy cô gái chùa, không biết người cứu mình. Nàng lên tìm phù thủy biển, đổi tiếng hát lấy thứ thuốc làm đuôi hóa chân, mỗi bước đi như bước trên dao sắc.",
+      "Nàng sống trong cung hoàng tử, được thương như em gái. Hoàng tử cưới cô gái chùa năm xưa. Chị em nàng đổi tóc với phù thủy lấy con dao: nếu giết hoàng tử, nàng sẽ trở lại làm tiên cá.",
+      "Đêm tân hôn, nàng không nỡ, quăng dao xuống biển và nhảy theo. Nàng hóa thành bọt biển, nhưng được gió nâng lên làm tinh thần không khí, làm điều lành để có linh hồn bất tử.",
+      "Bản Leoz giữ trọn chuỗi nút; kể các cơn đau nhẹ hơn và kết bằng ánh sáng sớm trên sóng cho dịu với bé nhỏ."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Lên trên ấy",
+    "sections": [
+      {
+        "title": "Đáy biển xanh",
+        "art": "assets/art-gemini/nang-tien-ca-p01.jpg",
+        "artAlt": "Đáy biển xanh thẳm với vườn san hô hồng cam, cung điện ngọc trai lấp lánh, cá cảnh bảy màu bơi đàn, cỏ biển đung đưa như ruộng lúa",
+        "caption": "Sâu dưới biển — một vườn ngọc.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ đáy biển. Sâu dưới ấy có một vườn san hô, có cung ngọc trai sáng lấp lánh.",
+          "Trong cung sống gia đình tiên cá. Hải vương già và sáu cô con gái — cô út đẹp nhất: tóc vàng mướt như tơ nắng, đuôi xanh ngọc vảy óng."
+        ]
+      },
+      {
+        "title": "Giọng hát hay nhất",
+        "art": "assets/art-gemini/nang-tien-ca-p02.jpg",
+        "artAlt": "Tiểu tiên cá tóc vàng ngồi trên san hô hát, cá cảnh các màu ghé quanh nghe, bọt khí như tràng hoa bay lên, tia nắng xuyên nước",
+        "caption": "Hát một câu — cá ghé cả đàn.",
+        "paragraphs": [
+          "Cô út có một tài năng: giọng hát. Nàng hát một câu, cá bơi ghé quanh, bọt biển kết thành tràng hoa.",
+          "Cả cung ngọc nghe nàng hát mà lắng lại. Người ta nói: giọng nàng hay nhất vùng biển này."
+        ]
+      },
+      {
+        "title": "Luật của biển",
+        "art": "assets/art-gemini/nang-tien-ca-p03.jpg",
+        "artAlt": "Bà hoàng thái hậu tiên cá tóc bạc đầu đội vương miện san hô giảng luật cho các nàng tiên cá trẻ ngồi nghe xếp hàng trên ghế đá ngọc",
+        "caption": "Mười lăm tuổi — được ngoi lên.",
+        "paragraphs": [
+          "Biển có luật. Tiên cá ai đủ mười lăm tuổi mới được ngoi lên nhìn thế giới trên kia.",
+          "Cô út chờ lâu nhất. Các chị lần lượt lên, về kể: trên ấy có nắng, có chim, có thành phố sáng đèn. Cô út nghe, ôm gối mà mơ."
+        ]
+      },
+      {
+        "title": "Đêm lên mặt biển",
+        "art": "assets/art-gemini/nang-tien-ca-p04.jpg",
+        "artAlt": "Tiểu tiên cá ngoi lên mặt biển đêm, đầu tiên thấy bầu trời đầy sao và trăng tròn, sóng bạc lăn tăn, miệng mở ngạc nhiên sung sướng",
+        "caption": "Đầu tiên — trăng và sao.",
+        "paragraphs": [
+          "Rồi cũng tới sinh nhật mười lăm tuổi của nàng. Nàng ngoi lên, vỡ ôm mặt nước.",
+          "Đêm ấy trời thật đẹp. Trăng tròn treo trên sóng bạc, sao rải như muối. Nàng nghẹt thở: lên trên ấy thế này à."
+        ]
+      },
+      {
+        "title": "Chiếc tàu sáng đèn",
+        "art": "assets/art-gemini/nang-tien-ca-p05.jpg",
+        "artAlt": "Chiếc tàu buồm ba cột lớn trang hoàng đèn lồng vàng, nhạc vang, pháo bông nở trên trời, tiểu tiên cá nhìn từ mặt nước",
+        "caption": "Tàu sáng như một cái sao rơi.",
+        "paragraphs": [
+          "Không xa, một chiếc tàu ba buồm đang mở hội. Đèn vàng rực cả một góc biển, pháo bông nở đỏ trời.",
+          "Nàng bơi lại gần, né sau đuôi tàu ngó lên. Bên trên, mọi người đang ăn mừng sinh nhật một hoàng tử trẻ."
+        ]
+      },
+      {
+        "title": "Chàng hoàng tử",
+        "art": "assets/art-gemini/nang-tien-ca-p06.jpg",
+        "artAlt": "Hoàng tử trẻ mắt sáng tóc đen mặc lễ phục vàng đứng mỉm cười trên boong tàu nhận chúc mừng, đèn lồng soi rõ gương mặt hiền",
+        "caption": "Nàng nhìn — và nhớ mãi.",
+        "paragraphs": [
+          "Trong đám đông, nàng thấy chàng hoàng tử. Mắt sáng, nụ cười hiền như sóng lặng.",
+          "Nàng đứng né sau cột buồm mà nhìn. Nhìn lâu tới mức tự mình cũng lạ: sao biển này có người đẹp thế nhỉ."
+        ]
+      },
+      {
+        "title": "Bão ập tới",
+        "art": "assets/art-gemini/nang-tien-ca-p07.jpg",
+        "artAlt": "Bão đêm dữ dội, trời đen mây xám giông, con tàu nghiêng ngả giữa sóng cồn trắng xóa, đèn tắt lịm, tia chớp xé trời",
+        "caption": "Trời tối — sóng trắng đầu.",
+        "paragraphs": [
+          "Đang vui thì biển đổi mặt. Mây đen ùa tới, gió rít lên, sóng trắng như núi đổ vào tàu.",
+          "Cột buồm gãy rụng, đèn tắt lịm. Con tàu như chiếc lá giữa sóng cồn. Nàng lao theo, tim thắt lại."
+        ]
+      },
+      {
+        "title": "Tay nắm tay",
+        "art": "assets/art-gemini/nang-tien-ca-p08.jpg",
+        "artAlt": "Trong sóng cồn tối, tiểu tiên cá ôm người hoàng tử bất tỉnh nổi trên nước, vùng vẫy bơi về phía bờ cát, tia chớp soi khung cảnh",
+        "caption": "Nắm chặt — bơi vào bờ.",
+        "paragraphs": [
+          "Hoàng tử rơi xuống nước, đuối sức chìm dần. Nàng lặn xuống, vòng tay ôm chàng nổi lên.",
+          "Nàng bơi suốt đêm, theo con sóng, đưa chàng vào tận bãi cát trắng. Nàng đặt chàng nằm, ánh trăng soi gương mặt chàng bình yên trở lại."
+        ]
+      },
+      {
+        "title": "Bình minh trên bãi cát",
+        "art": "assets/art-gemini/nang-tien-ca-p09.jpg",
+        "artAlt": "Bình minh hồng, tiểu tiên cá né sau tảng đá quan sát, xa xa cô gái từ ngôi đền nhỏ trên vách đá chạy tới bên hoàng tử đang tỉnh dậy",
+        "caption": "Chàng tỉnh — mà không thấy nàng.",
+        "paragraphs": [
+          "Nắng lên, nàng né sau tảng đá, chỉ thò đôi mắt ra nhìn. Tiếng cửa đền mở, một cô gái chạy tới.",
+          "Hoàng tử tỉnh dậy, nhìn thấy cô gái, mỉm cười cảm ơn. Chàng không biết người bơi suốt đêm đứng sau tảng đá kia."
+        ]
+      },
+      {
+        "title": "Về đáy biển buồn",
+        "art": "assets/art-gemini/nang-tien-ca-p10.jpg",
+        "artAlt": "Tiểu tiên cá ngồi bó gối dưới vườn san hô tối màu, hoa biển rụng quanh, các chị ghé an ủi, nước mắt trong như ngọc trôi lên",
+        "caption": "Buồn — mà không kể cho ai.",
+        "paragraphs": [
+          "Nàng lặn về cung ngọc. Từ đấy, nàng hay ngồi một mình trong vườn, ôm gối nhìn lên vệt sáng trên mặt nước.",
+          "Các chị hỏi, nàng chỉ lắc đầu cười. Tiếng hát nàng cũng vơi đi. Biển như nghe thấy, cũng lặng hơn."
+        ]
+      },
+      {
+        "title": "Câu hỏi về người",
+        "art": "assets/art-gemini/nang-tien-ca-p11.jpg",
+        "artAlt": "Bà cô tóc bạc ngồi trên ngai san hô giảng giải, tiểu tiên cá nghe chăm chú, quanh đó các nàng tiên cá khác ghé tai",
+        "caption": "Người có chân — và hồn không chết.",
+        "paragraphs": [
+          "Nàng hỏi bà cô: người trên cạn sống thế nào ạ? Bà bảo: họ có chân, đi trên đất; hồn họ sống mãi, không tan như bọt biển.",
+          "Nàng sờ đuôi mình, thầm nghĩ: giá được làm người, một ngày thôi cũng cam."
+        ]
+      },
+      {
+        "title": "Hang phù thủy",
+        "art": "assets/art-gemini/nang-tien-ca-p12.jpg",
+        "artAlt": "Hang phù thủy biển rêu nhớt mỗi polyp dài vươn như tay, phù thủy già mắt tròn держ bình thuốc bọt lửa, tiểu tiên cá đứng run nhẹ",
+        "caption": "Đổi giọng — lấy đôi chân.",
+        "paragraphs": [
+          "Người ta chỉ nàng tới hang phù thủy biển. Qua rừng polyp nhớp như bàn tay, nàng tới nơi.",
+          "Phù thủy đỏng đảnh: muốn đôi chân ư? Đổi tiếng hát đi. Và nhớ: mỗi bước đi sẽ nhói như bước trên gai. Chàngcưới ai thì tim nàng vỡ, nàng hóa bọt."
+        ]
+      },
+      {
+        "title": "Ly thuốc",
+        "art": "assets/art-gemini/nang-tien-ca-p13.jpg",
+        "artAlt": "Tiểu tiên cá cầm ly thuốc sáng trong như sao, đứng giữa sóng trước hoàng thành, nhìn xuống đuôi mình lần cuối, ánh mắt quyết tâm",
+        "caption": "Uống đi — đuôi hóa chân.",
+        "paragraphs": [
+          "Nàng gật đầu, trao giọng hát. Phù thủy đưa ly thuốc trong như giọt sao.",
+          "Nàng bơi tới bờ trước hoàng thành, nhìn xuống đuôi mình lần cuối — rồi nâng ly, uống cạn. Nhói quá, nàng ngất đi trên bãi cát."
+        ]
+      },
+      {
+        "title": "Đôi chân đầu tiên",
+        "art": "assets/art-gemini/nang-tien-ca-p14.jpg",
+        "artAlt": "Hoàng tử gặp cô gái lạ tóc vàng đẹp như tiên đứng trên bãi cát sáng, khoác áo choàng, đôi chân đầu tiên run nhẹ, hoàng tử ngạc nhiên ngỡ ngàng",
+        "caption": "Chàng thấy nàng — như thấy tiên.",
+        "paragraphs": [
+          "Tỉnh dậy, đuôi đã hóa đôi chân. Nàng đứng dậy, nhún bước đầu tiên — nhói nhẹ như bước trên gai mềm.",
+          "Hoàng tử đi ngang, thấy cô gái tóc vàng đứng giữa bãi cát như từ trời xuống. Chàng hỏi: cô là ai? Nàng mỉm cười — nhưng không nói được lời nào nữa."
+        ]
+      },
+      {
+        "title": "Những bước nhảy",
+        "art": "assets/art-gemini/nang-tien-ca-p15.jpg",
+        "artAlt": "Trong vườn hoàng cung đêm hội, cô gái tóc vàng nhảy nhẹ như chim bướm, váy bay, mọi người vỗ tay, hoàng tử nhìn mỉm cười",
+        "caption": "Nhảy đẹp — như không nặng gì.",
+        "paragraphs": [
+          "Ở cung, nàng được giữ lại. Đêm hội, nàng nhảy. Mỗi bước đều nhói, nhưng nàng nhảy nhẹ như cánh bướm.",
+          "Cả cung vỗ tay. Hoàng tử cũng cười. Nhưng nhìn kỹ, mắt chàng vẫn nhón về phía xa — phía ngôi đền trên vách biển."
+        ]
+      },
+      {
+        "title": "Tin đám cưới",
+        "art": "assets/art-gemini/nang-tien-ca-p16.jpg",
+        "artAlt": "Hoàng tử đứng cạnh cô gái đền áo cưới trắng, cung điện treo cờ hoa, tiểu tiên cá đứng sau đám người nhìn, tay siết nhẹ vào nhau",
+        "caption": "Chàng cưới — cô gái năm ấy.",
+        "paragraphs": [
+          "Tin tới: hoàng tử sắp cưới. Nàng hỏi cưới ai. Người ta bảo: cô gái ở ngôi đền — người mà hoàng tử tưởng đã cứu mình năm ấy.",
+          "Nàng đứng lặng sau đám người. Đám cưới thật đẹp. Chiếc khăn đỏ ai đó dựng khiến mắt nàng cay."
+        ]
+      },
+      {
+        "title": "Con dao của các chị",
+        "art": "assets/art-gemini/nang-tien-ca-p17.jpg",
+        "artAlt": "Đêm trăng trên boong tàu, năm chị tiên tóc vàng lặn lên đưa em con dao nhỏ sáng lạnh, mặt nước im, xa xa là lửa đám cưới",
+        "caption": "Các chị đổi tóc — lấy về một lối thoát.",
+        "paragraphs": [
+          "Đêm tân hôn trên tàu, các chị nàng ngoi lên. Tóc các chị ngắn đi — họ đã đổi với phù thủy để lấy con dao này.",
+          "Chị cả nói: trước khi mặt trời lên, nếu em đánh rơi giọt máu từ... thì đuôi sẽ trở lại, em về được với mình. Nàng cầm dao, tay lạnh ngắt."
+        ]
+      },
+      {
+        "title": "Nàng không nỡ",
+        "art": "assets/art-gemini/nang-tien-ca-p18.jpg",
+        "artAlt": "Nàng tiên cá đứng khung cửa buồng ngủ sáng đèn, nhìn hoàng tử và cô dâu ngủ yên, con dao trên tay, nàng nhắm mắt quăng dao ra biển, khung cảnh tĩnh lặng",
+        "caption": "Nhìn chàng ngủ — dao rời tay.",
+        "paragraphs": [
+          "Nàng tới khung cửa buồng. Trong đó, hoàng tử ngủ yên bên cô dâu, khóe miệng còn nụ cười.",
+          "Nàng nhìn rất lâu. Rồi con dao trên tay nghiêng đi, rơi xuống biển — bộp một tiếng nhỏ. Nàng quay lưng, bước lên lan can tàu."
+        ]
+      },
+      {
+        "title": "Ánh sáng sớm",
+        "art": "assets/art-gemini/nang-tien-ca-p19.jpg",
+        "artAlt": "Bình minh biển hồng rực, nơi nàng nhảy xuống, làn bọt trắng hóa thành dải sáng mỏng bay lên trời, chim hải âu bay qua, sóng vàng ấm",
+        "caption": "Hóa thành — dải sáng sớm.",
+        "paragraphs": [
+          "Nàng nhảy xuống biển. Nơi nàng chạm nước, bọt trắng dậy lên — nhưng bọt không tan, hóa thành một làn sáng mỏng, hồng như má trời sớm.",
+          "Làn sáng bay lên cao, qua vệt mây, qua tiếng chim. Gió đỡ lấy nàng, nhẹ như đỡ một sợi tơ."
+        ]
+      },
+      {
+        "title": "Giọng hát trong gió biển",
+        "art": "assets/art-gemini/nang-tien-ca-p20.jpg",
+        "artAlt": "Buổi sáng bình yên, ngư dân già và đứa cháu ngồi trên thúng thuyền nghe gió biển, xa xa mặt trời mọc đỏ hồng, dải sáng mờ còn vắt ngang trời",
+        "caption": "Ai thương biển — sẽ nghe thấy.",
+        "paragraphs": [
+          "Ngày mai, ngày mốt, mãi mãi: mỗi sớm, biển lại có một dải sáng non. Ngư dân già kể cháu nghe: đó là nàng tiên cá, giờ làm việc lành cùng gió.",
+          "Và ai ra biển sớm, lặng lòng nghe — sẽ nghe trong gió một tiếng hát nhỏ. Tiếng hát hay nhất vùng biển, chưa bao giờ ngừng."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "kind": "nút truyện",
+      "orig": "Mười lăm tuổi mới được ngoi lên",
+      "pt": "Giữ nguyên như luật của biển — hoàn cảnh dẫn cho khao khát lên trên (quy tắc 11)."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Cứu hoàng tử, chàng tỉnh thấy cô gái đền",
+      "pt": "Giữ nguyên — nút hiểu lầm kinh điển, kể bằng góc nhìn nàng né sau tảng đá."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Đổi giọng lấy chân, mỗi bước như bước trên dao",
+      "pt": "Giữ nguyên trao đổi; kể cơn đau nhẹ đi: 'nhói như bước trên gai mềm'."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Dao của các chị — không nỡ — quăng dao",
+      "pt": "Giữ nguyên trọn chuỗi: dao, khung cửa, nụ cười của chàng, tiếng bộp nhỏ."
+    },
+    {
+      "kind": "cảm xúc",
+      "orig": "Hóa bọt biển, tan biến",
+      "pt": "Đổi thành bọt hóa làn sáng hồng bay lên cùng gió — giữ tinh thần đoạn kết Andersen (tinh thần không khí) mà dịu hình ảnh tan biến."
+    },
+    {
+      "kind": "điệp khúc",
+      "orig": "Không có",
+      "pt": "Thêm điệp khúc 'lên trên ấy' — ước mơ của nàng chạy suốt truyện."
+    }
+  ],
+  "seedSentence": "Làn sáng bay lên cao, qua vệt mây, qua tiếng chim.",
+  "glossary": [
+    {
+      "w": "tiểu tiên cá",
+      "d": "người cá thần thoại nửa người nửa cá, sống ở đáy biển"
+    },
+    {
+      "w": "polyp",
+      "d": "sinh vật biển giống cây nhớt, mọc thành rừng quanh hang sâu"
+    },
+    {
+      "w": "phù thủy",
+      "d": "người có phép lạ, đổi đồ bằng những cái giá"
+    },
+    {
+      "w": "tân hôn",
+      "d": "đêm đầu sau đám cưới"
+    }
+  ]
+}

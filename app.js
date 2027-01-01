@@ -15,6 +15,11 @@ async function getJSON(url) {
 }
 
 /* ---------- Trang chủ ---------- */
+const CAT_LABELS = {
+  'co-tich-vn': 'Cổ tích Việt Nam',
+  'than-thoai': 'Thần thoại Việt Nam',
+  'co-tich-nn': 'Cổ tích nước ngoài',
+};
 async function renderHome() {
   const wrap = $('#cards');
   const { stories } = await getJSON('data/index.json');
@@ -31,10 +36,11 @@ async function renderHome() {
     img.loading = i === 0 ? 'eager' : 'lazy';
     cover.append(img);
     const meta = el('div', 'card-meta');
+    if (st.cat) meta.append(el('span', 'chip chip-cat cat-' + st.cat, CAT_LABELS[st.cat] || st.cat));
     meta.append(
       el('span', 'chip', st.age),
       el('span', 'chip', `≈ ${st.minutes} phút`),
-      el('span', 'chip chip-orig', st.origin.name),
+      el('span', 'chip chip-orig', st.catOrigin || st.origin.name),
     );
     const ctaRead = el('a', 'card-cta', 'Đọc truyện');
     ctaRead.href = `story.html?slug=${st.slug}`;
@@ -46,6 +52,7 @@ async function renderHome() {
     ctaRow.append(ctaRead, ctaReader, ctaBook);
     card.dataset.slug = st.slug;
     card.dataset.feel = stickers()[st.slug]?.feel || '';
+    card.dataset.cat = st.cat || '';
     card.append(cover, title, el('p', 'card-sub', st.subtitle), meta, ctaRow);
     wrap.append(card);
   });
@@ -57,10 +64,11 @@ function stickers() {
   return MTStore.get('mt.stickers', {});
 }
 let currentFeel = '';
+let currentCat = '';
 function applyFeelFilter(feel) {
   currentFeel = feel;
   document.querySelectorAll('#cards .card:not(.card--skeleton)').forEach((c) => {
-    c.hidden = !!feel && c.dataset.feel !== feel;
+    c.hidden = (!!feel && c.dataset.feel !== feel) || (!!currentCat && c.dataset.cat !== currentCat);
   });
 }
 const ff = document.getElementById('feel-filter');
@@ -70,6 +78,16 @@ if (ff) {
     if (!b) return;
     ff.querySelectorAll('.feel-chip').forEach((x) => x.classList.toggle('is-on', x === b));
     applyFeelFilter(b.dataset.feel);
+  });
+}
+const cf = document.getElementById('cat-filter');
+if (cf) {
+  cf.addEventListener('click', (e) => {
+    const b = e.target.closest('.cat-chip');
+    if (!b) return;
+    cf.querySelectorAll('.cat-chip').forEach((x) => x.classList.toggle('is-on', x === b));
+    currentCat = b.dataset.cat;
+    applyFeelFilter(currentFeel);
   });
 }
 

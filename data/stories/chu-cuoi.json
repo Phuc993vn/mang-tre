@@ -231,17 +231,64 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Cứu cọp con", "kind": "giữ", "orig": "Cuội cứu cọp con khỏi bẫy", "pt": "Giữ nguyên, thêm chi tiết gỡ dây như gỡ tóc rối", "note": "Thiện duyên mở đầu đúng bản cổ." },
-    { "beat": "Cây thuốc", "kind": "giữ", "orig": "Cọp mẹ tặng cây thuốc, ngâm rễ cứu người", "pt": "Giữ + giấc mơ bà cụ dặn lời", "note": "Lời dặn “đừng đổ nước bẩn” cần nói rõ để nút sau hợp lý." },
-    { "beat": "Người vợ", "kind": "đổi nhẹ", "orig": "Vợ Cuội đổ nước bẩn vì lười/vô ý", "pt": "Vợ hiền, chỉ vô ý vì vội canh cơm", "note": "Không ai xấu — chỉ một phút bất cẩn." },
-    { "beat": "Cây bay", "kind": "giữ", "orig": "Cây bật gốc bay lên trời, Cuội ôm theo", "pt": "Giữ nguyên + Cuội hô “cây của làng mà!”", "note": "Cuội ôm cây vì trách nhiệm, không vì tham." },
-    { "beat": "Thỏ ngọc", "kind": "thêm", "orig": "Không có trong bản Cuội", "pt": "Thêm chú thỏ ngọc giã thuốc làm bạn", "note": "Ghép hình tượng Trung Thu thân thiện với bé." },
-    { "beat": "Kết", "kind": "giữ", "orig": "Trông trăng thấy bóng Cuội gốc đa", "pt": "Giữ nguyên thành điệp khúc trăng tròn", "note": "Hạt giống: chuyện hiền lành không bao giờ cũ." }
+    {
+      "beat": "Cứu cọp con",
+      "kind": "giữ",
+      "orig": "Cuội cứu cọp con khỏi bẫy",
+      "pt": "Giữ nguyên, thêm chi tiết gỡ dây như gỡ tóc rối",
+      "note": "Thiện duyên mở đầu đúng bản cổ."
+    },
+    {
+      "beat": "Cây thuốc",
+      "kind": "giữ",
+      "orig": "Cọp mẹ tặng cây thuốc, ngâm rễ cứu người",
+      "pt": "Giữ + giấc mơ bà cụ dặn lời",
+      "note": "Lời dặn “đừng đổ nước bẩn” cần nói rõ để nút sau hợp lý."
+    },
+    {
+      "beat": "Người vợ",
+      "kind": "đổi nhẹ",
+      "orig": "Vợ Cuội đổ nước bẩn vì lười/vô ý",
+      "pt": "Vợ hiền, chỉ vô ý vì vội canh cơm",
+      "note": "Không ai xấu — chỉ một phút bất cẩn."
+    },
+    {
+      "beat": "Cây bay",
+      "kind": "giữ",
+      "orig": "Cây bật gốc bay lên trời, Cuội ôm theo",
+      "pt": "Giữ nguyên + Cuội hô “cây của làng mà!”",
+      "note": "Cuội ôm cây vì trách nhiệm, không vì tham."
+    },
+    {
+      "beat": "Thỏ ngọc",
+      "kind": "thêm",
+      "orig": "Không có trong bản Cuội",
+      "pt": "Thêm chú thỏ ngọc giã thuốc làm bạn",
+      "note": "Ghép hình tượng Trung Thu thân thiện với bé."
+    },
+    {
+      "beat": "Kết",
+      "kind": "giữ",
+      "orig": "Trông trăng thấy bóng Cuội gốc đa",
+      "pt": "Giữ nguyên thành điệp khúc trăng tròn",
+      "note": "Hạt giống: chuyện hiền lành không bao giờ cũ."
+    }
   ],
   "seedSentence": "Trăng tròn lại — chuyện hiền lành không bao giờ cũ.",
   "glossary": [
-    { "term": "chỏm", "note": "tóc trẻ con xưa để gọn một chùm trên đỉnh đầu" },
-    { "term": "cội cây", "note": "phần gốc và rễ cây, chỗ cây mọc lên" },
-    { "term": "Tết Trung Thu", "note": "tết trăng rằm tháng tám, trẻ rước đèn, phá cỗ" }
-  ]
+    {
+      "term": "chỏm",
+      "note": "tóc trẻ con xưa để gọn một chùm trên đỉnh đầu"
+    },
+    {
+      "term": "cội cây",
+      "note": "phần gốc và rễ cây, chỗ cây mọc lên"
+    },
+    {
+      "term": "Tết Trung Thu",
+      "note": "tết trăng rằm tháng tám, trẻ rước đèn, phá cỗ"
+    }
+  ],
+  "cat": "than-thoai",
+  "catOrigin": "Truyền thuyết Việt Nam"
 }

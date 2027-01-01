@@ -1,0 +1,282 @@
+{
+  "slug": "son-tinh-thuy-tinh",
+  "title": "Sơn Tinh Thủy Tinh",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Sơn Tinh Thủy Tinh",
+    "detail": "Truyện thần thoại về cuộc thi tài giữa thần Núi và thần Nước để cưới công chúa Mị Nương, con Vua Hùng thứ mười tám. Bản Leoz-Studio kể phần đánh nhau thành cuộc thi nâng núi — dâng nước, không kịch tính dữ dằn, giữ trọn nút: sính lễ lạ, ai đến trước, nước dâng mỗi năm.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/son-tinh-thuy-tinh-cover.jpg",
+  "coverAlt": "Chàng Sơn Tinh khỏe khoắn áo xanh lá đứng trên đỉnh núi cao, tay chống cuốc gỗ, mây trượt dưới chân; phía xa dòng sông bạc uốn khúc, nắng vàng trải dài cánh đồng",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Vua Hùng Vương thứ mười tám có con gái là Mị Nương, người xinh đẹp, vua thương yêu và muốn kén cho con một người chồng thật xứng đáng.",
+      "Hai chàng trai đến cầu hôn: Sơn Tinh — thần núi, ở núi Tản Viên, sức mạnh nhấc được cả núi đồi; Thủy Tinh — thần nước, ở dưới biển sâu, hô mưa gọi gió, gọi nước dâng sóng cuồn cuộn.",
+      "Vua đặt ra sính lễ: một trăm vò rượu tẩm, một trăm nong bánh, voi chín ngà, gà chín cựa, ngựa chín hồng mao — ai mang đến trước sẽ được cưới Mị Nương.",
+      "Sáng hôm sau Sơn Tinh mang lễ đến trước, rước Mị Nương về núi. Thủy Tinh đến sau, giận lắm, bèn hô mưa gọi gió, nước sông dâng tràn đánh Sơn Tinh. Nước dâng đến đâu, Sơn Tinh nâng núi cao đến đó. Cuối cùng Thủy Tinh đuối sức, phải rút lui.",
+      "Từ đó, mỗi năm Thủy Tinh lại dâng nước trả thù, nên dân gian phải đắp đê, đắp đập để ngăn nước lụt. Bản Leoz đổi cuộc đánh nhau thành cuộc thi nâng núi — dâng nước cho dịu với bé nhỏ; các nút còn lại giữ nguyên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Cao lên",
+    "sections": [
+      {
+        "title": "Chàng núi",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p01.jpg",
+        "artAlt": "Chàng trai Sơn Tinh vai rộng áo xanh lá đai nâu, tóc vấn khăn, đứng giữa rừng cây trên sườn núi Tản Viên, tay xách cuốc gỗ, mây trắng trượt qua bên chân, nắng qua tán lá",
+        "caption": "Sơn Tinh — chàng trai của núi.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một ngọn núi. Núi Tản Viên cao và xanh, mây hay ghé chơi tận sườn.",
+          "Trên núi ấy có chàng trai tên Sơn Tinh. Vai rộng như gốc đa, chân vững như đá tảng. Sơn Tinh biết gọi cây mọc, biết bảo đất cao lên. Cậu thương núi như thương nhà."
+        ]
+      },
+      {
+        "title": "Chàng nước",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p02.jpg",
+        "artAlt": "Chàng trai Thủy Tinh áo xanh biển đai sóng bạc, tóc ướt mượt, đứng trên con sóng cuộn giữa dòng sông rộng, cá bạc nhảy quanh, mưa bụi mờ phía xa",
+        "caption": "Thủy Tinh — chàng trai của nước.",
+        "paragraphs": [
+          "Xa xa, dưới dòng sông, có chàng trai tên Thủy Tinh. Mắt sáng như vảy cá, tóc ướt mượt như rong biển.",
+          "Thủy Tinh biết gọi mưa, biết bảo nước dâng, biết ru sóng ngủ. Cậu thương nước như thương nhà."
+        ]
+      },
+      {
+        "title": "Công chúa Mị Nương",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p03.jpg",
+        "artAlt": "Công chúa Mị Nương tóc đen dài khăn hoa, áo dài hồng nhạt, đứng trước sân cung điện gỗ vàng, bàn tay đặt trên lan can hoa văn, pháo đỏ treo mái, buồng chuối chín sau vườn",
+        "caption": "Tiếng hát như chim báo xuân.",
+        "paragraphs": [
+          "Trong cung vua Hùng có cô công chúa tên Mị Nương. Má hồng như hoa ban, giọng hát trong như suối.",
+          "Mị Nương hay ra vườn tưới hoa, chim đến đậu cả trên tay. Ai nghe Mị Nương hát một lần là nhớ cả năm."
+        ]
+      },
+      {
+        "title": "Tin kén rể",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p04.jpg",
+        "artAlt": "Người làng xúm xít nghe viên quan áo đỏ đọc tờ giấy dán trên cây gỗ trước cổng làng, trẻ con chèo vai nhìn, gà con chạy dưới đất, ánh nắng buổi sớm",
+        "caption": "Cả nước bàn một tin.",
+        "paragraphs": [
+          "Một hôm, vua Hùng ban lệnh kén rể cho công chúa. Tin chạy khắp nơi, nhanh như gió qua lúa.",
+          "Trai tráng ai cũng mong được hỏi cưới. Nhưng vua nói: người xứng đáng phải qua một kỳ thi lễ."
+        ]
+      },
+      {
+        "title": "Sính lễ lạ",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p05.jpg",
+        "artAlt": "Viên quan đứng trước sân cung đọc danh sách lễ vật; trên mâm gỗ vẽ tượng voi trắng chín ngà, con gà chín cựa, con ngựa hồng chín sợi bờ đỏ, trẻ con nhìn tròn mắt",
+        "caption": "Voi chín ngà, gà chín cựa, ngựa chín hồng mao.",
+        "paragraphs": [
+          "Sính lễ là thế này: trăm vò rượu thơm, trăm nong bánh, và ba vật lạ — voi chín ngà, gà chín cựa, ngựa chín hồng mao.",
+          "Sao lại lạ thế? Vì voi thường có hai ngà. Gà thường có hai cựa. Ngựa hồng thì bờ mao đâu đúng chín sợi đỏ thắm. Vua muốn xem ai đủ bản lĩnh và tấm lòng."
+        ]
+      },
+      {
+        "title": "Hai chàng đến",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p06.jpg",
+        "artAlt": "Sân cung điện, Sơn Tinh áo xanh lá và Thủy Tinh áo xanh biển đứng hai bên cạnh nhau chắp tay chào vua Hùng râu dài áo vàng ngồi trên ghế gỗ chạm, Mị Nương nhìn qua màn cửa",
+        "caption": "Ai cũng xin thử một lần.",
+        "paragraphs": [
+          "Người đến xin cưới có hai chàng: Sơn Tinh từ núi xuống, Thủy Tinh từ sông lên.",
+          "Vua nhìn hai chàng — một người vạm vỡ như cây đại thụ, một người sáng như vẩy cá — vua cũng phân vân. Vua nói: cứ theo kỳ lễ, ai mang đến trước sẽ cưới Mị Nương."
+        ]
+      },
+      {
+        "title": "Sơn Tinh lên rừng",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p07.jpg",
+        "artAlt": "Sơn Tinh vác cuốc gỗ men đường rừng núi, hỏi ông già nông dân đang gánh củi, sau bụi cây voi trắng ngà kép ngoảnh nhìn, chim trồng quả lơ lửng trên trời",
+        "caption": "Hỏi núi — núi chỉ.",
+        "paragraphs": [
+          "Sơn Tinh về núi, đi tìm vật lạ. Nhờ thường ngày chăm cây, giữ đất, nên lúc cần thì rừng chỉ đường.",
+          "Ông già gánh củi chỉ cho voi trắng ở khe đá. Chim trồng quả rủ Sơn Tinh sang suối tìm gà chín cựa. Ngựa hồng chín sợi bờ đỏ thì đang chăn trên đồng cỏ cao."
+        ]
+      },
+      {
+        "title": "Thủy Tinh xuống biển",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p08.jpg",
+        "artAlt": "Thủy Tinh lặn dưới nước trong xanh, tôm cá dẫn đường, rùa già chỉ vây, tia nắng xuyên xuống lòng biển, bọt khí bay quanh",
+        "caption": "Hỏi nước — nước đưa.",
+        "paragraphs": [
+          "Thủy Tinh cũng về sông, lặn xuống nước đi tìm. Nhờ thường ngày chăm lo tôm cá, nên lúc cần thì nước giúp cho.",
+          "Cá bạc dắt Thủy Tinh qua hang san hô. Rùa già chỉ lối về ghềnh voi hay tắm. Tôm rủ đi ngang bờ cát tìm gà."
+        ]
+      },
+      {
+        "title": "Đêm không ngủ",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p09.jpg",
+        "artAlt": "Đêm trăng trên núi, Sơn Tinh điểm dầu đuốc đan nong bánh tròn, vò rượu xếp hàng trên phiến đá, voi trắng gấu gà đứng cạnh, sao trời đầy",
+        "caption": "Trăm vò rượu, trăm nong bánh.",
+        "paragraphs": [
+          "Đêm đó, hai chàng ai ngủ được đâu. Sơn Tinh nhóm lửa đan nong bánh, chắt rượu thơm.",
+          "Thủy Tinh dưới sông cũng tất bật xếp vò, gọi cá gánh. Trăng soi hai trận địa, một trên núi, một dưới nước."
+        ]
+      },
+      {
+        "title": "Sáng mai là hạn",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p10.jpg",
+        "artAlt": "Bình minh sương hồng trên cánh đồng, Sơn Tinh vác cuốc đứng trước đống lễ che tấm áo, voi trắng gấu gà dẫn đầu, Thủy Tinh xa xa vẫn lom khom buộc dây vò rượu",
+        "caption": "Ai nhanh chân hơn?",
+        "paragraphs": [
+          "Vua hẹn: sáng mai, lễ đến trước cổng cung là thắng. Mặt trời chưa lên mà sương còn dày.",
+          "Sơn Tinh vác lễ ra đi từ khi gà chưa gáy. Thủy Tinh cũng vội — nhưng vò rượu đông, đường sông lại vòng hơn đường núi một khúc."
+        ]
+      },
+      {
+        "title": "Người đến trước",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p11.jpg",
+        "artAlt": "Sơn Tinh bước qua cổng cung đóng trước, hai bên lính tráng áo vàng đỡ nhận mâm lễ voi chín ngà gà chín cựa ngựa hồng, vua Hùng gật đầu cười trên bậc thềm",
+        "caption": "Cổng cung vừa hé — Sơn Tinh bước tới.",
+        "paragraphs": [
+          "Nắng vừa chớm hồng, cổng cung hé mở. Sơn Tinh mang lễ tới nơi, đủ từng vật một.",
+          "Vua Hùng xem lễ, gật đầu: đúng hẹn, đủ lễ. Ngựa hồng khẽ phun hơi, bờ đỏ chín sợi bay trong nắng."
+        ]
+      },
+      {
+        "title": "Đám cưới về núi",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p12.jpg",
+        "artAlt": "Đám rước cưới vui tươi trên đường đá lên núi, Mị Nương áo hồng cưỡi ngựa hoa, Sơn Tinh dắt cương, dân làng cầm chùm hoa giấy pháo đỏ, trẻ nhỏ chạy theo",
+        "caption": "Tiếng khèn rộn rã cả núi.",
+        "paragraphs": [
+          "Đám cưới rất vui. Mị Nương khăn hoa cưỡi ngựa, Sơn Tinh dắt cương, cả đoàn rước cầm chùm hoa giấy lên núi.",
+          "Dân làng reo: chim về tổ, người về nhà. Núi Tản hôm ấy xanh nhất năm."
+        ]
+      },
+      {
+        "title": "Người đến sau",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p13.jpg",
+        "artAlt": "Thủy Tinh đứng trước cổng cung đã đóng, tay còn ôm vò rượu cuối, mặt buồn nhìn theo dấu chân ngựa trên đường đá, mưa bụi bắt đầu rơi rải rác",
+        "caption": "Trễ một nhịp — hụt một lời hẹn.",
+        "paragraphs": [
+          "Thủy Tinh ghé chân lên bậc thềm thì cổng cung đã đóng. Chỉ còn thấy dấu chân ngựa hoa trên đường.",
+          "Chàng đứng đó rất lâu. Vò rượu trong tay nặng trĩu. Nước mắt rơi xuống thành mưa bụi."
+        ]
+      },
+      {
+        "title": "Nước dâng",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p14.jpg",
+        "artAlt": "Thủy Tinh đứng trên sóng nước cuồn cuộn dâng lên thung lũng, tay giơ cao gọi mây mưa, nước tràn qua bãi ngô, màu xám bạc trải khắp",
+        "caption": "Nước dâng theo buồn.",
+        "paragraphs": [
+          "Buồn quá hóa thành giận, Thủy Tinh gọi mây về. Mưa rào xối xả, sông ngòi dâng nhanh.",
+          "Nước tràn qua bãi dưa, qua bãi ngô, men theo chân núi, bọt trắng cuộn quanh. Nước dâng đến đâu, mặt đất loang đến đó."
+        ]
+      },
+      {
+        "title": "Núi cao lên",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p15.jpg",
+        "artAlt": "Sơn Tinh chống cuốc gỗ xuống đất, đỉnh núi Tản Viên sáng dần nâng cao, Mị Nương đứng an toàn sau lưng chàng, mây tủ quanh đỉnh",
+        "caption": "Nước dâng — núi lại cao lên.",
+        "paragraphs": [
+          "Sơn Tinh không giận, cũng không sợ. Chàng chống cuốc xuống đất, khẽ nói: cao lên.",
+          "Núi nhích cao một tầm. Nước dâng thêm một chút, núi lại cao thêm một tầm. Như hai người thợ cùng làm, một bên nâng, một bên dâng."
+        ]
+      },
+      {
+        "title": "Dân lên núi",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p16.jpg",
+        "artAlt": "Sơn Tinh đứng trên bậc đá phát gạo cho dân làng bồng bế nhau lên núi, bếp lửa hồng nhóm trên sườn, trẻ nhỏ đeo gói cơm, nước lũ ở dưới thấp",
+        "caption": "Gạo phát cho làng.",
+        "paragraphs": [
+          "Sơn Tinh giơ cờ gọi dân làng: lên đây nương núi, cơm nước có sẵn.",
+          "Dân bồng bế nhau lên, bếp lửa hồng nhóm dọc sườn núi. Mị Nương đứng phát gạo, mỗi tay một em nhỏ."
+        ]
+      },
+      {
+        "title": "Ai mệt trước",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p17.jpg",
+        "artAlt": "Hoàng hôn, Thủy Tinh ngồi thở trên tảng đá giữa dòng, sóng nhỏ dịu lại, mây rách hé nắng, Sơn Tinh xa xa ngồi uống nước trên đỉnh núi xanh",
+        "caption": "Nước đuối — núi ngồi thở.",
+        "paragraphs": [
+          "Dâng mãi mà núi vẫn cao hơn một chút, Thủy Tinh đuối sức. Chàng ngồi xuống tảng đá giữa dòng, thở dài.",
+          "Mây rách, nắng hé xuống từng mảng. Sóng nhỏ dịu lại như một lời xin nghỉ."
+        ]
+      },
+      {
+        "title": "Mỗi năm một lần",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p18.jpg",
+        "artAlt": "Mùa mưa, dòng sông dâng trắng bờ tre, dân làng với áo tơi đội mũ lá cùng đắp bờ đất cao, trẻ con khuây gạo, trời mưa xám bạc",
+        "caption": "Nước lại ghé thăm — như một lời hẹn cũ.",
+        "paragraphs": [
+          "Thủy Tinh không giận mãi. Nhưng mỗi năm, đến mùa mưa, nước lại dâng về ngắm chân núi — như giữ một lời hẹn cũ.",
+          "Dân làng nhờ vậy mà nhớ: mùa này phải đắp bờ, khuây gạo, giữ tre. Ai chuẩn bị thì nước ghé mà chẳng làm sao."
+        ]
+      },
+      {
+        "title": "Đền trên núi",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p19.jpg",
+        "artAlt": "Đền thờ nhỏ mái ngói đỏ trên đỉnh núi xanh, khói hương nghi ngút, dân làng che áo tơi cầm hoa lên thềm, trẻ em chụm đầu nghe ông già kể chuyện",
+        "caption": "Khói hương nghi ngút góc trời.",
+        "paragraphs": [
+          "Vua Hùng nhớ công Sơn Tinh, sai dân lập đền trên núi. Mùa nào cũng vậy, khói hương nghi ngút một góc trời.",
+          "Trẻ con lên đền là được nghe kể: hồi ấy núi cao lên thế nào, gạo phát ra làm sao. Nghe xong, đứa nào cũng tưởng mình vươn vai một cái, cao thêm chút xíu."
+        ]
+      },
+      {
+        "title": "Núi và sông",
+        "art": "assets/art-gemini/son-tinh-thuy-tinh-p20.jpg",
+        "artAlt": "Cảnh bình yên: núi Tản Viên xanh cao bên dòng sông bạc uốn khúc qua làng, thuyền con câu, tre ngà nghiêng soi bóng, cầu vồng mờ sau mưa",
+        "caption": "Núi cao — sông rộng — làng mình ở giữa.",
+        "paragraphs": [
+          "Từ đó núi và sông ở cạnh nhau. Núi cho cây, cho gạo, cho chỗ nương khi mưa. Sông cho cá, cho thuyền, cho phù sa làm màu ruộng.",
+          "Mẹ chỉ xa xa mà bảo: đó núi cao, đó sông rộng. Làng mình nằm giữa — được cả núi lẫn sông thương."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "kind": "nút truyện",
+      "orig": "Vua Hùng thứ 18 kén rể cho Mị Nương",
+      "pt": "Giữ nguyên — giới thiệu đủ ba nhân vật: vua, công chúa, hai chàng trai."
+    },
+    {
+      "kind": "sính lễ",
+      "orig": "Voi chín ngà, gà chín cựa, ngựa chín hồng mao + trăm vò rượu, trăm nong bánh",
+      "pt": "Giữ nguyên danh sách, thêm đoạn giải thích vì sao vật lạ (voi thường hai ngà) — quy tắc 11: hoàn cảnh dẫn."
+    },
+    {
+      "kind": "kết cấu",
+      "orig": "Sơn Tinh đến trước, Thủy Tinh đến sau một nhịp",
+      "pt": "Giữ nguyên — thêm chi tiết đường sông vòng hơn đường núi để bé hiểu vì sao trễ, không phải vì chàng kém."
+    },
+    {
+      "kind": "cảm xúc",
+      "orig": "Thủy Tinh giận dữ, dâng nước đánh Sơn Tinh, chiến tranh dữ dội",
+      "pt": "Đổi thành nước dâng theo nỗi buồn + cuộc thi nâng núi — dâng nước, không ai bị hại, kết cuối hòa."
+    },
+    {
+      "kind": "kết",
+      "orig": "Dân đắp đê chống lụt, thờ Sơn Tinh",
+      "pt": "Giữ nguyên ý, kể thành truyền thống mùa mưa chuẩn bị + đền thờ trên núi, kết mở ấm: làng nằm giữa núi và sông."
+    },
+    {
+      "kind": "điệp khúc",
+      "orig": "Không có",
+      "pt": "Thêm điệp khúc 'cao lên' biến tấu: 'Cao lên' — 'Nước dâng — núi lại cao lên'."
+    }
+  ],
+  "seedSentence": "Sơn Tinh chống cuốc xuống đất, khẽ nói: cao lên.",
+  "glossary": [
+    {
+      "w": "sính lễ",
+      "d": "quà cưới nhà trai mang sang nhà gái để tỏ lòng thành"
+    },
+    {
+      "w": "Tản Viên",
+      "d": "ngọn núi cao và thiêng phía tây Hà Nội ngày nay"
+    },
+    {
+      "w": "phù sa",
+      "d": "bùn đất mịn sông mang theo, làm ruộng đồng màu mỡ"
+    },
+    {
+      "w": "hồng mao",
+      "d": "bờ mao màu đỏ hồng; ngựa chín hồng mao là ngựa có đúng chín sợi bông đỏ"
+    }
+  ]
+}

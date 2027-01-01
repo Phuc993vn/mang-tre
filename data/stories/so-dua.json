@@ -229,18 +229,71 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Nguồn gốc Sọ Dừa", "kind": "giữ", "orig": "Bà mẹ mang sọ dừa về rồi mang thai sinh bé đội sọ", "pt": "Sọ dừa đặt trên giường, đêm trăng nứt ra thành bé", "note": "Giữ chất kỳ ảo, tránh chi tiết thai nghén phức tạp." },
-    { "beat": "Chăn trâu cho phú ông", "kind": "đổi nhẹ", "orig": "Sọ Dừa ở đậu chăn trâu cho phú ông", "pt": "Sọ Dừa ở với mẹ, theo mẹ ra đồng, thổi sáo chăn trâu thuê", "note": "Giữ mái ấm mẹ con." },
-    { "beat": "Ba cô con gái", "kind": "giữ", "orig": "Hai chị kiêu, cô út hiền thương Sọ Dừa", "pt": "Giữ nguyên + chi tiết cốc cơm muối vừng", "note": "Tình cảm nảy từ sự tử tế hằng ngày." },
-    { "beat": "Cuộc thi chọn rể", "kind": "giữ", "orig": "Thi cày, nấu cơm, văn", "pt": "Giữ đủ ba vòng thi, tách cảnh cho rõ", "note": "Bóc tách từng phần thi cho bé theo dõi được." },
-    { "beat": "Phần thần kỳ đánh quái", "kind": "bỏ", "orig": "Sọ Dừa hóa chàng khôi ngô, đánh thắng yêu quái cứu vợ", "pt": "Chỉ giữ khoảnh khắc đêm cưới tách sọ thành chàng trai hiền", "note": "Bỏ chiến đấu, giữ phép màu dịu dàng." },
-    { "beat": "Kết", "kind": "thêm", "orig": "Sống hạnh phúc", "pt": "Tiếng sáo chiều, vỏ sọ đặt trên mâm gỗ làm kỷ niệm", "note": "Hạt giống: vỏ ngoài trơn, trong là tiếng sáo hiền." },
-    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Vỏ ngoài trơn → vỏ ngoài trơn, trong ấm", "note": "Chuỗi 3 lần biến tấu chuẩn Leoz." }
+    {
+      "beat": "Nguồn gốc Sọ Dừa",
+      "kind": "giữ",
+      "orig": "Bà mẹ mang sọ dừa về rồi mang thai sinh bé đội sọ",
+      "pt": "Sọ dừa đặt trên giường, đêm trăng nứt ra thành bé",
+      "note": "Giữ chất kỳ ảo, tránh chi tiết thai nghén phức tạp."
+    },
+    {
+      "beat": "Chăn trâu cho phú ông",
+      "kind": "đổi nhẹ",
+      "orig": "Sọ Dừa ở đậu chăn trâu cho phú ông",
+      "pt": "Sọ Dừa ở với mẹ, theo mẹ ra đồng, thổi sáo chăn trâu thuê",
+      "note": "Giữ mái ấm mẹ con."
+    },
+    {
+      "beat": "Ba cô con gái",
+      "kind": "giữ",
+      "orig": "Hai chị kiêu, cô út hiền thương Sọ Dừa",
+      "pt": "Giữ nguyên + chi tiết cốc cơm muối vừng",
+      "note": "Tình cảm nảy từ sự tử tế hằng ngày."
+    },
+    {
+      "beat": "Cuộc thi chọn rể",
+      "kind": "giữ",
+      "orig": "Thi cày, nấu cơm, văn",
+      "pt": "Giữ đủ ba vòng thi, tách cảnh cho rõ",
+      "note": "Bóc tách từng phần thi cho bé theo dõi được."
+    },
+    {
+      "beat": "Phần thần kỳ đánh quái",
+      "kind": "bỏ",
+      "orig": "Sọ Dừa hóa chàng khôi ngô, đánh thắng yêu quái cứu vợ",
+      "pt": "Chỉ giữ khoảnh khắc đêm cưới tách sọ thành chàng trai hiền",
+      "note": "Bỏ chiến đấu, giữ phép màu dịu dàng."
+    },
+    {
+      "beat": "Kết",
+      "kind": "thêm",
+      "orig": "Sống hạnh phúc",
+      "pt": "Tiếng sáo chiều, vỏ sọ đặt trên mâm gỗ làm kỷ niệm",
+      "note": "Hạt giống: vỏ ngoài trơn, trong là tiếng sáo hiền."
+    },
+    {
+      "beat": "Điệp khúc",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Vỏ ngoài trơn → vỏ ngoài trơn, trong ấm",
+      "note": "Chuỗi 3 lần biến tấu chuẩn Leoz."
+    }
   ],
   "seedSentence": "Vỏ ngoài trơn nhẵn — bên trong là cả tiếng sáo hiền.",
   "glossary": [
-    { "term": "sọ dừa", "note": "vỏ dừa khô róc sạch, tròn và cứng" },
-    { "term": "muối vừng", "note": "muối trộn hạt vừng rang thơm, chấm cơm rất ngon" },
-    { "term": "luống cày", "note": "rãnh đất lật lên khi cày, thẳng mới đẹp" }
-  ]
+    {
+      "term": "sọ dừa",
+      "note": "vỏ dừa khô róc sạch, tròn và cứng"
+    },
+    {
+      "term": "muối vừng",
+      "note": "muối trộn hạt vừng rang thơm, chấm cơm rất ngon"
+    },
+    {
+      "term": "luống cày",
+      "note": "rãnh đất lật lên khi cày, thẳng mới đẹp"
+    }
+  ],
+  "cat": "co-tich-vn",
+  "catOrigin": "Dân gian Việt Nam"
 }

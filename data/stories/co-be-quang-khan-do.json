@@ -1,0 +1,244 @@
+{
+  "slug": "co-be-quang-khan-do",
+  "title": "Cô Bé Quàng Khăn Đỏ",
+  "subtitle": "Cổ tích Grimm · Đức · kể lại theo Leoz-Studio",
+  "age": "4–9 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Anh em Grimm — 'Rotkäppchen' (1812), Đức",
+    "detail": "Cổ tích kinh điển của anh em nhà Grimm. Bản gốc sói nuốt bà và bé, thợ săn mổ bụng sói cứu người. Bản Leoz-Studio đổi thành sói nhốt bà vào tủ, giả dáng bà, bị thợ săn phát hiện và đuổi sâu vào rừng — giữ kịch tính mà không rùng rợm, đủ cho bé nhỏ.",
+    "license": "Public domain (Grimm 1812)"
+  },
+  "cover": "assets/art-gemini/co-be-quang-khan-do-cover.jpg",
+  "coverAlt": "Cô bé đội khăn choàng đỏ tươi đi giữa rừng thông xanh có nắng l Spot qua tán lá, tay ôm giỏ bánh nhỏ phủ vải caro, hoa dại vàng trắng hai bên đường",
+  "original": {
+    "label": "Bản Grimm (kể lại trung thành)",
+    "paragraphs": [
+      "Cô bé được bà nội tặng chiếc khăn choàng đỏ, đi đâu cũng quàng nên người ta gọi là Cô Bé Quàng Khăn Đỏ.",
+      "Mẹ bảo mang giỏ bánh và lọ mật sang thăm bà ốm. Đi tắt qua rừng, cô bé gặp sói. Sói dò hỏi, bé ngây thơ kể bà ốm nằm nhà đầu rừng. Sói rủ bé ngắm hoa để chạy trước tới nhà bà, nuốt bà, giả dáng bà nằm giường.",
+      "Bé đến, thấy bà lạ lùng: tai to, mắt to, tay to, răng to — sói vồ nuốt luôn bé. Người thợ săn đi ngang nghe tiếng, vào mổ bụng sói cứu bà và bé, đổ đá vào bụng sói, sói bỏ chạy.",
+      "Bản Leoz đổi sói nuốt thành nhốt bà và bé vào tủ gỗ, thợ săn đến bắt gặp, sói tháo chạy; bài học đường thẳng và không đi theo người lạ vẫn giữ nguyên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Đường thẳng",
+    "sections": [
+      {
+        "title": "Chiếc khăn đỏ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p01.jpg",
+        "artAlt": "Cô bé tóc nâu mắt tròn mặc váy yếm, quàng chiếc khăn choàng đỏ tươi, đứng trước hiên nhà gỗ cười tươi, bà nội tóc bạc đang vuốt khăn choàng cho bé",
+        "caption": "Bà tặng — bé quý như báu vật.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một chiếc khăn. Khăn đỏ tươi, mềm như đám mây chiều.",
+          "Bà nội may tặng cô cháu gái tóc nâu mắt tròn. Bé quý lắm, đi đâu cũng quàng. Người làng gọi vui: Cô Bé Quàng Khăn Đỏ."
+        ]
+      },
+      {
+        "title": "Giỏ bánh sáng nay",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p02.jpg",
+        "artAlt": "Người mẹ trùm khăn đầu trao giỏ bánh phủ vải caro đỏ và lọ mật vàng cho cô bé, cửa nhà gỗ mở, ánh nắng vàng rực ngoài sân",
+        "caption": "Bánh thơm — mật vàng, cho bà.",
+        "paragraphs": [
+          "Một sáng, mẹ gói giỏ bánh, thêm lọ mật ong vàng óng. Mẹ dặn: bà nội đang ốm, con mang sang cho bà nhé.",
+          "Bé nhận giỏ, hít hà mùi bánh. Mẹ dặn thêm: đi đường thẳng, đừng đi lông nhông ven rừng con ạ."
+        ]
+      },
+      {
+        "title": "Con đường rừng",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p03.jpg",
+        "artAlt": "Con đường mòn uốn qua rừng thông xanh, nắng sớm xuyên tán lá thành các vệt sáng, chim đậu trên cành, hoa dại vàng trắng nở hai bên đường đất",
+        "caption": "Rừng sáng — chim gọi bạn.",
+        "paragraphs": [
+          "Con đường tới nhà bà chạy vòng qua rừng. Sáng nay rừng đẹp lạ: nắng rắc vệt vàng, chim hót gọi nhau.",
+          "Quàng Khăn Đỏ bước nhanh, giỏ bánh trên tay nhún nhảy theo bước chân."
+        ]
+      },
+      {
+        "title": "Người quen lạ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p04.jpg",
+        "artAlt": "Con sói xám lông dày đôi mắt vàng nửa nhắm nửa mở, đứng trên mô đất cạnh đường, cúi đầu giả lịch sự chào cô bé nhỏ, đuôi cong vểnh sau bụi",
+        "caption": "Chào bé — giọng nhỏ nhẹ.",
+        "paragraphs": [
+          "Dưới gốc thông, một bóng xám bước ra. Đó là sói. Nhưng sói làm mặt hiền, giọng nhỏ nhẹ: chào bé, đi đâu đấy?",
+          "Bé đâu biết sói là người lạ most nguy hiểm trong rừng. Bé ngây thơ đáp: cháu mang bánh thăm bà ạ."
+        ]
+      },
+      {
+        "title": "Câu chuyện tiết lộ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p05.jpg",
+        "artAlt": "Cô bé đứng nói chuyện với sói, tay chỉ về phía cuối rừng nơi có cối xay gió cũ và mái nhà gỗ nhỏ, sói nghiêng tai nghe, mắt láo liên",
+        "caption": "Bé kể — sói nghe, mất hét.",
+        "paragraphs": [
+          "Sói hỏi thêm: nhà bà ở đâu? Bé chỉ tay: đầu rừng bên kia, cạnh cái cối xay gió cũ, cửa nhà có khúc gỗ làm bậc.",
+          "A, sói gật gù trong bụng. Đường tới nhà bà, chỉ mình con bé này biết cùng sói."
+        ]
+      },
+      {
+        "title": "Bông hoa đẹp",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p06.jpg",
+        "artAlt": "Sói chỉ vây về bãi hoa dại rực rỡ bên đường, cô bé vui vẻ quỳ xuống hái hoa làm bó, nắng rực, bướm bay quanh",
+        "caption": "Ngắm hoa — quên đường thẳng.",
+        "paragraphs": [
+          "Sói rủ: hoa bên kia đẹp lắm, hái bó tặng bà nhé. Nói xong sói vòng tắt đi mất.",
+          "Bé ngắm bãi hoa, quên lời dặn đi đường thẳng. Bé quỳ xuống hái từng bông, bó to dần theo từng bước."
+        ]
+      },
+      {
+        "title": "Bó hoa cho bà",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p07.jpg",
+        "artAlt": "Cô bé ôm bó hoa dại vàng trắng to, giỏ bánh vẫn trên tay, đứng giữa rừng nhìn quanh bối rối vì đường rừng các ngả na giống nhau",
+        "caption": "Hoa đẹp — mà đường đâu rồi?",
+        "paragraphs": [
+          "Hoa hái xong, bó to quá ôm không hết. Bé ngẩng lên mới giật mình: rừng quanh các ngả na giống nhau hết.",
+          "Bé nhớ lời mẹ: đường thẳng, đường thẳng. Bé khoanh hoa vào giỏ, đi nhanh về phía đường mòn cũ."
+        ]
+      },
+      {
+        "title": "Gõ cửa nhà bà",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p08.jpg",
+        "artAlt": "Cánh cửa gỗ nhà bà hé mở sau tiếng gõ, con sói lóng ngóng bên trong, chiếc mũ ngủ của bà trên đầu sói, rèm che nửa khung cảnh",
+        "caption": "Cái gõ đầu — không phải bé.",
+        "paragraphs": [
+          "Trong lúc đó, sói đã tới nhà bà trước. Sói gõ cửa cộc cộc, nhại giọng bé thỏ thẻ.",
+          "Bà đang ốm nghe tiếng cháu, chống gậy ra mở. Cửa vừa hé, sói ù vào, bà giật mình lùi."
+        ]
+      },
+      {
+        "title": "Bà bị nhốt",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p09.jpg",
+        "artAlt": "Con sói đẩy nhẹ bà nội tóc bạc vào tủ gỗ lớn, bà ngồi trong tủ nhìn ra lo lắng, sói kéo rèm tủ che khuất, ánh sáng mờ trong buồng",
+        "caption": "Bà ơi — bà ở trong tủ.",
+        "paragraphs": [
+          "Sói không làm gì hơn. Nó chỉ đưa bà vào chiếc tủ gỗ lớn, khép rèm tủ lại: cụ cứ ngồi yên đây, lặng chút nhé.",
+          "Rồi sói đội chiếc mũ ngủ của bà, kéo chăn lên ngực, nằm giả dáng bà. Phòng im như tờ."
+        ]
+      },
+      {
+        "title": "Giọng nhại",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p10.jpg",
+        "artAlt": "Cô bé gõ cửa nhà bà, nghiêng đầu nghe, giỏ bánh trên tay, bó hoa ló khỏi giỏ, cửa gỗ cũ với khúc gỗ bậc cửa dưới chân",
+        "caption": "Kéo dây cửa con nhé.",
+        "paragraphs": [
+          "Bé tới nơi, gõ cửa: bà ơi, cháu đây. Trong buồng vẳng ra giọng khàn khàn: kéo dây cửa con nhé.",
+          "Sao giọng bà hôm nay nghe khác thế nhỉ? Bé nghĩ chắc bà ốm lâu nên giọng đổi. Bé kéo dây, cửa mở."
+        ]
+      },
+      {
+        "title": "Người bà lạ lùng",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p11.jpg",
+        "artAlt": "Cô bé đến bên giường, nhìn ngạc nhiên 'bà' đội mũ ngủ nằm đắp chăn, tai dài thoáng khỏi mũ, mắt vàng to dưới ánh nến, bàn tay lông xám trên chăn",
+        "caption": "Bà mà... sao lạ thế?",
+        "paragraphs": [
+          "Bé lại gần giường, đặt giỏ bánh xuống. Nhìn bà, bé thấy hôm nay bà lạ lùng quá.",
+          "Bé hỏi nhỏ: bà ơi, sao tai bà to thế? Giọng trong chăn đáp: để nghe rõ tiếng cháu, con ạ."
+        ]
+      },
+      {
+        "title": "Mắt to, tay to",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p12.jpg",
+        "artAlt": "Cận cảnh 'bà' dưới mũ ngủ, đôi mắt vàng tròn to phản quang ánh nến, bàn tay lông xám đặt trên chăn hoa, cô bé đứng nhìn chăm chú",
+        "caption": "Mắt to — tay to — lại thấy lạ.",
+        "paragraphs": [
+          "Bé hỏi tiếp: sao mắt bà to thế? — Để nhìn rõ cháu, con ạ. Sao tay bà to thế? — Để xoa đầu cháu, con ạ.",
+          "Mỗi câu hỏi, giọng trong chăn lại trầm xuống một chút. Bé bước lùi nửa bước, tay nắm chặt lấy vành giỏ."
+        ]
+      },
+      {
+        "title": "Chân tướng",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p13.jpg",
+        "artAlt": "Chăn tung ra, con sói ngồi dậy trên giường, mũ ngủ lệch, miệng há ra để lộ hàm răng nhọn, cô bé tháo chạy về phía tủ gỗ, đồ đạc rơi",
+        "caption": "Không phải bà — là sói!",
+        "paragraphs": [
+          "Bé hỏi câu cuối: sao răng bà to thế thế? Sói không giấu nữa, tung chăn ngồi dậy: để... ăn cháu!",
+          "Bé thét lên, quăng luôn giỏ bánh, chạy vòng quanh bàn. Sói nhảy xuống giường đuổi theo, chân quật đổ ghế ben băng."
+        ]
+      },
+      {
+        "title": "Tiếng động lạ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p14.jpg",
+        "artAlt": "Người thợ săn râu quai nón áo nâugreen đeo súng dài đi ngang cửa sổ, dừng chân nghiêng tai nghe tiếng ồn trong nhà, mày nhíu lại",
+        "caption": "Thợ săn đi ngang — tai dựng lên.",
+        "paragraphs": [
+          "Ngoài đường, người thợ săn đang gánh con sóc về sớm. Nghe trong nhà có tiếng chạy, tiếng ghế đổ, ông dựng tai.",
+          "Nhà bà nội mà ồn thế? Ông phóng súng lên vai, đẩy cửa bước vào."
+        ]
+      },
+      {
+        "title": "Sói thoát thân",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p15.jpg",
+        "artAlt": "Thợ săn một tay mở cửa sổ, con sói sợ hãi trượt qua khung cửa sổ bỏ chạy vào rừng sâu, mũ ngủ rơi xuống đất, chăn xõa",
+        "caption": "Gặp thợ săn — sói chuồn.",
+        "paragraphs": [
+          "Thấy thợ săn, sói khựng lại. Ông chỉ tay: đồ hay nấp trong chăn! Sói vội vàng trèo qua cửa sổ, chuồn vào rừng sâu.",
+          "Mũ ngủ của bà rơi bộp xuống sàn. Căn nhà bỗng yên ắng, chỉ còn tiếng bé thở."
+        ]
+      },
+      {
+        "title": "Mở tủ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p16.jpg",
+        "artAlt": "Thợ săn mở cửa tủ gỗ, bà nội tóc bạc bước ra, cô bé lao vào ôm chầm bà, thợ săn cười ấm, ánh nắng chiều vào buồng",
+        "caption": "Bà đây rồi — ôm chầm.",
+        "paragraphs": [
+          "Thợ săn nghe tủ có tiếng cựa. Mở ra — bà nội đang ngồi đó, tóc xõa, mắt lo. Bé lao vào ôm chầm: bà ơi!",
+          "Bà xoa đầu cháu: đừng sợ, bà đây. Thợ săn nhặt mũ ngủ đưa lại: cụ giấu khéo, sói không làm gì cụ được."
+        ]
+      },
+      {
+        "title": "Bữa chiều nhỏ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p17.jpg",
+        "artAlt": "Ba người ngồi bên bàn gỗ ăn bánh mật, bà bày bó hoa dại vào bình, cô bé cắn bánh cười tươi, ấm áp ánh nến vàng",
+        "caption": "Bánh thơm — mật ngọt, bà khỏe ra.",
+        "paragraphs": [
+          "Bữa chiều hôm ấy, nhà bà ấm hơn mọi khi. Bánh mẹ làm thơm lừng, mật ong ngọt lịm, bó hoa dại cắm vào bình đất nung.",
+          "Bà ăn miếng bánh, thấy đỡ ốm hẳn. Bà cười: hoa cháu hái, đấy, lại hóa thuốc rồi."
+        ]
+      },
+      {
+        "title": "Lời dặn của bà",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p18.jpg",
+        "artAlt": "Bà nội ngồi trên ghế nắm hai tay cô bé, nghiêm giọng nhưng hiền, thợ săn đứng cạnh gật gù, ánh nắng chiều qua rèm hoa",
+        "caption": "Đường thẳng — và đừng kể chuyện cho người lạ.",
+        "paragraphs": [
+          "Trước khi bé về, bà dặn kĩ: con ạ, đi thì đi đường thẳng. Gặp người lạ, đừng kể nhà mình ở đâu, bà tên gì.",
+          "Thợ săn gật gù bổ sung: mà thấy gì lạ lạ, cứ la to lên. Rừng này còn có tai của thợ săn mà."
+        ]
+      },
+      {
+        "title": "Chiều về",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p19.jpg",
+        "artAlt": "Cô bé quàng khăn đỏ đi trên đường mòn về nhà trong ánh hoàng hôn cam, ôm giỏ rỗng, mẹ đứng vẫy tay ở hiên nhà xa xa, rừng tối dần sau lưng",
+        "caption": "Về tới nhà — kể mẹ nghe hết.",
+        "paragraphs": [
+          "Chiều xuống, bé đi đường thẳng về nhà. Chiếc khăn đỏ như đốm lửa nhỏ trên con đường mòn.",
+          "Về tới hiên, bé ôm mẹ, kể vanh vách chuyện sói. Mẹ nghe mà tim đập, mà ôm con thật chặt."
+        ]
+      },
+      {
+        "title": "Bài học trong khăn đỏ",
+        "art": "assets/art-gemini/co-be-quang-khan-do-p20.jpg",
+        "artAlt": "Tấm khăn choàng đỏ gấp gọn trên ghế gỗ bên cửa sổ, ngoài kia rừng xanh yên ắng có nắng, bó hoa dại còn tươi trong bình bên cạnh",
+        "caption": "Khăn đỏ — và một chuyện đã học.",
+        "paragraphs": [
+          "Từ hôm ấy, Quàng Khăn Đỏ vẫn quý chiếc khăn đỏ. Nhưng đi rừng, bé nhớ kỹ ba điều: đường thẳng, không kể chuyện người lạ, gặp lạ là la to.",
+          "Còn chiếc khăn? Vẫn đỏ tươi như hôm bà mới tặng. Chỉ khác, trong chiếc khăn giờ có cả một chuyện để kể."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    { "kind": "nút truyện", "orig": "Bà tặng khăn đỏ, đặt tên bé", "pt": "Giữ nguyên làm mở đầu — mô tả nhân vật theo quy tắc mở truyện." },
+    { "kind": "nút truyện", "orig": "Mẹ dặn đi đường thẳng, gặp sói qua rừng", "pt": "Giữ nguyên, biến 'đường thẳng' thành điệp khúc của truyện." },
+    { "kind": "cảm xúc", "orig": "Sói nuốt bà, nuốt bé; thợ săn mổ bụng sói", "pt": "Đổi thành sói nhốt bà vào tủ, giả dáng bà, đuổi bé quanh nhà; thợ săn vào là sói chuồn — giữ kịch tính, bỏ rùng rợn." },
+    { "kind": "nút truyện", "orig": "Đối đáp tai to - mắt to - tay to - răng to", "pt": "Giữ nguyên trọn bộ câu đối đáp kinh điển — bé thích nhịp lặp dồn dần." },
+    { "kind": "kết", "orig": "Bé và bà sống vui; bài học", "pt": "Giữ nguyên, thêm cảnh bó hoa dại và bữa bánh chiều cho ấm." }
+  ],
+  "seedSentence": "Chiếc khăn đỏ như đốm lửa nhỏ trên con đường mòn.",
+  "glossary": [
+    { "w": "cối xay gió", "d": "cái cối dùng sức gió để xay bột, có cánh quạt lớn xoay tròn" },
+    { "w": "thợ săn", "d": "người đi rừng săn thú, rành đường rừng và dám đương đầu với sói" },
+    { "w": "nhại giọng", "d": "bắt chước giọng nói của người khác để lừa" },
+    { "w": "đường thẳng", "d": "đi đúng con đường đã dặn, không ngoắt theo lối nào khác" }
+  ]
+}

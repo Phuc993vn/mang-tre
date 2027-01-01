@@ -1,0 +1,282 @@
+{
+  "slug": "trau-cau",
+  "title": "Sự Tích Trầu Cau",
+  "subtitle": "Truyện dân gian Việt Nam · kể lại theo Leoz-Studio",
+  "age": "5–10 tuổi",
+  "minutes": 8,
+  "origin": {
+    "name": "Truyện dân gian Việt Nam — Sự tích trầu cau",
+    "detail": "Truyện cổ về hai anh em sinh đôi và nàng dâu hiền, ba người hóa thân thành hòn đá, cây cau và dây trầu quấn quýt bên nhau. Bản Leoz-Studio kể phần hóa thân nhẹ như một giấc ngủ yên, giữ trọn các nút: tình anh em, hòn đá đôi, cau đỏ, trầu quấn, miếng trầu đầu chuyện.",
+    "license": "Public domain (dân gian)"
+  },
+  "cover": "assets/art-gemini/trau-cau-cover.jpg",
+  "coverAlt": "Cây cau cao thẳng với buồng quả đỏ chín cạnh gốc đa đầu làng, dây trầu lá xanh hình trái tim quấn quanh thân cau ôm ấp, nắng chiều vàng ấm, khói làng mờ phía xa",
+  "original": {
+    "label": "Bản dân gian (kể lại trung thành)",
+    "paragraphs": [
+      "Hai anh em sinh đôi họ Sao Sở thương nhau vô cùng. Anh lấy vợ, ba người sống với nhau rất hoà thuận.",
+      "Một hôm anh đi cày, em ở nhà đan sọt. Người vợ nấu cơm mang ra đồng cho chồng, vì hai anh em giống nhau như hai giọt nước nên nhìn nhầm, offered cơm cho em trước. Em từ chối đợi anh về. Anh biết chuyện, thương vợ nhưng lại ngại cho em.",
+      "Em thấy mình vô tình làm anh ngại, bỏ đi. Anh đi tìm, đến bờ suối thấy em đã hóa đá, ngồi ôm hòn đá mà hóa đá luôn. Vợ tìm đến, khóc rất lâu rồi hóa thành cây-dây quấn quanh hai hòn đá.",
+      "Vua Hùng đi qua, sai người dựng nhà che. Từ dưới mộ mọc lên cây cao, thân cây xanh, lá to như lá trầu không — đó là cây cau; nàng dâu hóa dây trầu quấn quanh. Vua hái quả cau, lá trầu không ăn cùng vôi, thấy vị ngọt đậm, đỏ như má hồng. Từ đó dân gian dùng trầu cau trong cưới hỏi, làm đầu câu chuyện.",
+      "Bản Leoz kể phần hóa thân như một giấc ngủ yên bên suối, không dùng chữ mất; các nút còn lại giữ nguyên."
+    ]
+  },
+  "leozstudio": {
+    "label": "Bản Leoz-Studio",
+    "styleNote": "Kể theo văn phong Leoz-Studio — câu ngắn, điệp khúc biến tấu, giàu hình ảnh, không rùng rợm. Xem docs/VAN-PHONG-LEOZ-STUDIO.md (11 quy tắc).",
+    "refrain": "Quấn quanh",
+    "sections": [
+      {
+        "title": "Đầu làng có một cảnh",
+        "art": "assets/art-gemini/trau-cau-p01.jpg",
+        "artAlt": "Đầu làng quê Việt, gốc đa cổ thụ cạnh một cây cau cao vút trổ buồng quả đỏ, dây trầu xanh lá hình trái tim quấn quanh thân cau, nắng chiều vàng êm",
+        "caption": "Cây cao — dây xanh ôm lấy cây.",
+        "paragraphs": [
+          "Chuyện này bắt đầu từ một cảnh ở đầu làng. Một cây cau cao thẳng, buồng quả đỏ như lửa nhỏ.",
+          "Quanh thân cau có một dây leo xanh, lá hình trái tim, quấn quanh như vòng tay ôm. Cây và dây cứ thế mà đứng bên nhau bao năm, không rời."
+        ]
+      },
+      {
+        "title": "Hai anh em sinh đôi",
+        "art": "assets/art-gemini/trau-cau-p02.jpg",
+        "artAlt": "Hai chàng trai sinh đôi mặc áo nâu giống hệt nhau đứng cạnh nhau cạnh bờ ruộng, cười tươi, tóc vấn khăn, một người vác cày một người vác đòn đan sọt tre",
+        "caption": "Giống nhau như hai giọt nước.",
+        "paragraphs": [
+          "Chuyện xưa kể, nhà kia có hai anh em sinh đôi. Má như nhau, mắt như nhau, tiếng cười cũng như nhau.",
+          "Mẹ gọi tên hoài mà cứ gọi nhã. Bên ngoài ai nhìn cũng phải hỏi: anh hay em đấy? Hai anh em chỉ cười: chúng cháu là một cặp."
+        ]
+      },
+      {
+        "title": "Cô dâu hiền",
+        "art": "assets/art-gemini/trau-cau-p03.jpg",
+        "artAlt": "Cô dâu trẻ khăn rằn áo nâu cười hiền đứng trước hiên nhà tranh tre, tay bưng rổ rau, sau vườn có giàn bầu và gà con",
+        "caption": "Về một người — nhà thêm ấm.",
+        "paragraphs": [
+          "Anh trai cưới vợ. Cô dâu quê nhà hiền lành, tay khéo, miệng cười.",
+          "Từ hôm có nàng, bữa cơm thêm món, nhà thêm tiếng cười. Em trai gọi một tiếng chị dâu mà thấy ấm cả ngực."
+        ]
+      },
+      {
+        "title": "Buổi sáng chia việc",
+        "art": "assets/art-gemini/trau-cau-p04.jpg",
+        "artAlt": "Sáng sớm, người anh vác cày ra đồng sau màn sương, người em ngồi dưới hiên đan sọt tre, chị dâu nhóm bếp khói bếp bay qua rặng tre",
+        "caption": "Anh cày — em đan — chị nấu.",
+        "paragraphs": [
+          "Sáng nào cũng vậy, nhà chia việc ba ngả. Anh vác cày ra đồng. Em ở hiên sau đan sọt. Chị dâu nhóm bếp, cơm canh thơm lừng.",
+          "Ngoài đồng cày một mình nên anh hay về trễ. Trong hiên đan một mình nên em hay ngóng ra cửa."
+        ]
+      },
+      {
+        "title": "Nồi cơm trưa",
+        "art": "assets/art-gemini/trau-cau-p05.jpg",
+        "artAlt": "Chị dâu đội nắp cơm bọc lá chuối, bưng canh nóng bước trên bờ ruộng men theo luống ngô, nắng trưa vàng, mồ hôi lấm trán",
+        "caption": "Canh nóng — cơm mới, mang ra đồng.",
+        "paragraphs": [
+          "Trưa ấy chị dâu nấu nồi cơm mới, nấu thêm bát canh nóng. Chị gói ghém ra đồng cho chồng.",
+          "Nắng trưa chang chang, bờ ruộng dài. Chị đi nhanh, sợ cơm nguội, sợ canh lạnh."
+        ]
+      },
+      {
+        "title": "Người ngồi bên hiên",
+        "art": "assets/art-gemini/trau-cau-p06.jpg",
+        "artAlt": "Trên bờ ruộng, chàng trai đan sọt ngồi dưới bóng cây đa nhỏ, chị dâu bưng cơm đưa tới cười tươi, hai người tương tự nhau như hệt",
+        "caption": "Mang nhầm — em đấy ư?",
+        "paragraphs": [
+          "Tới nơi, chị thấy bóng người ngồi bên hiên? Không — bên gốc đa nhỏ gần ruộng. Chị mừng quá, gọi: cơm đây, ăn đi cho nóng.",
+          "Người ấy ngẩng lên. Hoá ra là em trai, mang sọt ra đây đan cho gần ruộng, tiện đón anh."
+        ]
+      },
+      {
+        "title": "Chờ anh về ăn cùng",
+        "art": "assets/art-gemini/trau-cau-p07.jpg",
+        "artAlt": "Em trai xua tay cười hiền từ chối bát cơm, chỉ về phía cánh đồng, chị dâu bưng bát cơm đứng cười bối rối dễ thương",
+        "caption": "Phần anh — em đợi đã.",
+        "paragraphs": [
+          "Em xua tay: chị để phần anh đi. Anh cày trưa nắng vất vả, em ăn trước không được.",
+          "Chị dâu cười: cũng là nhà mình cả, ăn đi em. Nhưng em lắc đầu chắc nịch, cứ đợi. Bát cơm nguội dần trong khi hai anh em cứ nhường."
+        ]
+      },
+      {
+        "title": "Anh về nghe kể",
+        "art": "assets/art-gemini/trau-cau-p08.jpg",
+        "artAlt": "Tối nhà tranh dưới đèn dầu, người anh ngồi nghe chị dâu kể chuyện bát cơm, vừa cười vừa vuốt tóc vợ, ánh mắt dịu",
+        "caption": "Thương vợ — lại thương em.",
+        "paragraphs": [
+          "Tối về, chị dâu kể chuyện bát cơm cho chồng nghe. Anh nghe mà cười, mà mũi cay cay.",
+          "Thương vợ đảm đang, thương em biết nhường phần anh. Anh định nói câu gì đó với em, mà thấy em đã nằm im ở gác, không nỡ gọi."
+        ]
+      },
+      {
+        "title": "Đêm của em",
+        "art": "assets/art-gemini/trau-cau-p09.jpg",
+        "artAlt": "Đêm trăng, em trai ngồi dậy gác sọt đan dở, nhìn hai hòn đá sân nhà, thầm nghĩ, ánh trăng trong qua khung cửa",
+        "caption": "Thương anh — nên định đi đâu?",
+        "paragraphs": [
+          "Phía gác, em chưa ngủ. Em nghĩ: chị càng tốt, anh càng thương em — thế mà em lại hay vô tình làm anh phải ngại.",
+          "Vậy nên đêm nay, em quyết một chuyện: tạm đi xa một mình, cho anh chị được trọn vẹn mái nhà. Không phải giận đâu. Là thương."
+        ]
+      },
+      {
+        "title": "Sáng vắng người",
+        "art": "assets/art-gemini/trau-cau-p10.jpg",
+        "artAlt": "Sáng sớm, chiếc sọt đan dở bỏ lại hiên nhà, anh trai hốt hoảng chạy ra cổng ngó các ngả đường, chị dâu đứng sau lo lắng",
+        "caption": "Sọt còn — người đi mất.",
+        "paragraphs": [
+          "Sáng ra, hiên nhà chỉ còn chiếc sọt đan dở. Em đã đi từ lúc trời còn tối om.",
+          "Anh chạy ra cổng, ngó hết ngả này tới ngả khác. Chị dâu đứng sau, bưng nồi cơm mới mà không ai dám gọi ăn."
+        ]
+      },
+      {
+        "title": "Dấu chân qua suối",
+        "art": "assets/art-gemini/trau-cau-p11.jpg",
+        "artAlt": "Anh trai vắt vải quần theo dấu chân trên bờ suối đá, nước trong chảy rì rào, dân làng chỉ tay về hướng khe núi xanh",
+        "caption": "Hỏi ai — cũng chỉ về suối.",
+        "paragraphs": [
+          "Anh hỏi người đốn củi, người chăn trâu. Ai cũng nói: có cậu trai mày mỉm cười, đi về phía con suối kia.",
+          "Anh vắt vải chạy theo. Dấu chân in trên bùn, mỗi bước một xa nhà."
+        ]
+      },
+      {
+        "title": "Hòn đá bên suối",
+        "art": "assets/art-gemini/trau-cau-p12.jpg",
+        "artAlt": "Bên bờ suối xanh, một hòn đá nâu tròn thân hình như người ngồi quay mặt về quê, tay như ôm gối, rêu mỏng phủ, hoa rừng rơi quanh",
+        "caption": "Em ngồi im — như một giấc ngủ.",
+        "paragraphs": [
+          "Tới bờ suối, anh khựng lại. Trên tảng đá lớn có một hình người ngồi, quay mặt về phía làng.",
+          "Nhìn kỹ — đó là em — ngồi im như ngủ, mồm còn hơi cười. Em đã hóa thành hòn đá ấm, để tay ôm gối, đợi ngày nào đó nghe gọi."
+        ]
+      },
+      {
+        "title": "Người ngồi lại",
+        "art": "assets/art-gemini/trau-cau-p13.jpg",
+        "artAlt": "Anh trai ngồi xuống ôm hòn đá hình em, dựa đầu vào, mắt nhắm, suối chảy dịu, lá rừng bay nhẹ quanh hai hình người đá",
+        "caption": "Anh ngồi lại — cạnh em.",
+        "paragraphs": [
+          "Anh không khóc ồn ào. Anh chỉ ngồi xuống, vòng tay ôm hòn đá, tựa đầu vào đó như hồi nhỏ ngủ chung gối.",
+          "Ngồi lâu, lâu lắm. Rồi anh cũng nằm im, thành hòn đá thứ hai, cạnh hòn đá của em. Hai hòn đá đầu nguồn, ngồi kề nhau."
+        ]
+      },
+      {
+        "title": "Nàng tìm tới",
+        "art": "assets/art-gemini/trau-cau-p14.jpg",
+        "artAlt": "Chị dâu khăn gói theo dấu chân tới bờ suối, thấy hai hòn đá kề nhau, quỳ xuống khóc, tóc xõa, chiều tà rực đỏ bên dòng nước",
+        "caption": "Tìm anh — tìm em — chỉ còn đá.",
+        "paragraphs": [
+          "Chị dâu khăn gói tìm theo. Tới bờ suối, chị thấy hai hòn đá kề nhau, ngồi như hai anh em đang đựa nhau kể chuyện.",
+          "Chị ngồi giữa, khóc rất lâu. Nước suối chảy chậm lại như cũng muốn nghe."
+        ]
+      },
+      {
+        "title": "Nhà che ba người",
+        "art": "assets/art-gemini/trau-cau-p15.jpg",
+        "artAlt": "Vua Hùng áo vàng theo đoàn tùy tùng đến bên bờ suối, chỉ tay sai dân dựng nhà tranh nhỏ che hai hòn đá và mô đất, dân làng chắp tay",
+        "caption": "Vua đi qua — trông thấy.",
+        "paragraphs": [
+          "Chuyện tới tai vua Hùng. Vua đi qua, đứng rất lâu nhìn hai hòn đá và mô đất bên cạnh.",
+          "Vua hạ lệnh: dựng một ngôi nhà nhỏ, che nắng che mưa cho ba người. Dân làng góp tre, góp lá, dựng trong một buổi."
+        ]
+      },
+      {
+        "title": "Mầm non kỳ lạ",
+        "art": "assets/art-gemini/trau-cau-p16.jpg",
+        "artAlt": "Từ mô đất trong nhà tranh mọc lên cây non cao vút thân xanh thẳng, lá xoè to như bàn tay, quấn quanh là dây leo lá xanh hình trái tim, sương đọng lấp lánh",
+        "caption": "Từ đất — cây cao vút.",
+        "paragraphs": [
+          "Mùa sau, từ mô đất giữa nhà, một mầm non vươn lên. Cây mọc nhanh như muốn với tay trời, thân xanh thẳng.",
+          "Quanh thân, một dây leo nhỏ quấn quýt theo, lá xanh hình trái tim. Cây và dây lại đứng cạnh nhau — như ba người năm xưa."
+        ]
+      },
+      {
+        "title": "Buồng quả đỏ",
+        "art": "assets/art-gemini/trau-cau-p17.jpg",
+        "artAlt": "Cây cau trổ buồng quả vàng đỏ chín trĩu, trái tròn đều như thạch, sunlight xuyên qua làm quả trong như ngọc, dân làng ngước nhìn kinh ngạc",
+        "caption": "Quả chín — đỏ như thạch ngọt.",
+        "paragraphs": [
+          "Cây trổ buồng quả. Quả chín vàng đỏ, tròn đều, trong như thạch.",
+          "Người làng bảo nhau: cây lạ quá. Có ông lão gõ nhẹ một quả, nghe mùi thơm dịu như gạo mới."
+        ]
+      },
+      {
+        "title": "Lá xanh dưới gốc",
+        "art": "assets/art-gemini/trau-cau-p18.jpg",
+        "artAlt": "Dưới gốc cau, dây trầu xanh mướt trải lá hình trái tim chạm đất, xen kẽ vôi trắng trong vỏ sò nhỏ, gió làm lá khẽ động",
+        "caption": "Dây trầu — lá hình trái tim.",
+        "paragraphs": [
+          "Dưới gốc cây, dây leo càng mọc càng xanh. Lá dày, bóng, hình trái tim, vị đậm the ngọt.",
+          "Người ta gọi dây ấy là trầu. Trầu quấn quanh cau như năm xưa nàng quấn quanh hai anh em, không nỡ rời."
+        ]
+      },
+      {
+        "title": "Miếng đầu tiên",
+        "art": "assets/art-gemini/trau-cau-p19.jpg",
+        "artAlt": "Vua Hùng ngồi trên chiếu, tay cầm miếng trầu vôi đỏ như son miếng cau vàng, nhai thử, các quan nhìn, khói trầm nghi ngút",
+        "caption": "Cau với trầu — đỏ như son.",
+        "paragraphs": [
+          "Vua Hùng sai hái quả cau, bẻ lá trầu, chấm vôi trắng, thử ăn miếng đầu tiên.",
+          "Miếng trầu đỏ dần lên như son, ngọt chát dịu. Vua gật: đỏ như tấm lòng, quấn quýt như tình anh em. Vua đặt tên cây là cau, dây là trầu."
+        ]
+      },
+      {
+        "title": "Miếng trầu đầu câu chuyện",
+        "art": "assets/art-gemini/trau-cau-p20.jpg",
+        "artAlt": "Đám cưới quê, cô dâu chú rể mời khách già miếng trầu cau trên mâm gỗ đỏ, hoa pháo giấy, trẻ con ngó trộm cười, làng sau rặng tre xanh",
+        "caption": "Mở chuyện — bằng một miếng trầu.",
+        "paragraphs": [
+          "Từ đó, nhà có khách là bày trầu cau. Cưới hỏi, việc làng, mở đầu câu chuyện bao giờ cũng bằng một miếng trầu.",
+          "Bà móm miếng trầu, bỏ vào miệng nhai chậm rãi, rồi bắt đầu: chuyện xưa kể rằng... Đầu làng, cây cau và dây trầu vẫn đứng đó, quấn quanh nhau, xanh mãi."
+        ]
+      }
+    ]
+  },
+  "compareNotes": [
+    {
+      "kind": "nút truyện",
+      "orig": "Hai anh em sinh đôi giống nhau như hệt",
+      "pt": "Giữ nguyên, thêm mẹ gọi nhã cho vui và để bé hiểu vì sao nhìn nhã được."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Vợ mang cơm ra đồng nhầm cho em",
+      "pt": "Giữ nguyên — thêm chi tiết em mang sọt ra gần ruộng để việc nhã hợp lý (quy tắc 11)."
+    },
+    {
+      "kind": "hoàn cảnh",
+      "orig": "Em bỏ đi vì cảm thấy làm anh ngại",
+      "pt": "Nói rõ trong lời của em: thương anh chị nên đi, không phải giận dỗi."
+    },
+    {
+      "kind": "cảm xúc",
+      "orig": "Ba người hóa đá, bi thiết",
+      "pt": "Kể như một giấc ngủ yên bên suối, hòn đá ấm, tay ôm gối; chị hóa dây quấn quanh chứ không tả đau đớn."
+    },
+    {
+      "kind": "nút truyện",
+      "orig": "Vua Hùng dựng nhà, mọc cây cau và dây trầu",
+      "pt": "Giữ nguyên chuỗi nút: nhà che - mầm non - buồng quả đỏ - lá trầu."
+    },
+    {
+      "kind": "điệp khúc",
+      "orig": "Không có",
+      "pt": "Thêm điệp khúc 'quấn quanh' chạy suốt: dây quấn cây, nàng quấn hai anh em, trầu quấn cau."
+    }
+  ],
+  "seedSentence": "Cây và dây cứ thế mà đứng bên nhau bao năm, không rời.",
+  "glossary": [
+    {
+      "w": "sinh đôi",
+      "d": "hai anh em cháu ra đời cùng một lượt, giống nhau như hệt"
+    },
+    {
+      "w": "trầu không",
+      "d": "cây dây leo lá thơm, dân gian ăn cùng cau và vôi"
+    },
+    {
+      "w": "vôi trầu",
+      "d": "vôi trắng quệt lên lá trầu, ăn cùng cau làm đỏ môi"
+    },
+    {
+      "w": "buồng cau",
+      "d": "chùm quả cau chín họp lại, treo lủng lẳng dưới tán lá"
+    }
+  ]
+}

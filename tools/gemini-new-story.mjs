@@ -30,6 +30,12 @@ const STORIES = {
   'ong-lao-danh-ca': 'ong-lao-danh-ca.json',
   'co-be-ban-diem': 'co-be-ban-diem.json',
   'thanh-giong': 'thanh-giong.json',
+  'son-tinh-thuy-tinh': 'son-tinh-thuy-tinh.json',
+  'ho-guom': 'ho-guom.json',
+  'trau-cau': 'trau-cau.json',
+  'co-be-quang-khan-do': 'co-be-quang-khan-do.json',
+  'nang-tien-ca': 'nang-tien-ca.json',
+
 };
 
 const SHEETS_VN = {
@@ -122,6 +128,36 @@ const SHEETS_VN = {
 (3) NGUA SAT - ngua den bang sat, long bon, mui phun khoi hong.
 (4) BA ME - phu nu nong dan ao nau, van hien.
 (5) SU GIA - nguoi dua co vua, ao the`,
+  'son-tinh-thuy-tinh': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) SON TINH - chang trai vai rong ao xanh la dai nau, toc van khan hien, tay cam cuoc go.
+(2) THUY TINH - chang trai mat sang nhu vay ca, toc uot moui, ao xanh bien dai song bac.
+(3) MI NUONG - cong chua toc dai khan hoa, ao dai hong nhat, ma hong, hien.
+(4) VUA HUNG - vua gia rau dai ao vang, ngoi tren ghe go cham.
+(5) DAN LANG - nguoi nong dan ao nau, tre con dau tron, vui ve.`,
+  'ho-guom': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) LE LOI NONG DAN - chang trai ram nang, toc van khan, ao nau vai chai, tay cam cay.
+(2) LE LOI VUA - ao vang non vuong, rau dai, di ung trang nhiet.
+(3) LE THAN - nguu ong rau bac, ao toi, dung tren thung.
+(4) RUA VANG - rua khong lo lung bac phoi, dau ngang cao, mat tram.
+(5) NGHIA QUAN - linh ao nau cam giao tre, non la.`,
+  'trau-cau': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) ANH SONG SINH - chang trai ao nau, mat hien, dang khoe.
+(2) EM SONG SINH - giong anh het chi khac vai treo don sot tre.
+(3) CHI DAU - co gai khan ran ao nau nhat, hien lanh, tay kheo.
+(4) VUA HUNG - vua gia ao vang, rau dai.
+(5) CANH CAU TRAU - cay cau cao than xanh buong qua do; day trau la xanh hinh trai tim quan quanh.`,
+  'co-be-quang-khan-do': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) QUANG KHAN DO - co be toc nau mat tron, vay yem vai, khan choang do tuoi.
+(2) BA NOI - ba gia toc bac kin, ao dai tu nhat, mat hien.
+(3) SONG - song xam long day, mat vang, gia hien dang le su.
+(4) THO SAN - ong rau quai non, ao nau, suc dai vai.
+(5) ME - nguoi me trum khan dau, vay bui, mat me thuong.`,
+  'nang-tien-ca': `Bang nhan vat tren nen kem #FBF3E4, cung ti le:
+(1) TIEN CA UT - co toc vang muot dai, duoi ca xanh ngoc vay long sang.
+(2) HOANG TU - chang trai toc den mat sang, le phuc vang nhat.
+(3) PHU THUY BIEN - ba gia toc roi, mat tron do, ao den bong roi.
+(4) CAC CHI TIEN CA - nam co toc vang, duoi ca mau khac nhau.
+(5) CO GAI DEN - co gai ao trang tu chua, dau toc gon.`,
 };
 
 const STYLE_VN = `Tranh minh họa sách thiếu nhi, màu gouache phẳng mềm có vân giấy nhẹ. Bảng màu ấm cố định: nền kem #FBF3E4, nâu mực ấm #3E3128, đất nung #E07856, xanh râu #7FA07C, vàng mật #F2B950, xanh trời nhạt #7FB5C9, hồng trái mơ #C96B84. Nét tròn trịa thân thiện, mắt chấm tròn, má hồng, không bóng đổ gắt, ánh sáng dịu từ trái trên. TUYỆT ĐỐI không có chữ, số, logo hay watermark trong tranh. Khung ngang tỉ lệ 4:3.`;
