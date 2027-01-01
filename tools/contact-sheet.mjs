@@ -10,9 +10,9 @@ const ROOT = join(fileURLToPath(new URL('..', import.meta.url)));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const BOOKS = [
-  { slug: 'tam-cam', data: 'tam-cam.json' },
-  { slug: 'cay-khare', data: 'cay-khare.json' },
-  { slug: 'so-dua', data: 'so-dua.json' },
+  { slug: 'ong-lao-danh-ca', data: 'ong-lao-danh-ca.json' },
+  { slug: 'co-be-ban-diem', data: 'co-be-ban-diem.json' },
+  { slug: 'thanh-giong', data: 'thanh-giong.json' },
 ];
 
 async function cdpJson(path, method = 'GET') { const r = await fetch(CDP + path, { method }); if (!r.ok) throw new Error(`CDP ${path} -> ${r.status}`); return r.json(); }

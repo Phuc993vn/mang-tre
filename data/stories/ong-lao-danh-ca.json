@@ -132,7 +132,7 @@
         "caption": "Gọi lần nào, biển sầm lần đó.",
         "paragraphs": [
           "Lạ thay: mỗi lần ông ra gọi, biển lại đổi sắc một chút.",
-          "Từ xanh lơ, sang xanh sậm, sang xám mờ → sóng dậy trắng đầu. Như biển cũng đang buồn."
+          "Từ xanh lơ, sang xanh sậm, sang xám mờ, rồi sóng dậy trắng đầu. Như biển cũng đang buồn."
         ]
       },
       {
@@ -229,17 +229,62 @@
     ]
   },
   "compareNotes": [
-    { "beat": "Mở đầu", "kind": "giữ", "orig": "Vợ chồng ông lão sống trong thùng gỗ bên biển", "pt": "Giữ nguyên, thêm chi tiết đèn dầu tiếng cười", "note": "Khung cảnh nghèo mà ấm làm nền so sánh cuối." },
-    { "beat": "Thả cá", "kind": "giữ", "orig": "Ông thả cá không đòi ơn", "pt": "Giữ + câu “ai giúp người ta thì người ta vui”", "note": "Nhân cách ông lão — điểm tựa cả truyện." },
-    { "beat": "Chuỗi đòi hỏi", "kind": "giữ", "orig": "Máng lợn → nhà gỗ → nhà ngói → quý bà → nữ hoàng → biển", "pt": "Rút còn: máng lợn → nhà → quý bà → nữ hoàng → cả biển", "note": "Gọn hơn cho bé mà vẫn đủ cầu thang lòng tham." },
-    { "beat": "Biển đổi sắc", "kind": "giữ", "orig": "Biển mỗi lần sôi sục hơn", "pt": "Xanh lơ → xám → sóng trắng → đen", "note": "Dấu hiệu tâm trạng biển, giữ đúng Pushkin." },
-    { "beat": "Kết", "kind": "giữ", "orig": "Cá lặn mất, bà ngồi lại trước thùng gỗ", "pt": "Giữ + thêm tối nồi cháo, tiếng cười, sáng sau ra khơi", "note": "Không mắng mỏ — hình ảnh tự nói điều đủ." },
-    { "beat": "Điệp khúc", "kind": "thêm", "orig": "Không có", "pt": "Biển lặng → biển lặng cho người biết đủ", "note": "Chuỗi 3 lần chuẩn Leoz." }
+    {
+      "beat": "Mở đầu",
+      "kind": "giữ",
+      "orig": "Vợ chồng ông lão sống trong thùng gỗ bên biển",
+      "pt": "Giữ nguyên, thêm chi tiết đèn dầu tiếng cười",
+      "note": "Khung cảnh nghèo mà ấm làm nền so sánh cuối."
+    },
+    {
+      "beat": "Thả cá",
+      "kind": "giữ",
+      "orig": "Ông thả cá không đòi ơn",
+      "pt": "Giữ + câu “ai giúp người ta thì người ta vui”",
+      "note": "Nhân cách ông lão — điểm tựa cả truyện."
+    },
+    {
+      "beat": "Chuỗi đòi hỏi",
+      "kind": "giữ",
+      "orig": "Máng lợn → nhà gỗ → nhà ngói → quý bà → nữ hoàng → biển",
+      "pt": "Rút còn: máng lợn → nhà → quý bà → nữ hoàng → cả biển",
+      "note": "Gọn hơn cho bé mà vẫn đủ cầu thang lòng tham."
+    },
+    {
+      "beat": "Biển đổi sắc",
+      "kind": "giữ",
+      "orig": "Biển mỗi lần sôi sục hơn",
+      "pt": "Xanh lơ → xám → sóng trắng → đen",
+      "note": "Dấu hiệu tâm trạng biển, giữ đúng Pushkin."
+    },
+    {
+      "beat": "Kết",
+      "kind": "giữ",
+      "orig": "Cá lặn mất, bà ngồi lại trước thùng gỗ",
+      "pt": "Giữ + thêm tối nồi cháo, tiếng cười, sáng sau ra khơi",
+      "note": "Không mắng mỏ — hình ảnh tự nói điều đủ."
+    },
+    {
+      "beat": "Điệp khúc",
+      "kind": "thêm",
+      "orig": "Không có",
+      "pt": "Biển lặng → biển lặng cho người biết đủ",
+      "note": "Chuỗi 3 lần chuẩn Leoz."
+    }
   ],
   "seedSentence": "Biển lặng cho người biết đủ.",
   "glossary": [
-    { "term": "máng lợn", "note": "khe gỗ hứng nước mưa trên mái nhà" },
-    { "term": "quý bà", "note": "phụ nhân giàu có, có người hầu hạ" },
-    { "term": "thùng gỗ", "note": "thùng lớn cũ, người nghèo xưa ở được" }
+    {
+      "term": "máng lợn",
+      "note": "khe gỗ hứng nước mưa trên mái nhà"
+    },
+    {
+      "term": "quý bà",
+      "note": "phụ nhân giàu có, có người hầu hạ"
+    },
+    {
+      "term": "thùng gỗ",
+      "note": "thùng lớn cũ, người nghèo xưa ở được"
+    }
   ]
 }

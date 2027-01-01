@@ -250,17 +250,19 @@ async function downloadDirect(tab, src, file) {
 }
 
 // tải bằng nút chính thức: cuộn ảnh cuối vào giữa → click mở chế độ ảnh → menu ⋮ → Tải xuống
-async function downloadViaMenu(tab, destFile) {
+async function downloadViaMenu(tab, destFile, src) {
   await tab.send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: DLDIR }).catch(() => {});
   for (const f of await readdir(DLDIR).catch(() => [])) await rm(join(DLDIR, f), { force: true }).catch(() => {});
   const pt = await tab.eval(`new Promise((res) => {
+    const base = (u) => u.replace(/=[^=#]*$/, '');
     const imgs = [...document.querySelectorAll('img')].filter(i => i.src.includes('lh3.google.com/gg'));
-    const img = imgs[imgs.length - 1];
-    if (!img) return res('');
+    let img = null;
+    if (src) img = imgs.find(i => base(i.src) === base(${JSON.stringify(src || '')}));
+    if (!img) return res('NOMATCH');
     img.scrollIntoView({ block: 'center' });
     setTimeout(() => { const r = img.getBoundingClientRect(); res(Math.round(r.x + r.width / 2) + ',' + Math.round(r.y + r.height / 2)); }, 700);
   })`);
-  if (!pt) return 0;
+  if (!pt || pt === 'NOMATCH') return 0;
   const [x, y] = pt.split(',').map(Number);
   await tab.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y, button: 'none', pointerType: 'mouse' });
   await sleep(500);
@@ -288,7 +290,7 @@ async function downloadViaMenu(tab, destFile) {
 async function download(tab, src, destFile) {
   const direct = await downloadDirect(tab, src, destFile);
   if (direct) return direct;
-  return downloadViaMenu(tab, destFile);
+  return downloadViaMenu(tab, destFile, src);
 }
 
 function firstSentences(paragraphs, maxChars = 220) {

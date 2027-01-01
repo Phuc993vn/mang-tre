@@ -28,7 +28,7 @@
     "sections": [
       {
         "title": "Vết chân trên luống cày",
-        "art": "assets/art-gemini/thanh-giong-p01.png",
+        "art": "assets/art-gemini/thanh-giong-p01.jpg",
         "artAlt": "Luống cày ướt bên bờ ruộng in một vết chân lạ to hơn chân người thường, cỏ mọc quanh, sương sớm",
         "caption": "Vết chân to hơn chân người — ai để lại?",
         "paragraphs": [
@@ -38,7 +38,7 @@
       },
       {
         "title": "Bà mẹ hiền",
-        "art": "assets/art-gemini/thanh-giong-p02.png",
+        "art": "assets/art-gemini/thanh-giong-p02.jpg",
         "artAlt": "Người phụ nữ nông dân khỏe mạnh gánh gạo đi qua bờ ruộng, thấy vết chân lạ, ghé xuống ngắm, chân đặt hờ bên cạnh",
         "caption": "Bà mẹ gánh gạo ghé nhìn.",
         "paragraphs": [
@@ -48,7 +48,7 @@
       },
       {
         "title": "Cậu bé nằm im",
-        "art": "assets/art-gemini/thanh-giong-p03.png",
+        "art": "assets/art-gemini/thanh-giong-p03.jpg",
         "artAlt": "Trong nhà tranh, cậu bé ba tuổi đẹp đẻ nằm im trên giường tre, mắt mở to nhìn trần nhà, bên ngoài trẻ làng chạy cười đùa",
         "paragraphs": [
           "Từ hôm ấy, bà mẹ có thai. Chín mười tháng, sinh ra cậu bé kháu khỉnh, đặt tên Gióng.",
@@ -58,7 +58,7 @@
       },
       {
         "title": "Làng xóm bàn tán",
-        "art": "assets/art-gemini/thanh-giong-p04.png",
+        "art": "assets/art-gemini/thanh-giong-p04.jpg",
         "artAlt": "Bà con hàng xóm ngồi trước nhà tranh nhìn vào cậu bé nằm im, kẻ thì thương kẻ thì lắc đầu, khói bếp chiều",
         "caption": "Thương thì thương — mà lạ thì thật lạ.",
         "paragraphs": [
@@ -68,7 +68,7 @@
       },
       {
         "title": "Tin dữ từ phương Bắc",
-        "art": "assets/art-gemini/thanh-giong-p05.png",
+        "art": "assets/art-gemini/thanh-giong-p05.jpg",
         "artAlt": "Trời phương Bắc tối sầm như mực đổ, mây bão cuồn cuộn kéo về phía làng, cờ hiệu rung, dân làng ngước nhìn lo sợ",
         "caption": "Gió bão phương Bắc kéo về.",
         "paragraphs": [
@@ -78,7 +78,7 @@
       },
       {
         "title": "Sứ giả đi tìm người tài",
-        "art": "assets/art-gemini/thanh-giong-p06.png",
+        "art": "assets/art-gemini/thanh-giong-p06.jpg",
         "artAlt": "Người sứ giả cưỡi ngựa mang cờ vua chạy qua các làng đọc bảng hiệu, dân chúng vây nghe, mặt lo",
         "caption": "“Ai tài — ra giúp nước!”",
         "paragraphs": [
@@ -88,7 +88,7 @@
       },
       {
         "title": "Tiếng nói đầu đời",
-        "art": "assets/art-gemini/thanh-giong-p07.png",
+        "art": "assets/art-gemini/thanh-giong-p07.jpg",
         "artAlt": "Cậu bé ba tuổi bỗng ngồi bật dậy trên giường nói rành rọt, bà mẹ giật mình quay lại, nắng cửa rót vào",
         "caption": "“Mẹ ơi, mời sứ giả vào con nói chuyện.”",
         "paragraphs": [
@@ -99,7 +99,7 @@
       },
       {
         "title": "Yêu cầu lạ",
-        "art": "assets/art-gemini/thanh-giong-p08.png",
+        "art": "assets/art-gemini/thanh-giong-p08.jpg",
         "artAlt": "Sứ giả quỳ bên giường nghe cậu bé yêu cầu, bà mẹ đứng cạnh vỡ lẽ, ngoài ngõ ngựa sứ giả phun khói",
         "caption": "Ngựa sắt, roi sắt, áo giáp sắt.",
         "paragraphs": [
@@ -109,7 +109,7 @@
       },
       {
         "title": "Ăn như bão",
-        "art": "assets/art-gemini/thanh-giong-p09.png",
+        "art": "assets/art-gemini/thanh-giong-p09.jpg",
         "artAlt": "Cậu bé ngồi ăn vù từ bảy nong cơm to xếp chồng cạnh, làng xóm xúm lại nấu thêm, nồi cơm khói nghi ngút, mặt cậu vui",
         "caption": "Bảy nong cơm — ba nong cà!",
         "paragraphs": [
@@ -119,7 +119,7 @@
       },
       {
         "title": "Vươn vai lần một",
-        "art": "assets/art-gemini/thanh-giong-p10.png",
+        "art": "assets/art-gemini/thanh-giong-p10.jpg",
         "artAlt": "Cậu bé đứng dậy vươn vai, thân hình bật cao dần phá qua khung cửa, mái nhà tranh văng trong bụi vàng, dân làng ngước nhìn trầm trồ",
         "caption": "Một cú vươn vai — cao tới mái nhà.",
         "paragraphs": [
@@ -129,7 +129,7 @@
       },
       {
         "title": "Tráng sĩ",
-        "art": "assets/art-gemini/thanh-giong-p11.png",
+        "art": "assets/art-gemini/thanh-giong-p11.jpg",
         "artAlt": "Tráng sĩ Gióng vạm vỡ đứng giữa sân, mặc áo giáp sắt loáng, tay cầm roi sắt, ngựa sắt đen bóng phun khói cạnh bên, nắng vàng rực",
         "caption": "Ba năm nằm — một ngày vươn.",
         "paragraphs": [
@@ -139,7 +139,7 @@
       },
       {
         "title": "Phi ra chân núi",
-        "art": "assets/art-gemini/thanh-giong-p12.png",
+        "art": "assets/art-gemini/thanh-giong-p12.jpg",
         "artAlt": "Gióng cưỡi ngựa sắt phi như chớp qua cánh đồng, móng ngựa lửa đỏ để vệt sáng, cờ lau phía sau bay như cánh",
         "caption": "Móng ngựa tóe lửa trên đồng.",
         "paragraphs": [
@@ -149,7 +149,7 @@
       },
       {
         "title": "Gặp bão",
-        "art": "assets/art-gemini/thanh-giong-p13.png",
+        "art": "assets/art-gemini/thanh-giong-p13.jpg",
         "artAlt": "Chân núi Trâu, đám mây bão đen đặc ùn ùn cuộn, cờ đen rung lên, ngựa sắt Gióng dựng đứng trước đám mây, chưa vung roi",
         "caption": "Bão ùn ùn — ngựa đứng ngay ngắn.",
         "paragraphs": [
@@ -159,7 +159,7 @@
       },
       {
         "title": "Roi sắt vung",
-        "art": "assets/art-gemini/thanh-giong-p14.png",
+        "art": "assets/art-gemini/thanh-giong-p14.jpg",
         "artAlt": "Gióng vung roi sắt toá đốm sáng, ngựa sắt phun lửa vàng dài quét ngang đám mây bão, mây đen rùng rùng tả tía",
         "caption": "Vung một roi — lửa quét ngang trời.",
         "paragraphs": [
@@ -169,7 +169,7 @@
       },
       {
         "title": "Bão tan",
-        "art": "assets/art-gemini/thanh-giong-p15.png",
+        "art": "assets/art-gemini/thanh-giong-p15.jpg",
         "artAlt": "Đám mây bão đen lùi dần về phương Bắc nhỏ lại thành vệt, trời quang xanh trở lại, đồng lúa xanh tươi, dân làng reo từ xa",
         "caption": "Gió bào trở thành gió bò về Bắc!",
         "paragraphs": [
@@ -179,7 +179,7 @@
       },
       {
         "title": "Roi cắm thành rừng tre",
-        "art": "assets/art-gemini/thanh-giong-p16.png",
+        "art": "assets/art-gemini/thanh-giong-p16.jpg",
         "artAlt": "Cây roi sắt gãy rơi cắm xuống đất bãi, chỗ cắm mọc lên cụm tre non xanh rì, lá tre vàng óng như lụa",
         "caption": "Roi sắt gãy — mọc thành tre.",
         "paragraphs": [
@@ -189,7 +189,7 @@
       },
       {
         "title": "Bay về trời",
-        "art": "assets/art-gemini/thanh-giong-p17.png",
+        "art": "assets/art-gemini/thanh-giong-p17.jpg",
         "artAlt": "Gióng cởi giáp sắt đặt trên tảng đá, cưỡi ngựa sắt từ từ bay lên bầu trời xanh, dân làng dưới đất quỳ lạy vẫy theo",
         "caption": "Việc đã xong — về trời.",
         "paragraphs": [
@@ -199,7 +199,7 @@
       },
       {
         "title": "Dấu chân ngựa",
-        "art": "assets/art-gemini/thanh-giong-p18.png",
+        "art": "assets/art-gemini/thanh-giong-p18.jpg",
         "artAlt": "Các hố lớn hình móng ngựa đầy nước trong thành hồ loáng nước mây trời, tre đen mọc quanh bờ, trẻ chăn trâu chơi bờ hồ",
         "caption": "Nơi ngựa hụp chân — thành hồ.",
         "paragraphs": [
@@ -209,7 +209,7 @@
       },
       {
         "title": "Đền Phù Đổng",
-        "art": "assets/art-gemini/thanh-giong-p19.png",
+        "art": "assets/art-gemini/thanh-giong-p19.jpg",
         "artAlt": "Ngôi đền gỗ cổ kính mái cong giữa rặng tre vàng, khói hương, dân làng đội lễ tiến vào trong ngày hội, cờ lau rợp trời",
         "caption": "Làng lập đền — nhớ ơn người vươn vai.",
         "paragraphs": [
@@ -219,7 +219,7 @@
       },
       {
         "title": "Măng tre năm sau",
-        "art": "assets/art-gemini/thanh-giong-p20.png",
+        "art": "assets/art-gemini/thanh-giong-p20.jpg",
         "artAlt": "Sáng xuân rừng tre Đống Đa măng non vươn mạnh mẽ, vỏ măng vàng óng như giáp sắt, trẻ em chạy chơi dưới tre, nắng mới",
         "caption": "Vươn vai — như măng tre vươn mình.",
         "paragraphs": [
