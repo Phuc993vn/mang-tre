@@ -27,7 +27,7 @@
     "sections": [
       {
         "title": "Chiếc giày lạc giữa tuyết",
-        "art": "assets/art-gemini/co-be-ban-diem-p01.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p01.jpg",
         "artAlt": "Tuyết đêm giao thừa rơi nhẹ, một chiếc giày gỗ bé xíu nằm nghiêng giữa vết chân nhỏ trên tuyết, đèn lồng cửa sổ xa ấm áp",
         "caption": "Chiếc giày nhỏ, ai đánh rơi đây?",
         "paragraphs": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Cô bé bán diêm",
-        "art": "assets/art-gemini/co-be-ban-diem-p02.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p02.jpg",
         "artAlt": "Cô bé tóc vàng mắt xanh quàng khăn cũ sờn, ôm bó diêm lớn đi chân đất giữa phố tuyết, hơi thở thành khói trắng, nhà cửa sáng đèn sau cửa sổ",
         "caption": "Tóc vàng, mắt xanh, đi chân đất giữa tuyết.",
         "paragraphs": [
@@ -47,7 +47,7 @@
       },
       {
         "title": "Tiếng cửa sổ vui",
-        "art": "assets/art-gemini/co-be-ban-diem-p03.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p03.jpg",
         "artAlt": "Qua cửa sổ kính mờ hơi ấm, bàn ăn giao thừa với ngỗng quay vàng óng, đèn nến, gia đình ngồi quanh cười nói, bên ngoài tuyết rơi",
         "caption": "Trong nhà ấm, ngoài trời lạnh — chỉ một lớp kính.",
         "paragraphs": [
@@ -57,7 +57,7 @@
       },
       {
         "title": "Không bán được que nào",
-        "art": "assets/art-gemini/co-be-ban-diem-p04.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p04.jpg",
         "artAlt": "Cô bé đưa bó diêm về phía dòng người áo choàng vội vã qua, ai cũng cúi đầu bước nhanh, hơi thở trắng, đèn phố vàng mờ",
         "paragraphs": [
           "“Mua diêm không ạ? Diêm khô, dễ bắt lửa ạ…” Cô bé đưa bó diêm về phía từng người.",
@@ -67,7 +67,7 @@
       },
       {
         "title": "Sợ về nhà",
-        "art": "assets/art-gemini/co-be-ban-diem-p05.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p05.jpg",
         "artAlt": "Cô bé đứng trước cửa nhà gỗ xấu ở cuối phố, nhìn cánh cửa khép, tay nắm chặt bó diêm, tuyết đọng trên vai",
         "caption": "Về… mà bố lại buồn thì sao.",
         "paragraphs": [
@@ -77,7 +77,7 @@
       },
       {
         "title": "Góc tường cuối phố",
-        "art": "assets/art-gemini/co-be-ban-diem-p06.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p06.jpg",
         "artAlt": "Cô bé co người ngồi nép vào góc tường gạch giữa hai ngôi nhà, đầu gối ôm sát, tuyết bắt đầu đọng trên tóc vàng, phố vắng tanh",
         "caption": "Góc tường này che được chút gió.",
         "paragraphs": [
@@ -87,7 +87,7 @@
       },
       {
         "title": "Que diêm đầu tiên",
-        "art": "assets/art-gemini/co-be-ban-diem-p07.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p07.jpg",
         "artAlt": "Bàn tay bé run run quẹt que diêm đầu tiên trên tường, tóe lửa vàng rực sáng cả góc tường, mắt cô bé mở to",
         "caption": "Rật! — một bông lửa vàng.",
         "paragraphs": [
@@ -97,7 +97,7 @@
       },
       {
         "title": "Giấc mơ bếp lò",
-        "art": "assets/art-gemini/co-be-ban-diem-p08.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p08.jpg",
         "artAlt": "Trong ánh lửa diêm, cô bé thấy bếp lò đồng sáng rực than hồng, ấm áp trải qua khung hình, cô đưa chân nhỏ về phía đó",
         "caption": "Bếp lò đồng, than hồng ấm.",
         "paragraphs": [
@@ -107,7 +107,7 @@
       },
       {
         "title": "Que thứ hai",
-        "art": "assets/art-gemini/co-be-ban-diem-p09.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p09.jpg",
         "artAlt": "Que diêm thứ hai cháy lên, ánh sáng hồng hiện mờ màng bàn ăn trắng trải sẵn, đồ ăn nóng khói bốc, ngỗng quay tự nhảy",
         "caption": "Bàn ăn trải trắng, ngỗng quay vàng.",
         "paragraphs": [
@@ -117,7 +117,7 @@
       },
       {
         "title": "Que thứ ba — cây thông",
-        "art": "assets/art-gemini/co-be-ban-diem-p10.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p10.jpg",
         "artAlt": "Ánh diêm thứ ba hiện cây thông Noel đỏ rực đèn nến trái tim, đồ trang trí sáng lấp lánh vươn cao tới trời sao",
         "caption": "Cây thông sáng như trời sao rơi xuống.",
         "paragraphs": [
@@ -127,7 +127,7 @@
       },
       {
         "title": "Sao rơi",
-        "art": "assets/art-gemini/co-be-ban-diem-p11.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p11.jpg",
         "artAlt": "Bầu trời đêm giao thừa một vì sao băng chúm xuống để lại vệt sáng dài, cô bé ngước nhìn từ góc tường",
         "caption": "Sao rơi — có ai vừa đi xa?",
         "paragraphs": [
@@ -137,7 +137,7 @@
       },
       {
         "title": "Que thứ tư — bà",
-        "art": "assets/art-gemini/co-be-ban-diem-p12.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p12.jpg",
         "artAlt": "Ánh diêm thứ tư sáng dịu, bà ngoại tóc bạc trắng áo choàng hiện lên hiền từ mở rộng vòng tay, cô bé nhào tới",
         "caption": "Bà ơi!… Bà quay về với cháu!",
         "paragraphs": [
@@ -147,7 +147,7 @@
       },
       {
         "title": "Cả bó diêm",
-        "art": "assets/art-gemini/co-be-ban-diem-p13.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p13.jpg",
         "artAlt": "Cô bé vội quẹt liên tục cả bó diêm cùng lúc, lửa bùng sáng trắng cả góc tường, bà ngoại vẫn đứng đó trong quầng sáng",
         "caption": "Quẹt cả bó — cho bà đỡ biến mất.",
         "paragraphs": [
@@ -157,7 +157,7 @@
       },
       {
         "title": "Bà cầm tay",
-        "art": "assets/art-gemini/co-be-ban-diem-p14.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p14.jpg",
         "artAlt": "Trong quầng sáng ấm, bà ngoại cầm bàn tay bé nhỏ lên tiếng nói khẽ, chỉ về phía cuối phố, ánh sáng dẫn thành con đường vàng trên tuyết",
         "caption": "“Cháu ơi, giữ chặt tay bà…”",
         "paragraphs": [
@@ -167,7 +167,7 @@
       },
       {
         "title": "Người tìm bé",
-        "art": "assets/art-gemini/co-be-ban-diem-p15.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p15.jpg",
         "artAlt": "Đầu phố, một người phụ nữ tóc bạc quàng khăn dày cầm đèn lồng hớt hải chạy trong tuyết, gọi to, hơi thở trắng dài",
         "caption": "Một ngọn đèn đang hớt hải tìm.",
         "paragraphs": [
@@ -177,7 +177,7 @@
       },
       {
         "title": "Ánh sáng gặp nhau",
-        "art": "assets/art-gemini/co-be-ban-diem-p16.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p16.jpg",
         "artAlt": "Ánh đèn lồng và ánh sáng ấm từ que diêm cuối gặp nhau trên tuyết, bà hàng xóm quỳ xuống ôm cô bé vào lòng, tuyết vẫn rơi nhẹ",
         "caption": "Ánh đèn tìm thấy ánh lửa.",
         "paragraphs": [
@@ -187,7 +187,7 @@
       },
       {
         "title": "Đêm ấm trong chăn",
-        "art": "assets/art-gemini/co-be-ban-diem-p17.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p17.jpg",
         "artAlt": "Trong nhà ấm, cô bé nằm trong chăn dày bên lò sưởi, bà hàng xóm thoa dầu ấm vào bàn chân bé, nồi nước nóng khói nghi ngút",
         "caption": "Chăn ấm, lò hồng, tiếng ru nhẹ.",
         "paragraphs": [
@@ -197,7 +197,7 @@
       },
       {
         "title": "Sáng mùng một",
-        "art": "assets/art-gemini/co-be-ban-diem-p18.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p18.jpg",
         "artAlt": "Sáng Tết nắng trắng tuyết, cô bé tỉnh dậy mở to mắt trong chăn, bà hàng xóm đưa chén sữa nóng, cửa sổ tuyết lấp lánh",
         "caption": "Mùng một Tết — mắt mở, nắng mới.",
         "paragraphs": [
@@ -207,7 +207,7 @@
       },
       {
         "title": "Bó diêm còn lại",
-        "art": "assets/art-gemini/co-be-ban-diem-p19.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p19.jpg",
         "artAlt": "Cô bé và bà hàng xóm cùng thắp những que diêm còn lại thắp nến trên bàn thờ bà ngoại, ánh nến vàng dịu, khói hương mỏng",
         "caption": "Những que còn lại — thắp cho bà.",
         "paragraphs": [
@@ -217,7 +217,7 @@
       },
       {
         "title": "Ngọn lửa nhỏ",
-        "art": "assets/art-gemini/co-be-ban-diem-p20.png",
+        "art": "assets/art-gemini/co-be-ban-diem-p20.jpg",
         "artAlt": "Đêm qua cửa sổ, ngọn nến trên bàn và ngọn đèn phố cùng sáng, tuyết thôi rơi, trời sao lấp lánh, ấm áp",
         "caption": "Tóc tê — mà lòng không sao.",
         "paragraphs": [
@@ -245,7 +245,7 @@
     {
       "beat": "Các giấc mơ diêm",
       "kind": "giữ",
-      "orig": "Bếp lò → bàn ăn → cây thông → bà ngoại",
+      "orig": "Bếp lò - bàn ăn - cây thông - bà ngoại",
       "pt": "Giữ đúng 4 giấc mơ, tách từng trang",
       "note": "Trái tim truyện — giữ nguyên từng chi tiết."
     },
